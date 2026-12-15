@@ -31,6 +31,8 @@ from scipy import stats
 sys.path.insert(0, str(Path(__file__).parent))
 from step_02_pulsar_population_controls import (
     _parse_freire_gcpsr,
+    _looks_like_gc_assoc,
+    _is_freire_alias,
     _parse_atnf_psrcat_db,
     _period_matched_bootstrap,
     _two_dim_match_bootstrap,
@@ -115,6 +117,8 @@ def _parse_atnf_with_pm(atnf_text: str) -> list[dict]:
             "environment": None,
             "cluster": None,
             "name": name,
+            "PSRJ": current.get("PSRJ", ""),
+            "PSRB": current.get("PSRB", ""),
             "P0_s": p0,
             "P_ms": p0 * 1000.0,
             "P1_sps": p1,
@@ -207,7 +211,9 @@ def main():
         if p_ms >= MSP_P0_CUT_SECONDS * 1000:
             return None
 
-        if use_intrinsic and r.get("P1_intrinsic_sps") is not None:
+        if use_intrinsic:
+            if r.get("P1_intrinsic_sps") is None:
+                return None
             p1 = r["P1_intrinsic_sps"]
         else:
             p1 = r.get("P1_sps")
@@ -239,14 +245,9 @@ def main():
     for r in atnf_rows:
         if not is_msp_cut(r):
             continue
-        # Exclude GC associations
-        assoc = r.get("assoc", "").lower()
-        if "gc" in assoc:
+        if _looks_like_gc_assoc(r.get('assoc', ''), set()):
             continue
-        if any(tok and tok.lower() in assoc for tok in freire_cluster_tokens):
-            continue
-        # Exclude name matches with Freire GC pulsars
-        if any(fr["name"] == r.get("name") for fr in freire_rows):
+        if _is_freire_alias(r, {fr['name'] for fr in freire_rows}):
             continue
 
         r2 = compute_proxy(r, use_intrinsic=False)
@@ -297,7 +298,7 @@ def main():
     # Output
     result = {
         "meta": {
-            "description": "PM-corrected field control analysis",
+            "description": "PM-corrected field control sensitivity; distance uncertainty not marginalized",
             "shklovskii_constant": SHK_K,
             "msp_cut_ms": MSP_P0_CUT_SECONDS * 1000,
         },

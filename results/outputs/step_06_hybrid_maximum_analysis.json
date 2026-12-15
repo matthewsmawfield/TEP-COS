@@ -1,46 +1,74 @@
 {
-  "timestamp_utc": "2026-07-03T10:04:13.087514+00:00",
+  "timestamp_utc": "2026-12-05T18:54:19.515139+00:00",
   "sample_sizes": {
-    "gc_base": 198,
+    "gc_base": 197,
     "gc_additional": 1,
-    "gc_total": 199,
-    "field_base": 202,
-    "field_additional": 149,
-    "field_total": 351,
-    "total": 550
+    "gc_total": 198,
+    "field_base": 347,
+    "field_additional": 0,
+    "field_total": 347,
+    "total": 545
   },
   "base_comparison": {
-    "gc_mean": -19.165479159393307,
-    "gc_std": 0.7855132047755382,
-    "field_mean": -19.795052164325195,
-    "field_std": 0.7876357690839128,
-    "diff_dex": 0.6295730049318884,
+    "gc_mean": -19.163290200602365,
+    "gc_std": 0.7868886811078037,
+    "field_mean": -19.840733389048992,
+    "field_std": 0.6138271274510037,
+    "diff_dex": 0.6774431884466274,
     "diff_ci_95": [
-      0.4919351566336094,
-      0.7644818523175071
+      0.5488620374731233,
+      0.8054817503454212
     ],
-    "t_p": 8.129172222059896e-18,
-    "mw_p": 2.5921919902182494e-25,
-    "gc_n": 199,
-    "field_n": 351
+    "t_p": 3.5208478973111e-22,
+    "mw_p": 1.314841876885766e-26,
+    "gc_n": 198,
+    "field_n": 347
   },
   "controlled_residual": {
+    "matching_covariates": [
+      "logP"
+    ],
+    "estimand": "period-controlled log-absolute-spin-down broadening",
     "n_boot": 5000,
-    "diff_mean": 0.3984869468249095,
-    "diff_ci_2_5": 0.33089446929959554,
-    "diff_ci_97_5": 0.47409500144502825,
+    "diff_mean": 0.7359340317868788,
+    "diff_ci_2_5": 0.6302205859649246,
+    "diff_ci_97_5": 0.8425560786062417,
     "p_two_sided": 0.0002,
     "p_two_sided_note": "min_resolvable=2.0e-04"
   },
+  "outcome_degenerate_period_bproxy_leakage": {
+    "matching_covariates": [
+      "logP",
+      "log_b_proxy"
+    ],
+    "estimand": "period-controlled log-absolute-spin-down broadening",
+    "n_boot": 5000,
+    "diff_mean": 0.40785918781112085,
+    "diff_ci_2_5": 0.3363901742778676,
+    "diff_ci_97_5": 0.48580257752525735,
+    "p_two_sided": 0.0002,
+    "p_two_sided_note": "min_resolvable=2.0e-04"
+  },
+  "signed_diagnostics": {
+    "gc_negative_fraction": 0.4494949494949495,
+    "field_negative_fraction": 0.011527377521613832,
+    "interpretation": "Absolute-value contrast measures rectified broadening; not a uniform positive clock shift."
+  },
+  "provenance": {
+    "scripts/steps/step_06_hybrid_maximum_analysis.py": "9e897f63dfc5d958b408bcb385d82672bbb2904f27fde5a59d92943f86a9cff9",
+    "results/outputs/step_02_pulsar_population_controls.csv": "d1fbc4fcb5e92c18e03505e11c624774f294cc5690505b3570421e528031b3c3",
+    "data/freire_GCpsr.txt": "a8520b1133eb7d16cec8f6ede01e9248141e4aa806915ade6a21e1eae6cecf3e",
+    "data/atnf_psrcat.db": "29e423e5878d8b97e397425b6a1fe1529396a7b25909e3c1d56924641db6c63b"
+  },
   "manuscript_values": {
-    "gc_count": 199,
-    "field_count": 351,
-    "total_count": 550,
-    "raw_difference_dex": 0.63,
-    "controlled_residual_dex": 0.4,
+    "gc_count": 198,
+    "field_count": 347,
+    "total_count": 545,
+    "raw_difference_dex": 0.68,
+    "controlled_residual_dex": 0.74,
     "controlled_ci_95": [
-      0.33,
-      0.47
+      0.63,
+      0.84
     ],
     "p_value": 0.0002
   }

@@ -1,6 +1,6 @@
 # Step 53: CMC Parser Unit Tests
 
-**Generated:** 2026-10-16T13:00:03.326075+00:00
+**Generated:** 2026-12-05T18:56:59.002851+00:00
 
 ## Tests
 
@@ -40,10 +40,10 @@
 
 ### period_distribution_sensitivity
 
-- n_gc_periods: 198
-- mean_pdot_observed_dist: 0.00028695982015634766
+- n_gc_periods: 197
+- mean_pdot_observed_dist: 0.0002923529348862336
 - mean_pdot_narrow_dist: 0.0002286589825989367
-- ratio_narrow_to_observed: 0.7968327498754137
+- ratio_narrow_to_observed: 0.7821333577099788
 
 ## Interpretation
 

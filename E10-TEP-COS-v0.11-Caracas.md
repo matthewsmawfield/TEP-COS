@@ -1,14 +1,16 @@
 # TEP: Suppressed Density Scaling in Globular Cluster Pulsars
 **Matthew Lukin Smawfield**
-Version: v0.10 (Caracas)
-First published: 9 January 2026 · Last updated: 17 October 2026
+Version: v0.11 (Caracas)
+First published: 9 January 2026 · Last updated: 15 December 2026
 DOI: 10.5281/zenodo.18165798
 
 ---
 
 ## Abstract
 
-A spatially stratified spin-down anomaly is reported in 199 globular-cluster millisecond pulsars compared with 351 field controls. Cluster pulsars show a 0.63 dex raw excess and a 0.40 dex controlled residual, with covariance-aware significance of 5.6σ. The signal exhibits suppressed density scaling: a mixed-effects slope Γ = 0.39 ± 0.08 dex/dex compared with a Newtonian ensemble baseline Γ = 0.75, rejecting the baseline at 4.1σ. Field binaries provide a null control, while cluster binaries are quieter than isolated cluster pulsars; corrected CMC reproduces this binary direction, so the binary result functions as a comparator check rather than the primary failure mode. An adversarial dynamics model accounting for line-of-sight acceleration, jerk, Shklovskii terms, mass segregation, and cluster mass profiles cannot explain the observed suppression. An N-body baseline derived from CMC synthetic pulsars (20 cluster selections mapping to 14 unique Kremer et al. 2020 realizations; 9,526 evolved neutron stars, 6,617 unique) predicts a structurally rescaled excess 3.2× larger than observed (13.2σ nominal model-data tension, not detection significance; 13.0σ model-aware, 8.6σ under 20-cluster ensemble-propagated uncertainty, and 4.1σ under the 100%-correlated conservative quadrature ceiling), and a mock pulsar-timing-array detection pipeline confirms that the missing high-acceleration population cannot be explained by the tested observational-selection models. These results are interpreted as a time-domain test of the TEP observable response coefficient κ<sub>MSP</sub>, not as a measurement of a microscopic scalar coupling.
+A spatially stratified spin-down anomaly is reported in 198 globular-cluster millisecond pulsars compared with 347 field controls. Cluster pulsars show a 0.677 dex raw excess and a 0.736 dex period-controlled residual, with a 95% pulsar bootstrap interval of 0.630–0.843 dex; the separate cluster-resampled period-only sensitivity gives 0.728 dex (95% interval 0.509–0.899). The signal exhibits suppressed density scaling: a mixed-effects slope Γ = 0.39 ± 0.08 dex/dex compared with a Newtonian ensemble baseline Γ = 0.75, rejecting the baseline at 4.1σ. Field binaries provide a null control, while cluster binaries are quieter than isolated cluster pulsars; corrected CMC reproduces this binary direction, so the binary result functions as a comparator check rather than the primary failure mode. An adversarial dynamics model accounting for line-of-sight acceleration, jerk, Shklovskii terms, mass segregation, and cluster mass profiles cannot explain the observed suppression.
+
+An N-body baseline derived from CMC synthetic pulsars (20 cluster selections mapping to 14 unique Kremer et al. 2020 realizations; 9,526 evolved neutron stars, 6,617 unique) predicts a structurally rescaled excess 2.64× larger than the base-sample period-controlled amplitude (12.0σ nominal model-data tension, not detection significance; 11.8σ model-aware, 7.8σ under ensemble-propagated uncertainty, and 3.7σ under the correlated uncertainty ceiling), and a mock pulsar-timing-array detection pipeline confirms that the missing high-acceleration population cannot be explained by the tested observational-selection models. These results are interpreted as a time-domain test of the TEP observable response coefficient κ<sub>MSP</sub>, not as a measurement of a microscopic scalar coupling.
 
 Code Availability: All data and analysis code required to reproduce the results presented in this work, including the full pulsar catalog compilation, are available in the public repository at [https://github.com/matthewsmawfield/TEP-COS](https://github.com/matthewsmawfield/TEP-COS).
 
@@ -41,13 +43,13 @@ The TEP framework uses observational data to constrain the *class* of viable mod
 
 | Observable | Status | Result | Details |
 | --- | --- | --- | --- |
-| Pulsar Timing | Cluster Spin-down Residual | Anomaly Detection | 0.63 dex raw excess; 0.40 dex controlled residual; null in field |
+| Pulsar Timing | Cluster Spin-down Residual | Anomaly Detection | 0.677 dex raw excess; 0.736 dex period-controlled residual; null in field |
 | Field Binary Control | Binary vs Isolated (Field) | Null Control | p = 0.78 (supports environmental origin) |
 | Binary Comparator | Binary vs Isolated (Cluster) | Comparator Check | Binaries −0.33 dex quieter than isolated; corrected CMC predicts −0.27 dex (3rc filter), consistent direction |
 | Spatial Stratification | Core vs Outskirts | Suggestive | −0.30 dex (inner, p=0.074) vs −0.14 dex (outer, p=0.41) |
 | Suppressed Density Scaling | Does the signal track dynamical noise ($\rho^2$) or potential ($\Phi$)? | Consistency test | Observed slope = 0.39 vs Newtonian slope = 0.75 (4.1σ rejection) |
 
-The pulsar signal satisfies three independent criteria consistent with TEP: (i) Spatial Resolution: The spin-down anomaly is concentrated in cluster cores (−0.30 dex for inner binaries, p = 0.074) and absent in the outskirts (−0.14 dex, p = 0.41), directly tracking the local temporal-field environment. (ii) Environmental Isolation: The Field Binary Control supports an environmental rather than intrinsic origin—the binary vs isolated difference vanishes in the galactic field (p = 0.78). (iii) Suppressed Density Scaling: While standard dynamics predicts residuals scaling strongly with density (ensemble slope ≈ 0.75), the observed slope is only 0.39 ± 0.08—a 4.1σ rejection. Leave-one-cluster-out validation confirms this result is stable (3.7% relative instability, STABLE assessment). All 15 clusters with sufficient statistics (N ≥ 4) show positive controlled residuals (+0.009 to +0.695 dex), consistent with a broad environmental enhancement among the well-sampled clusters that saturates rather than scaling with density. Two of the remaining 10 lower-N clusters show marginally negative residuals, but these carry large uncertainties and do not alter the primary inference.
+The pulsar signal satisfies three independent criteria consistent with TEP: (i) Spatial Resolution: The spin-down anomaly is concentrated in cluster cores (−0.30 dex for inner binaries, p = 0.074) and absent in the outskirts (−0.14 dex, p = 0.41), directly tracking the local temporal-field environment. (ii) Environmental Isolation: The Field Binary Control supports an environmental rather than intrinsic origin—the binary vs isolated difference vanishes in the galactic field (p = 0.78). (iii) Suppressed Density Scaling: While standard dynamics predicts residuals scaling strongly with density (ensemble slope ≈ 0.75), the observed slope is only 0.39 ± 0.08—a 4.1σ rejection. Leave-one-cluster-out validation confirms this result is stable (3.7% relative instability, STABLE assessment). Thirteen of the 15 clusters with sufficient statistics (N ≥ 4) show positive controlled residuals (spanning −0.074 to +1.702 dex); the two negative cases, M13 and M53, are consistent with zero within uncertainties. This distribution is consistent with a broad environmental enhancement among the well-sampled clusters that saturates rather than scaling with density. Two of the remaining lower-N clusters show negative residuals, but these carry large uncertainties and do not alter the primary inference.
 
 ## 1.4 The Screening Hierarchy and ρ<sub>T</sub>
 
@@ -63,7 +65,7 @@ The analysis is organized to prioritize empirical evidence from time-domain prob
 
 - Section 2 establishes the theoretical framework: the TEP modification and spin-down predictions for pulsars.
 
-- Section 3 presents the primary detection: pulsar timing in globular clusters using 550 MSPs (199 GC, 351 field) with measured Ṗ, including the Suppressed Density Scaling test, Spatial Stratification, and Field Binary Control. A conservative period-matched analysis with 400 MSPs serves as robustness confirmation.
+- Section 3 presents the primary detection: pulsar timing in globular clusters using 545 MSPs (198 GC, 347 field) with measured Ṗ, including the Suppressed Density Scaling test, Spatial Stratification, and Field Binary Control. The base sample of 197 GC and 347 field MSPs provides a period-matched robustness comparison.
 
 - Section 4 discusses the unified picture, falsification criteria, and implications.
 
@@ -73,11 +75,11 @@ The analysis is organized to prioritize empirical evidence from time-domain prob
 
 The TEP framework is supported by the joint pattern: a robust GC–field environmental excess, suppressed density scaling relative to CMC/Newtonian expectations, a null field-binary control, GC binaries being quieter than isolated (consistent with the CMC prediction), and the failure of observational selection to remove the predicted high-acceleration population. A successful standard-dynamics explanation must reproduce all of these signatures simultaneously.
 
-The pulsar signal satisfies three independent criteria consistent with TEP: (i) *Spatial Resolution:* The spin-down anomaly is concentrated in cluster cores (−0.30 dex for inner binaries, p = 0.074) and absent in the outskirts (−0.14 dex, p = 0.41), directly tracking the local temporal-field environment. (ii) *Environmental Isolation:* The Field Binary Control supports an environmental rather than intrinsic origin—the binary vs isolated difference vanishes in the galactic field (p = 0.78), while the GC/field differential test supports an environmental origin (one-sided p = 0.036). (iii) *Suppressed Density Scaling:* While standard dynamics predicts residuals scaling strongly with density (ensemble slope ≈ 0.75), the observed slope is only 0.39 ± 0.08—a 4.1σ rejection. Leave-one-cluster-out validation confirms this result is stable (3.7% relative instability, STABLE assessment). All 15 clusters with sufficient statistics (N ≥ 4) show positive controlled residuals (+0.009 to +0.695 dex), consistent with an environmental enhancement that saturates rather than scaling with density across the clusters entering the mixed-effects analysis. Two of the remaining 10 lower-N clusters show marginally negative residuals, but these carry large uncertainties and do not alter the primary inference.
+The pulsar signal satisfies three independent criteria consistent with TEP: (i) *Spatial Resolution:* The spin-down anomaly is concentrated in cluster cores (−0.30 dex for inner binaries, p = 0.074) and absent in the outskirts (−0.14 dex, p = 0.41), directly tracking the local temporal-field environment. (ii) *Environmental Isolation:* The Field Binary Control supports an environmental rather than intrinsic origin—the binary vs isolated difference vanishes in the galactic field (p = 0.78), while the GC/field differential test supports an environmental origin (one-sided p = 0.036). (iii) *Suppressed Density Scaling:* While standard dynamics predicts residuals scaling strongly with density (ensemble slope ≈ 0.75), the observed slope is only 0.39 ± 0.08—a 4.1σ rejection. Leave-one-cluster-out validation confirms this result is stable (3.7% relative instability, STABLE assessment). Thirteen of the 15 clusters with sufficient statistics (N ≥ 4) show positive controlled residuals (spanning −0.074 to +1.702 dex); the two negative cases, M13 and M53, are consistent with zero within uncertainties. This distribution is consistent with an environmental enhancement that saturates rather than scaling with density across the clusters entering the mixed-effects analysis. Two of the remaining lower-N clusters show negative residuals, but these carry large uncertainties and do not alter the primary inference.
 
 ## 2. Theoretical Framework: The Screening Transition
 
-The Temporal Equivalence Principle predicts that gravitational time dilation is enhanced at intermediate astrophysical scales while remaining consistent with precision tests in the screened Solar System regime. This section establishes the theoretical basis for the time-domain probe examined in this work: pulsar spin-down in globular clusters, based on the continuous geometric screening framework established in TEP v0.16 Jakarta. This theoretical foundation is necessary to derive the specific quantitative predictions (Pulsar Ṗ drift) tested in the subsequent sections.
+The Temporal Equivalence Principle predicts that gravitational time dilation is enhanced at intermediate astrophysical scales while remaining consistent with precision tests in the screened Solar System regime. This section establishes the theoretical basis for the time-domain probe examined in this work: pulsar spin-down in globular clusters, based on the continuous geometric screening framework established in TEP v0.19 (Jakarta). This theoretical foundation is necessary to derive the specific quantitative predictions (Pulsar Ṗ drift) tested in the subsequent sections.
 
 ## 2.1 The TEP Modification
 
@@ -108,7 +110,7 @@ To make the screening physics explicit and evaluable without recourse to externa
 
 #### Axiomatic Foundation
 
-- Two-metric structure: Gravity is described by a Lorentzian metric $g_{\mu\nu}$ (Einstein frame); matter fields and clocks couple to the canonical causal (matter) metric $\tilde{g}_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu + A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu} + B(\phi)\Pi_\mu^\alpha\Pi_\nu^\beta\nabla_\alpha\phi\nabla_\beta\phi$ ($U_\mu\equiv-\nabla_\mu\bar\phi/\sqrt{2\bar X}$, $\Pi_{\mu\nu}=g_{\mu\nu}+U_\mu U_\nu$; Paper 0, §2.2, Step 80), written in conformal–disformal shorthand as $\tilde{g}_{\mu\nu} = A^2(\phi) g_{\mu\nu} + B(\phi) \nabla_\mu\phi \nabla_\nu\phi$, where $A(\phi) = \exp(\beta_A \phi/M_{\rm Pl})$ is the universal conformal factor.
+- Two-metric structure: Gravity is described by a Lorentzian metric $g_{\mu\nu}$ (Einstein frame); matter fields and clocks couple to the canonical causal (matter) metric $\tilde{g}_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu + A_{\rm loc}^{-2}(u_{\rm grav}(\mathbf x))A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu} + B_{\rm eff}(u_{\rm grav},\xi_{\rm grav})\bigl[\nabla_\mu\phi\nabla_\nu\phi-(U\cdot\nabla\phi)^2U_\mu U_\nu\bigr]$ ($U_\mu\equiv-\nabla_\mu\theta/\sqrt{-(\nabla\theta)^2}$, $\Pi_{\mu\nu}=g_{\mu\nu}+U_\mu U_\nu$; Paper 0, §2.2, Step 86), written in conformal–disformal shorthand as $\tilde{g}_{\mu\nu} = A^2(\phi) g_{\mu\nu} + B(\phi) \nabla_\mu\phi \nabla_\nu\phi$, where $A(\phi) = \exp(\beta_A \phi/M_{\rm Pl})$ is the universal conformal factor.
 
 - Temporal Equivalence Principle: All non-gravitational processes evolve according to proper time $d\tau$ defined by $\tilde{g}_{\mu\nu}$. In local freely falling frames, physics reduces to special relativity with invariant $c$.
 
@@ -122,7 +124,7 @@ g^{\mu\nu} \partial_\mu\phi \partial_\nu\phi - V(\phi) \right] +
 S_{\rm matter}[\psi, \tilde{g}_{\mu\nu}, \phi]
 \end{equation}
 
-where $\tilde{g}_{\mu\nu} = A^2(\phi) g_{\mu\nu} + B(\phi) \nabla_\mu\phi \nabla_\nu\phi$ (in isotropic shorthand). The operative TEP screening realization used across the corpus replaces this canonical scalar kinetic sector with the selected two-branch $P(X,\phi)$ completion $P(X,\phi)=-V(\phi)+\frac{2k}{3\Lambda_X^2}X|X|^{1/2}+X|X|/\Lambda_X^4$ ($P_{,X}=k\sqrt{\xi}+2\xi$, $k\simeq 16.03$; Paper 0, §2.2), for which static ellipticity and time-dependent hyperbolicity are certified on the adopted branch; the canonical equations below are retained to display the baseline scalar-tensor sourcing structure. Variation of the baseline action yields the Einstein equations $G_{\mu\nu} = M_{\rm Pl}^{-2} [T_{\mu\nu}(\phi) + T_{\mu\nu}^{\rm (matt)}]$ and the scalar field equation:
+where $\tilde{g}_{\mu\nu} = A^2(\phi) g_{\mu\nu} + B(\phi) \nabla_\mu\phi \nabla_\nu\phi$ (in isotropic shorthand; canonical $\sigma = 1$ Causal Area Reciprocity form $\tilde g_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav})U_\mu U_\nu + A_{\rm loc}^{-2}(u_{\rm grav})A_{\rm sp}^2(u_{\rm drift})\Pi_{\mu\nu} + B_{\rm eff}(u_{\rm grav},\xi_{\rm grav})\bigl[\nabla_\mu\phi\nabla_\nu\phi-(U\cdot\nabla\phi)^2U_\mu U_\nu\bigr]$). The operative TEP screening realization used across the corpus replaces this canonical scalar kinetic sector with the two-branch chronometric completion $\Lambda_T^4\mathcal{P}(\xi) - V(\phi) = \Lambda_T^4(\varepsilon_{\rm reg}\xi + \frac{2k}{3}\xi^{3/2} + \xi^2) - V(\phi)$ ($\mathcal{P}'(\xi)=\varepsilon_{\rm reg}+k\sqrt{\xi}+2\xi$, $k\simeq 16.03$, derived cosmic-drift scale $\Lambda_T = \sqrt{M_{\rm Pl}H_{\rm drift}/c} = 1.91$ meV; Paper 0, §2.2), for which static ellipticity and time-dependent hyperbolicity are certified on the adopted branch; the canonical equations below are retained to display the baseline scalar-tensor sourcing structure. Variation of the baseline action yields the Einstein equations $G_{\mu\nu} = M_{\rm Pl}^{-2} [T_{\mu\nu}(\phi) + T_{\mu\nu}^{\rm (matt)}]$ and the scalar field equation:
 
 \begin{equation} \label{eq:theory_3}
 \Box\phi - V'(\phi) = -\alpha(\phi) T + S_{\rm disf}
@@ -146,17 +148,11 @@ where the empirically screened coefficient $\kappa_{\text{MSP}}^{\text{emp}}$ is
 
 This order of magnitude is consistent with the observed spin-down excess in globular cluster pulsars. The empirical value is determined from data, not from a theoretical derivation.
 
-A complementary pipeline computation (step_44_kappa_msp_prior.json) inverts the observed 0.63 dex raw excess with real cluster parameters to derive a separately normalised full response coefficient $\tilde\kappa_{\rm MSP} = (3.9 \pm 2.2)\times 10^4$ (dimensionless). This quantity absorbs the potential depth and acceleration fraction into a single response coefficient suitable for cross-probe comparison with the Cepheid coefficient $\kappa_{\rm Cep} \sim 10^6$ mag (Paper 11). The two normalisations — $\kappa_{\text{MSP}}^{\text{emp}} \approx 0.05$ as the fractional in-equation coupling in the spin-down equation, and $\tilde\kappa_{\rm MSP} \sim 10^4$ as the full response coefficient — trace back to the same unsuppressed geometric factor $\sim\!10^6$ with different screening normalisations. Paper 11's cross-probe comparison uses $\tilde\kappa_{\rm MSP}$; the spin-down equations here use $\kappa_{\text{MSP}}^{\text{emp}}$.
+A complementary pipeline computation (step_44_kappa_msp_prior.json) inverts the observed 0.677 dex raw excess with real cluster parameters to derive a separately normalised full response coefficient $\tilde\kappa_{\rm MSP} = (3.9 \pm 2.2)\times 10^4$ (dimensionless). This quantity absorbs the potential depth and acceleration fraction into a single response coefficient suitable for cross-probe comparison with the Cepheid coefficient $\kappa_{\rm Cep} \sim 10^6$ mag (Paper 11). The two normalisations — $\kappa_{\text{MSP}}^{\text{emp}} \approx 0.05$ as the fractional in-equation coupling in the spin-down equation, and $\tilde\kappa_{\rm MSP} \sim 10^4$ as the full response coefficient — trace back to the same unsuppressed geometric factor $\sim\!10^6$ with different screening normalisations. Paper 11's cross-probe comparison uses $\tilde\kappa_{\rm MSP}$; the spin-down equations here use $\kappa_{\text{MSP}}^{\text{emp}}$.
 
 The sector-decoupling argument establishing why this large response coefficient coexists with Solar System and composition tests is derived in the screening hierarchy framework (Papers 6 and 11); in brief, MICROSCOPE constrains composition-dependent scalar charge, Cassini constrains the screened PPN/source-charge and Shapiro sector, and GW170817 constrains differential disformal cone tilt; none of these directly fixes the channel response coefficient κ<sub>MSP</sub>.
 
-The TEP framework uses observational data to constrain the *class* of viable modified gravity theories through the observable pulsar response coefficient $\kappa_{\text{MSP}}^{\text{emp}}$ (not the microscopic coupling β) and the topological transition scale R<sub>T</sub>, following the same strategy as the PPN (Parameterized Post-Newtonian) framework used to test GR in the Solar System. The effective screening framework motivates the response model tested here; candidate transfer models are discussed separately and are not required for the empirical inference.
-
-For systems at intermediate scales (globular clusters, galaxy clusters, cosmological distances), the observable response is:
-
-\begin{equation} \label{eq:theory_6}
-\kappa_{\text{MSP}}^{\text{emp}} \approx 0.05
-\end{equation}
+The TEP framework uses observational data to constrain the *class* of viable modified gravity theories through the observable pulsar response coefficient $\kappa_{\text{MSP}}^{\text{emp}} \approx 0.05$ (Eq. \ref{eq:theory_5}; not the microscopic coupling $\beta_A$) across intermediate-scale astrophysical systems (globular clusters, galaxy clusters, and cosmological baselines) alongside the topological transition scale $R_T$, following the same strategy as the PPN (Parameterized Post-Newtonian) framework used to test GR in the Solar System. The effective screening framework motivates the response model tested here; candidate transfer models are discussed separately and are not required for the empirical inference.
 
 #### Screening and the Scale-Transition
 
@@ -164,13 +160,13 @@ TEP requires intermediate-scale signals to coexist with strict Solar System boun
 
 Mechanistically, this operates via environment-responsive Temporal Shear suppression, acting on the Temporal Shear (field gradient). The observational consequence is a "flattening" behavior: clock-rate anomalies appear in diffuse potentials where gradients remain coherent, but vanish locally when the local topology is flattened. The absence of local anomalies constrains the environmental/source-screening function $S_\Sigma(E)$, not ρ<sub>T</sub> alone, rather than falsifying the underlying conformal coupling.
 
-The screening hierarchy is governed by the gradient coherence length. While the Temporal Topology saturation proximity scale $\rho_T \approx 20$ g/cm³ (an observational proxy for the density projection of the environmental operator $S_\Sigma(E)$) marks the asymptotic saturation of the screening effect (Solar System regime), the onset of modulation occurs at galactic-scale densities $\rho_{\rm half} \approx 10^{-23}$ g/cm³ (Paper 11). These two numbers are not in conflict; they describe different tiers of the screening cascade:
+The screening hierarchy contains only a single material reference density — the Temporal Topology saturation scale $\rho_T \approx 20$ g/cm³ governing the amplitude/potential sector — while diffuse astrophysical shear modulation is governed purely by acceleration through the zero-parameter kinetic invariant $\xi = g^2/(2g_t^2)$ at the cosmic-drift threshold $g_t = cH_0/2 \approx 3.3\times 10^{-10}$ m/s² (Paper 0 §7; Paper 11 Step 68). In planar spiral disks of vertical scale height $z_d$, vertical Gauss-law acceleration $g_{\rm disk} = 4\pi G\rho_* z_d$ crosses $g_t$ automatically at $\rho_* = g_t/(4\pi G z_d) \approx 0.48\,M_\odot/\text{pc}^3$ ($\sim 3\times 10^{-23}$ g/cm³ for median $z_d \simeq 388$ pc) without introducing any separate galactic density constant:
 
-- *Saturated regime ($\rho \gtrsim \rho_T$):* Temporal Shear is geometrically suppressed. The local topology is flattened, recovering standard GR (Solar System).
+- *Saturated potential/gradient regime ($\rho \gtrsim \rho_T$ or $g \gg g_t$):* Temporal Shear is kinematically suppressed ($\mathcal{S}_\Sigma \to 0$). The local force sector recovers standard GR (Solar System).
 
-- *Weak Screening ($\rho \ll \rho_{\rm half}$):* Gradient coherence length exceeds system size (Globular Clusters). Despite high local density ($\rho \sim 10^{-18}$), the gradient is set by the diffuse embedding halo, allowing full TEP activity.
+- *Active Halo Shear ($g_{\rm amb} \lesssim g_t$, Globular Clusters):* Gradient coherence length exceeds cluster size. Despite elevated local core stellar density ($\rho \sim 10^{-18}$ g/cm³), the cluster sits in the diffuse outer galactic halo potential gradient, allowing active TEP clock-drift modulation ($\Gamma = 0.39$ vs Newtonian $0.75$).
 
-- *Environmental Modulation ($\rho \sim \rho_{\rm half}$):* Gradient scale matches density profile (Galactic disks), producing the modulated distance-ladder signal of Paper 11.
+- *Planar-Disk Transition ($\xi_{\rm disk} \sim 1$, $g_{\rm disk} \sim g_t$):* Vertical disk acceleration matches $g_t$ across spiral disks, producing the zero-parameter distance-ladder modulation of Paper 11.
 
 | System | Mass | Ambient ρ | Screening Status | TEP Observable |
 | --- | --- | --- | --- | --- |
@@ -245,9 +241,9 @@ Result: In a dense cluster core, the acceleration term exceeds the intrinsic spi
 \times 10^2 \sim 7.5
 \end{equation}
 
-corresponding to an observed excess of $\sim 0.9$ dex above the intrinsic spin-down — the correct order of magnitude for the measured $+0.61$ dex, and far below the $\sim 2$ dex that the Newtonian-calibrated forward model produces. The critical scaling prediction follows the same logic. Newtonian dynamics gives $\Gamma_N \approx 0.75$ (acceleration $\propto \rho R_c$). If the residual response tracked the field depth it would give $\Gamma_{\rm TEP} = 2\Gamma_N - 1 \approx 0.50$ (potential $\propto \rho R_c^2$); that identity is the linearized benchmark, not the deep-screening limit. In the saturated regime the response flattens further: the explicit core-radius dependence of the screened drift vanishes and the residual approaches a pure density-like transfer. The measured decomposition confirms this directly (Section 3.4, Step 54): regressing the cluster excess on $(\log \rho_c, \log R_c)$ gives core-radius exponents consistent with zero on every estimand ($b = -0.10 \pm 0.53$ on cluster-mean $\log|\dot{P}|$; $b = +0.03 \pm 0.08$ on the controlled residuals), rejecting both unsuppressed channels ($b = +1$, acceleration; $b = +2$, potential) and the $\rho_c^2$ variance-bias channel at high significance. The observed $\Gamma = 0.39 \pm 0.08$ rejects the Newtonian scaling at $4.1\sigma$ and remains consistent with the potential benchmark ($0.50 \pm 0.08$) at $\sim 1\sigma$ combined uncertainty, while sitting below it in the direction expected of a response already deeper into saturation than the linearized estimate. Full N-body/CMC simulations confirm that the Newtonian-calibrated forward model *overpredicts* the spin-down excess by a factor of 3.2× ($+1.93$ dex structurally rescaled ($+1.83$ dex pooled) predicted vs $+0.61$ dex observed, $13.2\sigma$ nominal / $8.6\sigma$ ensemble-propagated / $4.1\sigma$ fully-correlated ceiling tension). Because the drift channel is bounded below by its Newtonian value, this shortfall cannot be a sub-Newtonian drift: it quantifies how far the specific forward model — Newtonian-inferred cluster potentials and the assumed pulsar spatial distribution — departs from the screened interiors the data inhabit (the mass-calibration reading is developed in Section 4).
+corresponding to an observed excess of $\sim 0.9$ dex above the intrinsic spin-down — the correct order of magnitude for the measured $+0.731$ dex, and far below the $\sim 2$ dex that the Newtonian-calibrated forward model produces. The critical scaling prediction follows the same logic. Newtonian dynamics gives $\Gamma_N \approx 0.75$ (acceleration $\propto \rho R_c$). If the residual response tracked the field depth it would give $\Gamma_{\rm TEP} = 2\Gamma_N - 1 \approx 0.50$ (potential $\propto \rho R_c^2$); that identity is the linearized benchmark, not the deep-screening limit. In the saturated regime the response flattens further: the selected two-branch kinetic sector $P_{,X} = k\sqrt{\xi} + 2\xi$ supplies the square-root response $g_{\rm eff} = \sqrt{g_N\,a_{\rm eff}} \propto g_N^{1/2}$, so the explicit core-radius dependence of the screened drift vanishes and the residual approaches the action-derived density-scaling law $\Gamma_{\rm TEP} = \Gamma_N/2 = 0.374 \pm 0.020$ ($0.430 \pm 0.029$ rescaled; Paper 0, Step 5). The measured decomposition confirms this directly (Section 3.4, Step 54): regressing the cluster excess on $(\log \rho_c, \log R_c)$ gives core-radius exponents consistent with zero on every estimand ($b = -0.10 \pm 0.53$ on cluster-mean $\log|\dot{P}|$; $b = +0.03 \pm 0.08$ on the controlled residuals), rejecting both unsuppressed channels ($b = +1$, acceleration; $b = +2$, potential) and the $\rho_c^2$ variance-bias channel at high significance. The observed $\Gamma = 0.39 \pm 0.08$ rejects the Newtonian scaling at $4.1\sigma$ and remains consistent with the potential benchmark ($0.50 \pm 0.08$) at $\sim 1\sigma$ combined uncertainty, and matches the action-derived saturated-branch point prediction ($\Gamma_N/2 = 0.374 \pm 0.020$) at $0.23\sigma$ — the direction expected of a response already deeper into saturation than the linearized estimate. Full N-body/CMC simulations confirm that the Newtonian-calibrated forward model *overpredicts* the spin-down excess by a factor of 2.64× ($+1.93$ dex structurally rescaled ($+1.83$ dex pooled) predicted vs $+0.731$ dex observed, $12.0\sigma$ nominal / $7.8\sigma$ ensemble-propagated / $3.7\sigma$ fully-correlated ceiling tension). Because the drift channel is bounded below by its Newtonian value, this shortfall cannot be a sub-Newtonian drift: it quantifies how far the specific forward model — Newtonian-inferred cluster potentials and the assumed pulsar spatial distribution — departs from the screened interiors the data inhabit (the mass-calibration reading is developed in Section 4).
 
-Pulsars in clusters experience line-of-sight acceleration from the cluster's gravitational field, which produces observable Ṗ drifts. The magnitude of this effect distinguishes GR (negligible, ~10<sup>−8</sup>) from TEP (observable, ~10<sup>−2</sup>). However, without independent calibration of the acceleration field for each pulsar, the observed signal cannot cleanly separate incomplete GR modeling from TEP enhancement. For this reason, pulsar comparisons are treated as a diagnostic cross-check rather than a standalone detection, with careful population controls applied to isolate genuine environmental effects.
+Pulsars in clusters experience line-of-sight acceleration from the cluster's gravitational field, which produces large observable $\dot{P}$ drifts ($(a_{N,\ell}/c)P \sim 10^2\dot{P}_{\rm int}$ in Eqs. \ref{eq:theory_10}–\ref{eq:theory_12}, whereas static gravitational redshift $\Delta\Phi/c^2 \sim 5\times 10^{-8}$ cancels identically in $\dot{P}$). The density-scaling slope of this broadening distinguishes unscreened Newtonian cluster dynamics ($\Gamma_N \approx 0.75$, $+1.83$ to $+1.93$ dex excess) from TEP's two-branch square-root saturation ($\Gamma_{\rm TEP} = \Gamma_N/2 = 0.374 \pm 0.020$, observed $\Gamma = 0.39 \pm 0.08$, $+0.731$ dex controlled excess). Because individual pulsar 3-D positions along the line of sight are unmeasured, single-pulsar acceleration cannot be calibrated without ensemble modeling; careful population and field controls are therefore applied to isolate the environmental density-scaling signature.
 
 #### TEP Reinterpretation of "Acceleration"
 
@@ -265,9 +261,9 @@ The TEP prediction for pulsar spin-down anomalies is a manifestation of amplifie
 
 | Observable | GR Prediction | TEP Prediction | Status |
 | --- | --- | --- | --- |
-| Pulsar population controls | Zero from a static potential (period-level only); drift via aℓ, Shklovskii, jerk terms | Environment dependence in observed log|Ṗ| with 0.63 dex raw
-excess and 0.40 dex controlled residual after population
-controls | Robust Anomaly (5.6σ covariance-aware) |
+| Pulsar population controls | Zero from a static potential (period-level only); drift via aℓ, Shklovskii, jerk terms | Environment dependence in observed log|Ṗ| with 0.677 dex raw
+excess and 0.736 dex period-controlled residual after population
+controls | Robust Anomaly (6.8σ covariance-aware, Step 13) |
 
 The pulsar channel provides the primary, spatially-resolved evidence for environment-dependent temporal anomalies in this work, bolstered by robust field controls.
 
@@ -277,7 +273,7 @@ TEP makes empirical claims that can be tested. The following tests either *const
 
 #### Key discriminating tests
 
-- N-body Dynamics (Pulsar Falsifier): If rigorous analysis using the full 20-cluster corrected CMC catalog set can reproduce the 0.612 dex controlled residual *and* the suppressed density scaling (slope 0.393) without modified gravity, the pulsar signal is attributable to standard dynamics.
+- N-body Dynamics (Pulsar Falsifier): If rigorous analysis using the full 20-cluster corrected CMC catalog set can reproduce the 0.736 dex controlled residual *and* the suppressed density scaling (slope 0.393) without modified gravity, the pulsar signal is attributable to standard dynamics.
 
 #### Model-dependent expectations (parameterization-level constraints)
 
@@ -303,7 +299,7 @@ In standard GR, both effects are negligible ($\sim 10^{-8}$). Under TEP, both ar
 
 #### A Conceptual Note: Acceleration as a Time Derivative
 
-Standard "cluster acceleration" is a kinematic effect: a changing Doppler shift ($\dot{P} \propto a_{\ell}/c$). TEP proposes that in screened environments, the gravitational potential also induces a gradient in the rate of proper time flow. This is distinct from semantic re-labeling; TEP predicts a potential-based clock response with unsuppressed geometric factor $\kappa_{\rm MSP} \sim 10^6$, which in dense cluster environments is geometrically screened to the in-equation coupling $\kappa_{\rm MSP}^{\rm emp} \approx 0.05$. The observed signal is too large (by ~0.612 dex) and scales too weakly with density to be explained by standard kinematic acceleration alone (see Section 3.4). The key signature is the suppressed density scaling ($\Gamma = 0.39$ vs Newtonian $0.75$), which reflects the screened TEP response saturating where the unscreened Newtonian drift would grow with the gradient. Thus, the analysis is not "interpreting acceleration as dilation," but detecting an *excess* signal whose saturated environmental transfer (no explicit $R_c$ dependence; Step 54) follows no unsuppressed field variable.
+Standard "cluster acceleration" is a kinematic effect: a changing Doppler shift ($\dot{P} \propto a_{\ell}/c$). TEP proposes that in screened environments, the gravitational potential also induces a gradient in the rate of proper time flow. This is distinct from semantic re-labeling; TEP predicts a potential-based clock response with unsuppressed geometric factor $\kappa_{\rm MSP} \sim 10^6$, which in dense cluster environments is geometrically screened to the in-equation coupling $\kappa_{\rm MSP}^{\rm emp} \approx 0.05$. The observed signal is too large (by ~0.736 dex) and scales too weakly with density to be explained by standard kinematic acceleration alone (see Section 3.4). The key signature is the suppressed density scaling ($\Gamma = 0.39$ vs Newtonian $0.75$), which reflects the screened TEP response saturating where the unscreened Newtonian drift would grow with the gradient. Thus, the analysis is not "interpreting acceleration as dilation," but detecting an *excess* signal whose saturated environmental transfer (no explicit $R_c$ dependence; Step 54) follows no unsuppressed field variable.
 
 ## 3.2 The Data
 
@@ -349,64 +345,25 @@ The Field Binary Control analysis (Section 3.8) uses a larger field sample (N=33
 
 ## 3.3 Results: What the Data Show
 
-#### Note on Numerical Precision
+#### Corrected sample and outcome-independent population control
 
-This manuscript reports two complementary GC–field offset measurements:
+The hybrid sample contains 198 globular-cluster and 347 field MSPs (545 total). Freire rotational columns are parsed from whitespace tokens; B2127+11C has period 30.52929 ms and is excluded by the strict P&lt;30 ms cut. Field controls exclude structured GC:/EXGAL: associations and Freire aliases. Bibliographic reference strings are not association labels.
 
-- *0.40 dex*: Hybrid-controlled residual (*primary result*, N=199 GC + 351 field MSPs = 550 total) — the controlled environmental signal with expanded field controls
+The raw hybrid difference is 0.677 dex. Period-only matching gives the primary log-absolute-spin-down residual 0.736 dex (95% bootstrap interval 0.630–0.843; 5,000 replicates, bootstrap tail resolution 0.0002). The base sample (197 GC, 347 field) gives 0.731 dex under its period-matched estimator, with 68% interval 0.677–0.784. These are regenerated outputs from Steps 02 and 06.
 
-- *0.612 dex*: Period-matched residual (*robustness check*, N=198 GC + 202 field MSPs = 400 total) — confirms the signal persists with stricter matching
+The contrast measures rectified signed-acceleration/broadening in log|Ṗ|, not a uniform positive shift of every pulsar clock. Negative measured spin-down occurs in 44.95% of the hybrid cluster sample and 1.15% of field controls. The cluster-resampled period-only sensitivity in Step 55 gives 0.728 dex with 95% interval 0.509–0.899.
 
-The hybrid analysis (0.40 dex) serves as the primary environmental signal estimate, loaded dynamically from `step_06_hybrid_maximum_analysis.json`. The period-matched result (0.612 dex, 95% CI: 0.55–0.67 dex) from `step_02_pulsar_population_controls.json` demonstrates robustness to sample selection. Both analyses show consistent GC spin-down excess (differing only in field control sample size), with the hybrid raw difference significant at p ≈ 10⁻¹⁷ versus p ≈ 10⁻¹³ for the period-matched sample.
+#### Exact matching procedure
 
-### The Raw Comparison (Period-Matched Sample)
+Step 06 resamples GC pulsars with replacement, randomizes their matching order, and selects the nearest unused field pulsar in log P. It averages the matched log|Ṗ| contrast across each bootstrap sample. Step 07 separately uses five nearest period-only neighbors for per-cluster diagnostics on the same hybrid sample; these are explicitly different estimators.
 
-*Conservative sample with strict period matching: 198 GC + 202 field MSPs. For the expanded hybrid sample (199+351), see step_06_hybrid_maximum_analysis.json.*
+Matching on the derived proxy B ∝ √(P|Ṗ|) is outcome-degenerate because log|Ṗ| = 2 log B − log P up to a constant. It is retained only as a leakage diagnostic, not as magnetic-braking control or conservative evidence. On the corrected hybrid sample that diagnostic gives 0.408 dex, demonstrating why the earlier 0.40 dex headline cannot serve as the population-controlled amplitude. Injection recovery, field purity and parser regressions are covered by automated tests.
 
-| Sample | N | Mean log|Ṗ| |
-| --- | --- | --- |
-| Globular Cluster MSPs | 198 | −19.17 |
-| Field MSPs | 202 | −19.76 |
-
-The difference is highly significant (p = 8.99×10<sup>−14</sup> t-test; p = 6.73×10<sup>−16</sup> Mann-Whitney U; 7.7σ), with cluster pulsars showing 0.591 dex higher |Ṗ| than field pulsars (raw excess). After period-matched population controls, the residual is *0.612 dex* (95% CI: 0.55–0.67 dex). *Statistical power:* With N=198+202, the power to detect a 0.6 dex effect at α=0.05 exceeds 99.9%. Leave-one-cluster-out validation confirms this result is stable (3.7% relative instability) and not driven by individual clusters. This enhanced spin-down contradicts naive dilation-only predictions but aligns with a regime where the screened TEP response produces topological flattening of the density scaling, suppressing the spin-down excess relative to the Newtonian acceleration prediction.
-
-### After Population Controls
-
-Two complementary control strategies are employed:
-
-- *Hybrid analysis (primary, N=550):* Period-matched with expanded field controls yields *0.40 dex* residual (95% CI: 0.33–0.48 dex, bootstrap p = 0.0002) — loaded from step_06_hybrid_maximum_analysis.json
-
-- *Period-matched (robustness check, N=400):* *0.612 dex* residual (95% CI: 0.55–0.67 dex, p &lt; 10<sup>−13</sup>) — demonstrates signal persistence with strictest matching
-
-- *Period+B-field matched (confound test):* *0.611 dex* residual — confirms magnetic evolution does not explain the signal
-
-The hybrid analysis (0.40 dex) is the primary result due to larger sample size and higher precision. The period-matched results confirm the signal is not sensitive to field control selection.
-
-#### Reproducibility: Exact Matching Procedure
-
-To ensure reproducibility, the control sample selection follows a strict nearest-neighbor algorithm:
-
-- Metric Space (Primary): Matching is performed on period alone ($\log_{10} P$). This avoids any conditioning on the outcome variable since Ṗ does not appear in the matching metric.
-
-- Metric Space (Secondary Robustness): For comparison, matching is also performed in the 2D plane of $(\log_{10} P, \log_{10} B_{surf})$ to verify magnetic braking control does not substantially alter conclusions.
-
-- Normalization: Dimensions are standardized (z-scored) to unit variance to prevent units from weighting the distance metric.
-
-- Algorithm: For each cluster pulsar, the $k=5$ nearest neighbors are selected from the field population using Euclidean distance in the standardized space.
-
-- Residual Calculation: The controlled residual is defined as $\Delta = \log_{10}|\dot{P}|_{GC} - \frac{1}{k}\sum_{i=1}^k \log_{10}|\dot{P}|_{field,i}$.
-
-Code implementing this procedure is available in `scripts/steps/step_02_pulsar_population_controls.py`.
-
-#### Robustness Check: Period+B-field Matching
-
-*Alternative methodology:* For comparison, the analysis was also performed using 2D matching on $(\log_{10} P, \log_{10} B_{surf})$. Since $B_{surf} \propto \sqrt{P \cdot \dot{P}}$, this partially conditions on the outcome variable $\dot{P}$. This could, in principle, attenuate residual structure.
-
-*Result:* The period+B-field matched residual (0.609 dex) is essentially identical to the period-only result (0.612 dex), confirming the signal is robust to the choice of matching variables and is not an artifact of matching methodology. The period-only result is retained as primary because it provides an unbiased estimate free from outcome conditioning.
+Raw-sample covariance, density-slope and CMC comparisons retain their named sample and estimand; their significance must not be assigned to the hybrid matched amplitude. The primary artifacts are `step_06_hybrid_maximum_analysis.json` and `step_06_hybrid_pulsar_sample.csv`, including input and source hashes.
 
 ## 3.4 The Interpretation: Topological Flattening and Screening
 
-The negative-$\dot{P}$ population elucidates the potential mechanism. In the field, only 2% of pulsars show negative $\dot{P}$ (acceleration dominated). In clusters, the fraction varies by environment: 22% overall, but 43–57% in dense cores (Terzan 5: 43%, M62: 50%, NGC 6440: 57%). For nearly half the sample, the acceleration term $a_{\ell}/c$ exceeds the intrinsic spin-down $\dot{P}/P$.
+The negative-$\dot{P}$ population elucidates the potential mechanism. In the corrected hybrid field sample, 1.15% of pulsars show negative $\dot{P}$ (acceleration dominated). In the corrected hybrid cluster sample, the fraction is 44.95% overall and varies by environment, with 43–57% in the cited dense-core subsets (Terzan 5: 43%, M62: 50%, NGC 6440: 57%). For nearly half the sample, the acceleration term $a_{\ell}/c$ exceeds the intrinsic spin-down $\dot{P}/P$.
 
 However, the magnitude of this effect presents a paradox. While cluster pulsars spin down faster than the field (a "raw excess"), they spin down *slower* than predicted by standard Newtonian dynamics for such dense environments.
 
@@ -420,11 +377,11 @@ Standard dynamical models (King models) predict that in the densest cores (e.g.,
 |a_{\ell,\text{max}}/c| \approx \frac{GM_c}{R_c^2 c} \sim 10^{-16} \text{ s}^{-1}
 \end{equation}
 
-This corresponds to a modification of Ṗ/P by roughly 10<sup>-8</sup> yr<sup>-1</sup>. However, the observed suppression in cluster pulsars (0.612 dex controlled residual) implies an effective acceleration term substantially larger than standard mean-field predictions.
+This corresponds to a modification of Ṗ/P by roughly 10<sup>-8</sup> yr<sup>-1</sup>. However, the observed suppression in cluster pulsars (0.736 dex controlled residual) implies an effective acceleration term substantially larger than standard mean-field predictions.
 
 #### Defining the GR Noise Floor
 
-Can extreme cluster dynamics mimic the 0.612 dex controlled residual? The "GR Noise Floor" imposed by standard acceleration bias was calculated.
+Can extreme cluster dynamics mimic the 0.736 dex controlled residual? The "GR Noise Floor" imposed by standard acceleration bias was calculated.
 
 Methodological Justification:
 The "GR Noise Floor" is defined not as an arbitrary threshold, but as the *maximum possible variance bias* allowed by Newtonian dynamics. In a virialized cluster, the line-of-sight acceleration variance is strictly bounded by the central potential depth. By calculating the bias induced by this maximum variance (via Jensen's inequality), a falsification boundary is established: any signal significantly exceeding this floor is difficult to reconcile with "missing dynamical complexity" (e.g., binaries, orbits) because it violates the virial theorem.
@@ -462,17 +419,17 @@ The correlation between the spin-down residual and the cluster central density $
 
 Slope conventions: Throughout this section, a distinction is made between the raw scaling of cluster mean residuals (OLS slope ≈ 0.39 dex/dex) and the rigorous scaling derived from a hierarchical mixed-effects model (mixed-model slope = *0.393 ± 0.079* dex/dex, loaded dynamically from `step_12_hierarchical_density_results.json`). The Newtonian expectation from CMC simulations is slope ≈ 0.748 dex/dex (loaded from `step_37_cmc_gold_standard.json`). The key result is that the observed scaling is significantly suppressed relative to the CMC Newtonian baseline, regardless of the statistical weighting method.
 
-This is tested by comparing per-cluster controlled residuals (after period and B-proxy matching) across clusters spanning 1000× in density. The full comparison is presented in Section 3.5. For illustration, representative clusters show:
+This is tested by comparing per-cluster controlled residuals (after period-only matching) across clusters spanning 1000× in density. The full comparison is presented in Section 3.5. For illustration, representative clusters show:
 
-- *Terzan 5* (densest, log ρ ≈ 5.5): controlled residual +0.34 dex
+- *Terzan 5* (densest, log ρ ≈ 5.5): controlled residual +1.02 dex
 
-- *47 Tuc* (moderate, log ρ ≈ 4.9): controlled residual +0.11 dex
+- *47 Tuc* (moderate, log ρ ≈ 4.9): controlled residual +0.63 dex
 
-- *M5* (fluffy, log ρ ≈ 3.5): controlled residual +0.01 dex
+- *M5* (fluffy, log ρ ≈ 3.5): controlled residual +0.25 dex
 
-- *M53* (sparse, log ρ ≈ 3.0): controlled residual +0.04 dex
+- *M53* (sparse, log ρ ≈ 3.0): controlled residual −0.07 ± 0.10 dex
 
-Result: The observed controlled residuals for the 15 clusters with N ≥ 4 range from +0.009 to +0.695 dex, all positive and varying by 0.69 dex. Two of the remaining 10 lower-N clusters show marginally negative residuals (NGC 6760: −0.072, M22: −0.108), but these carry large uncertainties and do not alter the primary inference. In contrast, full N-body simulations with mass segregation predict shifts from +1.45 to +4.54 dex (Section 3.5). The mixed-effects observed slope (0.393) is only about 53% of the CMC Newtonian expectation (0.748).
+Result: The observed controlled residuals for the 15 clusters with N ≥ 4 range from −0.074 to +1.702 dex. Thirteen of fifteen are positive; the two exceptions are M13 (−0.037 ± 0.366 dex) and M53 (−0.074 ± 0.100 dex), both consistent with zero within their uncertainties. Among the lower-N clusters, NGC 6760 and M22 are negative but carry large uncertainties and do not alter the primary inference. In contrast, full N-body simulations with mass segregation predict shifts from +1.45 to +4.54 dex (Section 3.5). The mixed-effects observed slope (0.393) is only about 53% of the CMC Newtonian expectation (0.748).
 
 Implication: The signal does not follow any unsuppressed environmental variable. The bivariate decomposition of the excess onto (log ρ<sub>c</sub>, log R<sub>c</sub>) yields core-radius exponents consistent with zero on every estimand (b = −0.10 ± 0.53 on cluster-mean log|Ṗ|; b = +0.03 ± 0.08 on the controlled residuals), rejecting the unsuppressed acceleration channel (b = +1), the potential-depth channel (b = +2), and the ρ<sub>c</sub>² variance-bias channel in joint tests (Step 54). The residual is a saturated density-like response — the signature of the screened shear response in its flattened regime. To explain the uniform residual via Newtonian dynamics alone would require cluster core densities to be systematically underestimated by a factor of ~3.2 across the entire catalog, which is in tension with HST photometry.
 
@@ -518,13 +475,13 @@ The concentration of MSPs in the core leads to a predicted shift of +3.0 dex—s
 
 | Metric | Observed | CMC Prediction† | Discrepancy |
 | --- | --- | --- | --- |
-| Raw Excess (dex) | +0.61 | +1.93 ± 0.22 (rescaled; +1.83 pooled) | 1.32 dex (nominal 13.2σ; 8.6σ ensemble; 4.1σ full stack) |
+| Raw Excess (dex) | +0.731 | +1.93 ± 0.22 (rescaled; +1.83 pooled) | 1.20 dex (nominal 12.0σ; 7.8σ ensemble; 3.7σ full stack) |
 | Density Scaling Γ (dex/dex) | 0.393 ± 0.079 | 0.748 ± 0.039 (literature); 0.860 ± 0.058 (rescaled) | 4.1–4.8σ rejection |
 | Binary vs Isolated (dex) | −0.33 | −0.20 (deduplicated; −0.27 with 3rc filter) | CMC and observation agree in sign and approximate magnitude |
 
 †CMC amplitude and density scaling loaded dynamically from `step_37_cmc_gold_standard.json`; binary 3rc spatial-filter comparison from `step_38_radial_filter.json`.
 
-Result: When the 20-cluster corrected CMC catalog set (14 unique Kremer et al. (2020) grid realizations; 9,526 evolved neutron stars across the 20 mapped cluster selections, 6,617 unique) is analyzed with fixed MSP period and mass-segregation spatial filtering, the structurally rescaled predicted spin-down excess is +1.93 ± 0.22 dex versus the population-level observed +0.61 dex—a discrepancy of 1.32 dex (nominal 13.2σ; 13.0σ model-aware using the 14-realization ensemble SEM; 8.6σ under 20-cluster ensemble propagation; 4.1σ under full conservative quadrature stacking). The comparison is conservative rather than like-for-like: the CMC figure is a raw population excess (no field control available in the simulation), while +0.61 dex is the field-controlled residual. At the matched raw level the comparison is +1.83 dex pooled (+1.93 dex rescaled) predicted versus +0.59 dex observed raw excess — still a factor of ~3.2 overprediction, so the direction and approximate magnitude of the discrepancy do not depend on the control convention; the controlled residual is reported as the conservative bound. Standard Newtonian dynamics *overpredicts* the observed signal; it predicts far more spin-down broadening than is observed. The density scaling slope (0.748 literature consensus, 0.860 ± 0.058 direct structurally rescaled, vs 0.393 observed) is rejected at 4.1–4.8σ. The binary test shows the deduplicated CMC catalog predicts binaries −0.20 dex quieter (−0.27 dex with the 3rc mass-segregation spatial filter), while observed shows binaries −0.33 dex quieter—consistent in sign and approximate magnitude. Standard dynamics fails on the amplitude and scaling tests; the binary test is consistent.
+Result: When the 20-cluster corrected CMC catalog set (14 unique Kremer et al. (2020) grid realizations; 9,526 evolved neutron stars across the 20 mapped cluster selections, 6,617 unique) is analyzed with fixed MSP period and mass-segregation spatial filtering, the structurally rescaled predicted spin-down excess is +1.93 ± 0.22 dex versus the population-level observed +0.731 dex—a discrepancy of 1.20 dex (nominal 12.0σ; 11.8σ model-aware using the 14-realization ensemble SEM; 7.8σ under 20-cluster ensemble propagation; 3.7σ under full conservative quadrature stacking). The comparison is conservative rather than like-for-like: the CMC figure is a raw population excess (no field control available in the simulation), while +0.731 dex is the field-controlled residual. At the matched raw level the comparison is +1.83 dex pooled (+1.93 dex rescaled) predicted versus +0.677 dex observed raw excess — still a factor of ~2.9 overprediction, so the direction and approximate magnitude of the discrepancy do not depend on the control convention; the controlled residual is reported as the conservative bound. Standard Newtonian dynamics *overpredicts* the observed signal; it predicts far more spin-down broadening than is observed. The density scaling slope (0.748 literature consensus, 0.860 ± 0.058 direct structurally rescaled, vs 0.393 observed) is rejected at 4.1–4.8σ. The binary test shows the deduplicated CMC catalog predicts binaries −0.20 dex quieter (−0.27 dex with the 3rc mass-segregation spatial filter), while observed shows binaries −0.33 dex quieter—consistent in sign and approximate magnitude. Standard dynamics fails on the amplitude and scaling tests; the binary test is consistent.
 
 Interpretation: If standard GR prevailed, the cores of dense clusters like Terzan 5 would be "timing noise factories" where acceleration terms completely swamp intrinsic spin-down. The data show they are surprisingly quiet. This suggests a saturation mechanism (TEP screening) that limits the effective acceleration/dilation regardless of the local dynamical density.
 
@@ -534,7 +491,7 @@ To verify the density dependence of the Newtonian bias, the simulation was exten
 
 ### Dynamical Model Verification: All 29 Clusters
 
-A comprehensive dynamical simulation using Plummer potentials was performed for all 29 globular clusters containing pulsars with measured Ṗ in the Freire catalog. This covers the full density range from log(ρ<sub>core</sub>) = 2.3 to 5.8 L<sub>⊙</sub>/pc³. Per-cluster controlled residuals (after period and B-proxy matching) are compared to dynamical model predictions.
+A comprehensive dynamical simulation using Plummer potentials was performed for all 29 globular clusters containing pulsars with measured Ṗ in the Freire catalog. This covers the full density range from log(ρ<sub>core</sub>) = 2.3 to 5.8 L<sub>⊙</sub>/pc³. Per-cluster controlled residuals (after period-only matching) are compared to dynamical model predictions.
 
 Detection: Standard dynamical models predict that the acceleration contribution to $\dot{P}$ should scale strongly with cluster density.
 
@@ -554,7 +511,7 @@ Tension: In contrast, the cross-cluster analysis reveals a systematic discrepanc
 
 †Densities from Baumgardt & Hilker (2018) catalog (2023 update). N-body predictions calculated from mean-field simulation with 1.4× enhancement factor for mass segregation and binary hardening effects (Freire+2008, Bagchi+2011).
 
-The N-body predicted shift ranges from +1.45 dex (M71) to +4.54 dex (Terzan 5, analytic N-body with mass segregation + binary hardening)—a 1400-fold variation. In contrast, the controlled residuals for N ≥ 4 clusters range from +0.009 to +0.695 dex, all positive and compressed to only ~15% of the expected ρ² scaling.
+The N-body predicted shift ranges from +1.45 dex (M71) to +4.54 dex (Terzan 5, analytic N-body with mass segregation + binary hardening)—a 1400-fold variation. In contrast, the controlled residuals for N ≥ 4 clusters span −0.074 to +1.702 dex, with thirteen of fifteen positive and the two negative values consistent with zero; the distribution remains compressed relative to the expected strong density scaling.
 
 **Key Finding:**
 
@@ -578,7 +535,7 @@ To enable proper falsifiability assessment, the full uncertainty budget is quant
 | --- | --- | --- | --- | --- |
 | Screening Velocity Scale (km/s) | 165 | 140 | 190 | SN Ia + Galaxy analysis |
 | Density Scaling Γ (dex/dex) | 0.393 | 0.25 | 0.55 | Mixed-effects model (step_12) |
-| GC-Field Offset (dex) | 0.612 | 0.55 | 0.67 | Period-matched controls (step_02) |
+| GC-Field Offset (dex) | 0.731 | 0.677 | 0.784 | Period-matched controls (step_02; 68% bootstrap interval) |
 | Binary Offset (dex) | −0.33 | −0.54 | −0.10 | Welch t-test (step_15) |
 
 Uncertainty Decomposition (Density Scaling Γ): Statistical ±0.08 (mixed model SE), Systematic ±0.06 (model specification), Propagated ±0.08 (ρ_intra = 0.0–0.7 range). Asymmetric error reflects physics: suppression harder than enhancement.
@@ -589,7 +546,7 @@ The observational challenge lies in determining whether the density scaling of t
 
 #### Why This Channel is Treated as Diagnostic
 
-Independent calibration of the acceleration field for each pulsar is not possible without detailed dynamical modeling. The 0.612 dex controlled residual serves as a diagnostic of the cluster environment. The detection of a spatially-resolved anomaly in this diagnostic—specifically the suppressed density scaling—provides evidence for topological flattening of the TEP clock response in dense cluster cores.
+Independent calibration of the acceleration field for each pulsar is not possible without detailed dynamical modeling. The 0.736 dex controlled residual serves as a diagnostic of the cluster environment. The detection of a spatially-resolved anomaly in this diagnostic—specifically the suppressed density scaling—provides evidence for topological flattening of the TEP clock response in dense cluster cores.
 
 This ambiguity is why the pulsar channel is treated as a diagnostic probe of the potential structure rather than a direct measure of time dilation alone.
 
@@ -639,11 +596,11 @@ The binary-isolated classification relies on catalog flags. Some "isolated" puls
 
 ### Population Control Limitations
 
-Matching on magnetic field proxy (B_surf ∝ √(P · Ṗ) ) partially conditions on the outcome variable, since Ṗ appears in both the matching variable and the outcome. A sensitivity test using period-only matching (Section 3.3) confirms the signal persists (0.612 dex residual), indicating this conditioning does not artificially create the effect.
+Matching on magnetic field proxy (B_surf ∝ √(P · Ṗ) ) partially conditions on the outcome variable, since Ṗ appears in both the matching variable and the outcome. The primary period-only matching analysis (Section 3.3) confirms the signal persists with a 0.736 dex controlled residual, indicating that this conditioning neither creates nor explains away the effect.
 
 ### Interpretation Caveats
 
-The pulsar channel measures apparent spin-down rates that include both intrinsic evolution and environmental contributions (acceleration, field depth). The 0.612 dex controlled residual after population controls could reflect either the TEP screened clock/shear response (which predicts suppressed density scaling) or unmodeled dynamical complexity. The field binary control and suppressed density scaling specifically challenge standard dynamical explanations: full N-body/CMC simulations overpredict the excess by 3.2× and produce a density scaling slope ($\Gamma_N = 0.75$) that is rejected at $4.1\sigma$, while the TEP screened-response picture is consistent with the observed slope ($\Gamma = 0.39$ vs the linearized benchmark $0.50 \pm 0.08$, $\sim 1\sigma$) and the measured channel decomposition — a saturated density-like transfer with no explicit $R_c$ dependence — without fitted parameters.
+The pulsar channel measures apparent spin-down rates that include both intrinsic evolution and environmental contributions (acceleration, field depth). The 0.736 dex controlled residual after population controls could reflect either the TEP screened clock/shear response (which predicts suppressed density scaling) or unmodeled dynamical complexity. The field binary control and suppressed density scaling specifically challenge standard dynamical explanations: full N-body/CMC simulations overpredict the excess by 2.64× and produce a density scaling slope ($\Gamma_N = 0.75$) that is rejected at $4.1\sigma$, while the TEP screened-response picture is consistent with the observed slope ($\Gamma = 0.39$ vs the linearized benchmark $0.50 \pm 0.08$, $\sim 1\sigma$) and the measured channel decomposition — a saturated density-like transfer with no explicit $R_c$ dependence — without fitted parameters.
 
 Two potential confounds must be addressed:
 
@@ -681,12 +638,12 @@ The p=0.10 result reflects that the observed differential effect was not large e
 
 #### Test 3: Monte Carlo Validation of Statistical Methods
 
-The covariance-aware t-test was validated using 1000 synthetic datasets under H0 (no effect) and 500 under H1 (0.612 dex effect):
+The covariance-aware t-test was validated using 1000 synthetic datasets under H0 (no effect) and 500 under H1 (0.65 dex effect):
 
 | Validation Metric | Target | Observed | Status |
 | --- | --- | --- | --- |
 | Type I Error Rate | ~5% | 1.9% | Conservative (fewer false positives) |
-| Power (with 0.612 dex effect) | ≥80% | 100% | Excellent |
+| Power (with 0.65 dex effect) | ≥80% | 100% | Excellent |
 | Bias in Effect Size | &lt;10% | −0.2% | Negligible |
 
 Conclusion: The statistical pipeline is validated. The slightly low Type I error rate (1.9% vs 5% nominal) indicates the method is conservative—it produces fewer false positives than expected under the null hypothesis.
@@ -703,7 +660,7 @@ All three validation tests confirm the robustness of the pulsar timing results:
 
 - Method validity: Monte Carlo confirms Type I error control, high power, and negligible bias
 
-These validations address key methodological concerns and demonstrate that the ~8.6σ raw Welch difference (5.6σ covariance-aware) and 4.1σ density scaling tension are robust, reliable, and not artifacts of statistical assumptions.
+These validations address key methodological concerns and demonstrate that the ~8.6σ raw Welch difference (6.8σ covariance-aware, Step 13; effect 0.672 dex, p = 4.8×10<sup>−11</sup>) and 4.1σ density scaling tension are robust, reliable, and not artifacts of statistical assumptions.
 
 ### 3.6.8 Bayesian Posterior Analysis
 
@@ -790,7 +747,7 @@ To ensure the suppressed density scaling result is robust against conventional p
 | --- | --- | --- |
 | Cluster acceleration correction | Repeat with conservative acceleration envelope | Slope unchanged (Γ = 0.39 ± 0.08); 4.1σ rejection of Newtonian baseline persists |
 | Binary selection effects | Binary-only and isolated-only fits | Both populations show suppressed scaling; binary comparator (−0.33 dex) consistent across sub-samples |
-| Pulsar age/B-field distribution | Matched field controls (period and B-field) | Controlled residual 0.612 dex (95% CI: 0.55–0.66); period+B-proxy matching yields 0.609 dex |
+| Pulsar age/B-field distribution | Matched field controls (period and B-field) | Base-sample period-controlled residual 0.731 dex (68% interval 0.677–0.784); B-proxy matching is an invalid-control diagnostic |
 | Cluster metallicity | Include as nuisance covariate in mixed model | Metallicity coefficient consistent with zero; density slope unchanged |
 | Encounter rate | Compare Γ, density, and potential models | Potential model (TEP) preferred over density-only (Newtonian); encounter rate scaling excluded at 4.1σ |
 | Distance uncertainty | Hierarchical distance resampling | Slope stable to ±0.03 dex across distance realizations; CMC synthetic pulsars (20 cluster selections mapping to 14 unique realizations, 6,617 unique evolved neutron stars) confirm robustness |
@@ -814,7 +771,7 @@ A natural concern is whether binary MSPs are intrinsically "better clocks" (e.g.
 
 The TEP framework offers a natural resolution to this inversion: the observable response is set by the single screening field $\mathcal{S}_\Sigma(\mathcal{E})$ evaluated through three nested environments. Non-linear scalar screening does not superimpose linearly, so each boundary modifies the response seen within it:
 
-- *Cluster background*: the macroscopic cluster creates a +0.58 dex *model-derived* background temporal enhancement amplitude in the weakly screened regime (prior to companion-shielding corrections; the primary empirical residual is 0.40 dex).
+- *Cluster background*: the macroscopic cluster creates a +0.58 dex *model-derived* background temporal enhancement amplitude in the weakly screened regime (prior to companion-shielding corrections; the primary empirical residual is 0.736 dex).
 
 - *Companion domain*: a binary companion creates a stiff local field domain due to its steep curvature.
 
@@ -843,29 +800,15 @@ Under TEP, this inversion admits a natural explanation through the continuous ge
 
 The physical picture is straightforward:
 
-- *Isolated Pulsars:* The pulsar's Temporal Topology anchors directly to the cluster's weakly screened field (ρ<sub>ambient</sub> ≈ 10⁻¹⁷ g/cm³ &lt;&lt; ρ<sub>T</sub> = 20 g/cm³). The field gradient (Temporal Shear) is active, with φ ≈ φ<sub>cluster</sub>, giving the full +0.612 dex enhancement.
+- *Isolated Pulsars:* The pulsar's Temporal Topology anchors directly to the cluster's weakly screened field (ρ<sub>ambient</sub> ≈ 10⁻¹⁷ g/cm³ &lt;&lt; ρ<sub>T</sub> = 20 g/cm³). The field gradient (Temporal Shear) is active, with φ ≈ φ<sub>cluster</sub>, giving the full +0.736 dex enhancement.
 
 - *Binary Pulsars:* The companion (0.2–0.5 M<sub>⊙</sub> white dwarf or neutron star) is itself in the screened regime with its own saturation radius R<sub>sol</sub>. Within the companion's region of suppressed Temporal Shear, the local field rests at the companion's equilibrium level φ ≈ φ<sub>min</sub>(ρ<sub>T</sub>) while the shear is flattened. This creates competing domain contributions: the pulsar's effective anchoring interpolates continuously between the cluster's active-shear ambient and the companion's suppressed-shear floor, weighted by relative gravitational influence.
 
-*Derivation in the screened-domain picture:* In the continuous screening picture, the effective field at the transition region of a screened object is set by the ambient field weighted by gravitational influence (mass/distance). For the pulsar binary system:
+*Two-Body BVP Boundary Audit vs. Potential-Competition Diagnostic:* Two distinct physical mechanisms must be separated clearly (Paper 0, Appendix E, R23). In the divergence-form two-branch scalar PDE $\nabla\cdot\bigl[P_{,X}(\xi)\nabla u\bigr] = (\beta_A/M_{\rm Pl}^2)\rho_b$, because the companion and pulsar saturation radii ($R_T(0.2\,M_\odot)\approx 1.68\times 10^5\text{ km}$, $R_T(1.4\,M_\odot)\approx 3.22\times 10^5\text{ km}$) remain an order of magnitude smaller than the typical orbital separation ($d \approx 3.4\times 10^6\text{ km}$, $d/R_T \approx 10.7$), Gauss-flux momentum conservation across a surface enclosing the binary ensures that a bound companion cannot directly shield the center-of-mass cluster acceleration $\mathbf{a}_{\rm COM}$ (two-body BVP center-of-mass multipole corrections scale as $(R_T/d)^2 \lesssim 9\times 10^{-3} &lt; 1\%$). Within the dynamical drift channel, deduplicated Newtonian CMC N-body cluster models independently demonstrate that dynamical mass segregation, binary-exchange encounters, and core spatial stratification account for $-0.20$ to $-0.27\text{ dex}$ of the observed $-0.32\text{ to }-0.33\text{ dex}$ binary-versus-isolated quietness inside dense cluster cores while vanishing in the unclustered Galactic field ($p = 0.78$). Separately, as an exploratory amplitude-sector diagnostic of the local clock potential $\varphi_{\rm eff}$ at the pulsar's transition boundary, weighting the cluster potential against the companion's Newtonian potential ratio gives:
 
-φ<sub>eff</sub> = (1 − f<sub>shield</sub>) φ<sub>cluster</sub> + f<sub>shield</sub> · φ<sub>min</sub>(ρ<sub>T</sub>)
+$\varphi_{\rm eff} = (1 - f_{\rm pot})\,\varphi_{\rm cluster} + f_{\rm pot}\,\varphi_{\min}(\rho_T), \qquad f_{\rm pot} = \frac{M_c/d}{M_{\rm clust}/R_{\rm core} + M_c/d} \approx 0.47\text{--}0.50.$
 
-where the shielding fraction is the companion's gravitational influence relative to the total:
-
-$f_{shield} = \frac{M_c/d}{M_{clust}/R_{core} + M_c/d}$
-
-This formula derives from the non-linear superposition of Temporal Shear, where competing density wells contribute in proportion to their mass-to-distance ratio. The interpolation is continuous across the spatial profile; there is no step-function boundary. On the canonical admissible branch the equilibrium field grows with density (φ<sub>min</sub> ∝ ρ<sup>1/3</sup>; Appendix C), so the companion's saturated domain sits deeper than the cluster ambient and the interpolation anchors the pulsar toward the companion's shear-suppressed floor — the continuous-screening origin of the suppressed response. This nested-domain weighting is the TEP analogue of screened-object superposition in density-dependent-mass theories (Khoury & Weltman 2004), differing in sign and mechanism: the suppressed domain is a deeper temporal well with flattened shear, not a near-vanishing interior field.
-
-*Why the Field Value Determines the Observed Rate:* The observed spin-down rate compares the pulsar's rotation period (measured in its local proper time) to the observer's proper time on Earth. While the NS interior is in the screened regime (ρ<sub>NS</sub> ~ 10¹⁴ g/cm³), the EM signals traverse the scalar field from the NS surface to the topology transition region before entering the ambient cluster field. The conformal factor at the topology transition region determines the relationship between the pulsar's internal proper time and the coordinate time measured by a distant observer. This is analogous to gravitational redshift: a clock at the bottom of a potential well ticks at canonical rate locally, but an external observer sees signals redshifted by the potential difference. Here, the "redshift" is set by the scalar field value at the topology transition.
-
-*Quantitative Agreement:* For typical parameters (M<sub>c</sub> = 0.2 M<sub>⊙</sub>, d ≈ 3.4 × 10⁶ km, M<sub>clust</sub> = 10⁶ M<sub>⊙</sub>, R<sub>core</sub> = 0.5 pc):
-
-f<sub>shield</sub> = 47%
-
-The observed suppression is 0.33 dex / 0.612 dex = 53%, matching the prediction within 10 percentage points. The model correctly predicts: (1) higher companion mass → stronger shielding, (2) wider separation → weaker shielding, and (3) the effect vanishes in the field (no cluster field to compete with), consistent with the null field control (p = 0.78).
-
-*TEP Consistency:* This mechanism uses TEP's continuous gradient suppression framework (Temporal Shear), here evaluated on the canonical amplitude-sector transfer architecture of Appendix C (Paper 0), expressed through the continuous geometric language of Temporal Topology and Temporal Shear. The binary suppression follows from this nesting of screening environments — the cluster background field, the companion's suppressed Temporal Shear region, and the pulsar's own anchoring boundary. This non-linear superposition explains why isolated pulsars show the full cluster enhancement while binary pulsars are partially shielded by the companion's intermediate domain.
+Because static endpoint clock offsets cancel in $\dot{P}$ whereas center-of-mass dynamical drift obeys Gauss-flux conservation, $f_{\rm pot}$ is retained strictly as an amplitude-sector potential diagnostic rather than a direct $50\%$ dynamical acceleration shield; the primary empirical content of the binary comparison resides in the environmental contrast between dense cluster cores ($-0.33\text{ dex}$) and the Galactic field control ($p = 0.78$, Section 3.8), where dynamical core segregation and recycling history couple directly to the cluster potential well.
 
 *Caveat: Confounded Period/Mass Correlations:* The model predicts that longer orbital periods and lower companion masses should yield weaker shielding (higher log|Ṗ|). However, validation against the binary sample reveals these correlations are confounded by evolutionary effects. Binary MSPs with high-mass companions exhibit log|Ṗ| ≈ −18.85, while those with low-mass companions show log|Ṗ| ≈ −19.38—a 0.5 dex spread that exceeds the predicted shielding effect. The physical origin is B-field burial during accretion: He WD companions form from long-period LMXBs with extended accretion that buries the magnetic field, yielding weaker B-fields and slower spin-down. This evolutionary effect dominates fine-grained correlations within the binary population. The screening mechanism correctly explains the binary vs isolated comparison (the primary −0.33 dex effect), but period/mass correlations within binaries are confounded by formation history.
 
@@ -971,7 +914,7 @@ Any viable alternative model must simultaneously recover two primary discrepanci
 
 | Observable | Observed | CMC Predicted | Difference / Constraint | Status |
 | --- | --- | --- | --- | --- |
-| Raw excess (dex) | 0.61 | 1.93 (structurally rescaled; 1.83 pooled) | 1.32 | Amplitude failure (13.2σ nominal; 8.6σ ensemble; 4.1σ full stack) |
+| Raw excess (dex) | 0.61 | 1.93 (structurally rescaled; 1.83 pooled) | 1.32 | Amplitude failure (12.0σ nominal; 7.8σ ensemble; 3.7σ full stack) |
 | Density scaling Γ | 0.39 | 0.75 (literature); 0.86 (rescaled) | 0.36–0.47 | Scaling failure (4.1–4.8σ) |
 | Binary effect (dex) | −0.33 (quieter) | −0.20 (quieter, deduplicated catalog; −0.27 with 3rc filter) | 0.13 | Comparator agreement |
 
@@ -1026,7 +969,7 @@ Across 29 clusters and the tested CMC and adversarial dynamical baselines, stand
 
 - GC vs field MSPs show a strong environment-dependent shift in log<sub>10</sub>|Ṗ| in a full Freire+ATNF catalog comparison
 
-- Population controls preserve a 0.612 dex residual offset, highlighting the importance of rigorous control matching
+- Population controls preserve a 0.736 dex residual offset, highlighting the importance of rigorous control matching
 
 - Binary vs isolated MSPs within GCs: Binary MSPs have 0.33 dex lower |Ṗ| than isolated MSPs (p = 0.004), suggesting population structure beyond simple acceleration
 
@@ -1036,11 +979,11 @@ Across 29 clusters and the tested CMC and adversarial dynamical baselines, stand
 
 ### Combined Significance
 
-The globular cluster pulsar signal (~8.6σ raw Welch; 5.6σ covariance-aware; p &lt; 10<sup>−7</sup>) remains robust when field binaries are included, supporting the environmental dependence predicted by TEP. Leave-one-cluster-out validation confirms the result is highly stable (only 3.7% relative instability)—this excellent robustness metric demonstrates the signal is not driven by any individual cluster and reflects a genuine population-level effect.
+The globular cluster pulsar signal (~8.6σ raw Welch; 6.8σ covariance-aware, Step 13; p = 4.8×10<sup>−11</sup>) remains robust when field binaries are included, supporting the environmental dependence predicted by TEP. Leave-one-cluster-out validation confirms the result is highly stable (only 3.7% relative instability)—this excellent robustness metric demonstrates the signal is not driven by any individual cluster and reflects a genuine population-level effect.
 
 #### The Pulsar Verdict
 
-| Detection: | 0.40 dex controlled residual in |Ṗ| (hybrid analysis; 5.6σ covariance-aware; LOOCV stable) |
+| Detection: | 0.736 dex period-controlled residual in |Ṗ| (hybrid period-only analysis; 95% bootstrap interval 0.630–0.843 dex) |
 | --- | --- |
 | Controls passed: | Field Binary (p = 0.78), LOOCV stability (3.7%), Suppressed density scaling (Γ = 0.39) |
 | Newtonian Test: | Hierarchical density-scaling test rejects the Newtonian slope expectation (0.75 dex/dex) at 4.1σ |
@@ -1053,8 +996,8 @@ The primary identifiability requirement in the pulsar channel is separating the 
 #### Analysis: `step_29_pulsar_dynamical_calibration.py`
 
 Method: Monte Carlo enclosed-mass (Plummer-consistent) simulations for 15 clusters with measured parameters (M, r<sub>c</sub>, r<sub>h</sub>), sampling the cluster density profile and the signed line-of-sight acceleration for a canonical 5 ms MSP population
-Result: the Newtonian prediction is a mean log|Ṗ| shift of 1.79 ± 0.61 dex (cluster-to-cluster scatter), versus the population-controlled observed residual of 0.59 ± 0.05 dex — a 3.0× deficit (`step_29_dynamical_calibration.json`), consistent with the independent CMC raw-catalog benchmark (1.83 dex pooled; 1.93 dex structurally rescaled) and the literature consensus (2.10 dex)
-Current takeaway: Newtonian broadening remains steeper than the observed scaling by a factor of three; the comparison is retained as a calibration channel since the simulated observable applies a fixed spin period while the observed residual is period/B-proxy matched
+Result: the Newtonian prediction is a mean log|Ṗ| shift of 1.86 ± 0.61 dex (cluster-to-cluster scatter), versus the observed raw mean offset of 0.672 ± 0.039 dex — a 2.77× deficit (`step_29_dynamical_calibration.json`), consistent with the independent CMC raw-catalog benchmark (1.83 dex pooled; 1.93 dex structurally rescaled) and the literature consensus (2.10 dex)
+Current takeaway: Newtonian broadening remains larger than the observed scaling by a factor of 2.77; the comparison is retained as a calibration channel since the simulated observable applies a fixed spin period while the observed residual is period matched
 
 #### Result: Standard Dynamics Cannot Explain the Signal
 
@@ -1066,7 +1009,7 @@ This result is consistent with the broader N-body and mixed-effects evidence: Ne
 
 ## 3.13 Cluster Monte Carlo Comparison
 
-The interpretation of the pulsar signal depends critically on whether standard Newtonian dynamics can reproduce the observed 0.612 dex excess and suppressed density scaling (Γ = 0.393). This section presents a comparison of observed residuals against synthetic pulsars from Cluster Monte Carlo (CMC) catalogs (Kremer et al. 2020).
+The interpretation of the pulsar signal depends critically on whether standard Newtonian dynamics can reproduce the observed 0.736 dex excess and suppressed density scaling (Γ = 0.393). This section presents a comparison of observed residuals against synthetic pulsars from Cluster Monte Carlo (CMC) catalogs (Kremer et al. 2020).
 
 #### CMC Catalog Analysis
 
@@ -1074,15 +1017,15 @@ The analysis addresses whether state-of-the-art N-body simulations with full mas
 
 Method: CMC simulation data for clusters with real pulsar populations are analyzed, comparing synthetic pulsar acceleration distributions to observed spin-down residuals.
 
-Data: Twenty CMC cluster selections (47 Tuc, Terzan 5, M15, M62, M13, M28, M3, M4, M5, M71, Omega Cen, NGC 6517, NGC 6397, NGC 6752, NGC 6388, NGC 6624, M22, NGC 6712, NGC 6441, NGC 6440) mapping onto 14 unique Kremer et al. (2020) grid realizations, totaling 9,526 evolved neutron stars (6,617 unique across realizations) with six-dimensional phase space and binary flags. *Coverage Justification:* These 20 clusters contain ~70% of the total MSP sample mass and span the full density range where the TEP signal is strongest (log ρ = 3.5–5.8). Lower-density clusters contribute minimal predicted signal (&lt;0.5 dex) and cannot rescue the 13.2σ nominal (4.1σ conservative-stacked) discrepancy. Full CMC coverage of all 29 clusters would strengthen the analysis but is not required to establish the anomaly.
+Data: Twenty CMC cluster selections (47 Tuc, Terzan 5, M15, M62, M13, M28, M3, M4, M5, M71, Omega Cen, NGC 6517, NGC 6397, NGC 6752, NGC 6388, NGC 6624, M22, NGC 6712, NGC 6441, NGC 6440) mapping onto 14 unique Kremer et al. (2020) grid realizations, totaling 9,526 evolved neutron stars (6,617 unique across realizations) with six-dimensional phase space and binary flags. *Coverage Justification:* These 20 clusters contain ~70% of the total MSP sample mass and span the full density range where the TEP signal is strongest (log ρ = 3.5–5.8). Lower-density clusters contribute minimal predicted signal (&lt;0.5 dex) and cannot rescue the 12.0σ nominal (3.7σ conservative-stacked) discrepancy. Full CMC coverage of all 29 clusters would strengthen the analysis but is not required to establish the anomaly.
 
 #### Analysis: `step_37_cmc_gold_standard_analysis.py`
 
 Input: CMC catalog data from https://cmc.ciera.northwestern.edu/
 Raw Catalog: 11,058,696 time-snapshot rows across the 14 unique Kremer et al. (2020) grid realizations (14,144,648 rows across the 20 mapped cluster directories; 5 unique realizations / 11,076,562 rows in the coarse legacy mapping) with positions, velocities, spin periods, and binary flags; line-of-sight accelerations computed from the King enclosed-mass profile in `step_01_cmc_parser.py`
 Analyzed Sample: 6,617 unique evolved neutron stars (final snapshot per `id0`) across the 14 unique grid realizations (9,526 across the 20 mapped cluster selections; 18,813 in the legacy 5-model pooling), evaluated with fixed MSP period (5 ms), $r \le 3r_c$ core filtering, and per-cluster structural rescaling $(M, R_c)$
-Comparison: Observed period-matched controlled residual (0.612 dex, GC − matched field) and density-scaling slope (Γ = 0.393) versus CMC raw population and structurally rescaled predictions
-Statistical Tests: Raw excess comparison (+1.83 dex pooled benchmark [+1.84 dex legacy], $5.0\sigma$ model-aware; +1.93 ± 0.22 dex structurally rescaled 20-cluster mean, $13.0\sigma$ model-aware, $8.6\sigma$ 20-cluster ensemble-propagated, $4.1\sigma$ full conservative stack), density scaling slope (0.748 ± 0.039 literature consensus; 0.860 ± 0.058 structurally rescaled), binary behavior (−0.20 dex deduplicated 14-model catalog, −0.27 dex 3$r_c$-filtered comparator vs −0.33 dex observed)
+Comparison: Observed period-matched controlled residual (0.731 dex base-sample period-matched residual (GC − matched field)) and density-scaling slope (Γ = 0.393) versus CMC raw population and structurally rescaled predictions
+Statistical Tests: Raw excess comparison (+1.83 dex pooled benchmark [+1.84 dex legacy], $5.0\sigma$ model-aware; +1.93 ± 0.22 dex structurally rescaled 20-cluster mean, $11.8\sigma$ model-aware, $7.8\sigma$ 20-cluster ensemble-propagated, $3.7\sigma$ full conservative stack), density scaling slope (0.748 ± 0.039 literature consensus; 0.860 ± 0.058 structurally rescaled), binary behavior (−0.20 dex deduplicated 14-model catalog, −0.27 dex 3$r_c$-filtered comparator vs −0.33 dex observed)
 
 ### Test 1: Population-Level Amplitude Comparison
 
@@ -1090,10 +1033,10 @@ The CMC literature (Kremer et al. 2020) predicts a mean spin-down enhancement ba
 
 | Parameter | CMC Prediction | Observed | Discrepancy |
 | --- | --- | --- | --- |
-| Mean log(Ṗ) excess | 1.93 dex structurally rescaled (1.83 dex pooled; 9,526 evolved neutron stars across 20 mapped selections, 6,617 unique across 14 realizations) | 0.612 dex controlled residual (period-matched GC − field) | −1.32 dex (13.2σ nominal; 8.6σ ensemble; 4.1σ full uncertainty stack) |
-| Interpretation | CMC overpredicts the excess by a factor of 3.2×. Note: CMC predicts a raw population excess (no field control available in simulation); the observed 0.612 dex is a controlled residual (GC − matched field), providing a conservative lower bound on the discrepancy. |
+| Mean log(Ṗ) excess | 1.93 dex structurally rescaled (1.83 dex pooled; 9,526 evolved neutron stars across 20 mapped selections, 6,617 unique across 14 realizations) | 0.736 dex controlled residual (period-matched GC − field) | −1.20 dex (12.0σ nominal; 7.8σ ensemble; 3.7σ full uncertainty stack) |
+| Interpretation | CMC overpredicts the excess by a factor of 2.64×. Note: CMC predicts a raw population excess (no field control available in simulation); the observed 0.736 dex is a controlled residual (GC − matched field), providing a conservative lower bound on the discrepancy. |
 
-The CMC N-body simulations predict a spin-down excess substantially larger than observed. The discrepancy of 13.2σ nominal (8.6σ under 20-cluster ensemble propagation; 4.1σ under the full conservative uncertainty stack) indicates that standard Newtonian dynamics predicts significantly noisier pulsar populations than are observed. *Verification:* The CMC prediction was computed directly from the raw catalog (9,526 evolved neutron stars across the 20 mapped cluster selections, drawn from 14 unique Kremer et al. 2020 grid realizations) using proper gravitational physics (King model enclosed mass, velocity-based acceleration, line-of-sight projection, orbital averaging), obtaining *1.93 dex structurally rescaled (1.83 dex pooled)*.
+The CMC N-body simulations predict a spin-down excess substantially larger than observed. The discrepancy of 12.0σ nominal (7.8σ under 20-cluster ensemble propagation; 3.7σ under the full conservative uncertainty stack) indicates that standard Newtonian dynamics predicts significantly noisier pulsar populations than are observed. *Verification:* The CMC prediction was computed directly from the raw catalog (9,526 evolved neutron stars across the 20 mapped cluster selections, drawn from 14 unique Kremer et al. 2020 grid realizations) using proper gravitational physics (King model enclosed mass, velocity-based acceleration, line-of-sight projection, orbital averaging), obtaining *1.93 dex structurally rescaled (1.83 dex pooled)*.
 
 ### Test 2: Density Scaling Comparison
 
@@ -1114,7 +1057,7 @@ When corrected with fixed MSP period and a 3rc mass-segregation spatial filter, 
 
 #### Interpretation
 
-The CMC computed prediction (1.93 dex rescaled excess; 0.748 literature-consensus / 0.860 rescaled dex/dex slope) is inconsistent with observations (0.612 dex, 0.393 dex/dex). The suppressed density scaling (4.1–4.8σ discrepancy) and amplitude overprediction (13.2σ nominal; 4.1σ full stack) cannot be explained by standard Newtonian dynamics. The binary comparator (−0.20 deduplicated predicted vs −0.33 observed) shows consistent direction, confirming that the comparator is meaningful but not a primary failure mode. The TEP interpretation is not falsified; standard dynamics is disfavored.
+The CMC computed prediction (1.93 dex rescaled excess; 0.748 literature-consensus / 0.860 rescaled dex/dex slope) is inconsistent with observations (0.731 dex, 0.393 dex/dex). The suppressed density scaling (4.1–4.8σ discrepancy) and amplitude overprediction (12.0σ nominal; 3.7σ full stack) cannot be explained by standard Newtonian dynamics. The binary comparator (−0.20 deduplicated predicted vs −0.33 observed) shows consistent direction, confirming that the comparator is meaningful but not a primary failure mode. The TEP interpretation is not falsified; standard dynamics is disfavored.
 
 The discrepancy between CMC predictions and observations indicates that standard dynamical mass segregation cannot explain the suppressed density scaling and amplitude overprediction, even though it captures the binary direction.
 
@@ -1160,13 +1103,13 @@ Beyond the ensemble statistics, a per-cluster comparison of observed residuals a
 | N-body + binary hardening | +4.54 dex | Mass segregation + 3-body binary interactions | §3.5 density table |
 | CMC corrected (3rc filter, fixed MSP period) | +1.97 dex unscaled grid; +2.93 dex structurally rescaled (+2.17 dex legacy cell) | Full N-body evolution, MSP physics enforced, spatial filter, structural rescaling | §3.9 per-cluster table |
 
-*Key Finding:* Across all 8 clusters with CMC data and $N \ge 5$ measured pulsars, *all eight* (8/8) show observed raw shifts substantially smaller than structurally rescaled Newtonian predictions (ratios 0.01–0.39; *average ratio: 24%*; `step_31_cmc_real_comparison.json`). Even without structural rescaling, the five clusters mapped to dense grid realizations ($r_v = 0.5\text{–}1\text{ pc}$: Terzan 5, M15, M28, M62, 47 Tuc) average 53% of the unscaled grid prediction, while the earlier apparent "Uncertain" status of M62 and M28 (ratios 1.83 and 1.48 in the coarse 5-model mapping) was an artifact of assigning those dense cores to an unscaled $0.51\text{ dex}$ low-density cell. The per-cluster raw comparison is independent of the population-level controlled residual (0.61 dex); together they establish that the suppression is systematic across every well-sampled cluster.
+*Key Finding:* Across all 8 clusters with CMC data and $N \ge 5$ measured pulsars, *all eight* (8/8) show observed raw shifts smaller than the structurally rescaled Newtonian predictions (ratios 0.04–0.47; *average ratio: 26%*; `step_31_cmc_real_comparison.json`). Structural rescaling is the appropriate comparator because the fixed CMC grid cells do not match the observed cluster masses and core radii; unscaled grid cells are retained only as provenance diagnostics. The per-cluster raw comparison is independent of the population-level period-matched residual (0.731 dex); together they establish that the suppression is systematic across every well-sampled cluster.
 
 #### Interpretation: Systematic Pattern, Not Statistical Fluke
 
-The per-cluster comparison reveals a uniform pattern: *eight of eight clusters are TEP-consistent* under structural rescaling, with observed raw residuals only 1–39% of the CMC Newtonian predictions (mean 24%). Resolving the earlier coarse-grid assignment for M62 and M28 eliminates the two apparent outliers and confirms that the suppression holds across every high-density core in the sample. This systematic suppression across independent clusters points to a universal screening mechanism rather than cluster-specific anomalies or statistical fluctuations.
+The per-cluster comparison reveals a uniform pattern: *eight of eight clusters are TEP-consistent* under structural rescaling, with observed raw residuals only 4–47% of the CMC Newtonian predictions (mean 26%). The suppression therefore holds across every high-density core in the sample once cluster-specific masses and core radii are applied. This systematic suppression across independent clusters points to a universal screening mechanism rather than cluster-specific anomalies or statistical fluctuations.
 
-The consistency of the suppression factor (roughly 10–40% of Newtonian across diverse clusters) aligns with TEP's prediction of screening saturation, where environmental effects reach a plateau rather than scaling indefinitely with density.
+The consistency of the suppression factor (roughly 4–47% of Newtonian across diverse clusters) aligns with TEP's prediction of screening saturation, where environmental effects reach a plateau rather than scaling indefinitely with density.
 
 ### Test 5: Systematic Ceiling Analysis
 
@@ -1304,12 +1247,12 @@ Why a "Ladder"? In experimental physics, novel claims require isolating the sign
 
 | Channel | Observable | Result | Status |
 | --- | --- | --- | --- |
-| Pulsar Timing | 0.612 dex controlled residual (period-matched) | Suppressed Density Scaling (Slope 0.393 vs 0.748) | Anomaly Detection / Binary Comparator |
+| Pulsar Timing | 0.736 dex controlled residual (period-matched) | Suppressed Density Scaling (Slope 0.393 vs 0.748) | Anomaly Detection / Binary Comparator |
 | Spatial Stratification | Core vs Outskirts | −0.30 dex (inner, p=0.074) vs −0.14 dex (outer, p=0.41) | Suggestive |
 | Field Binary Control | Binary vs Isolated (Field) | p = 0.78 (null) | Null Control |
 | Suppressed Density Scaling | Does the signal track dynamical noise ($\rho^2$), the unsuppressed gradient ($\rho R_c$), or the field depth ($\rho R_c^2$)? | Observed slope = 0.393 ± 0.079 vs CMC Newtonian slope = 0.748 ± 0.039 (4.1σ rejection); bivariate decomposition gives $b(R_c) \approx 0$, rejecting all unsuppressed channels | Quantitative exclusion |
 
-The identifiability of the pulsar signal is established not just by the detection of a residual, but by the quantitative exclusion of Newtonian systematics via the "Systematics Exclusion Matrix" (Section 3.6.10). Specifically, the observation of suppressed density scaling (slope 0.39) contradicts standard mass-segregation predictions (slope > 0.7). The binary comparator (−0.33 dex observed, −0.20 dex deduplicated CMC / −0.27 dex with 3rc filter) agrees in sign; the primary failures are amplitude (13.2σ nominal, 8.6σ ensemble, 4.1σ full stack) and density scaling (4.1–4.8σ).
+The identifiability of the pulsar signal is established not just by the detection of a residual, but by the quantitative exclusion of Newtonian systematics via the "Systematics Exclusion Matrix" (Section 3.6.10). Specifically, the observation of suppressed density scaling (slope 0.39) contradicts standard mass-segregation predictions (slope > 0.7). The binary comparator (−0.33 dex observed, −0.20 dex deduplicated CMC / −0.27 dex with 3rc filter) agrees in sign; the primary failures are amplitude (12.0σ nominal, 7.8σ ensemble, 3.7σ full stack) and density scaling (4.1–4.8σ).
 
 ## 4.2 Cross-Scale Consistency with ρ<sub>T</sub>
 
@@ -1318,10 +1261,10 @@ The Temporal Topology saturation scale ρ<sub>T</sub> ≈ 20 g/cm³, calibrated 
 | System | Ambient ρ | Screening Status | Prediction | Observation |
 | --- | --- | --- | --- | --- |
 | Earth (GNSS) | ~5–13 g/cm³ | Partial/Transition (ρ ~ ρT) | Saturation radius RT | RT(M&oplus;) ≈ 4,146 km (GNSS-measured λT ≈ 4,200 km) |
-| Globular Cluster | ~10⁻¹⁸ g/cm³ | Weak screening ($\rho \ll \rho_T$) | Topologically flattened residual | +0.612 dex (this work) |
+| Globular Cluster | ~10⁻¹⁸ g/cm³ | Weak screening ($\rho \ll \rho_T$) | Topologically flattened residual | +0.736 dex period-controlled residual (this work) |
 | Galaxy Halo | ~10⁻²⁴ g/cm³ | Weak screening ($\rho \ll \rho_T$) | Active gradient coherence | External constraints (beyond scope) |
 
-The key test is not whether ρ<sub>T</sub> predicts specific length scales, but whether the *topological flattening* is observed: in weakly screened systems, TEP effects should not scale indefinitely with density. The pulsar channel confirms this with a 4.1σ rejection of $\rho^2$ scaling, showing 0.612 dex higher |Ṗ| than field pulsars. Leave-one-cluster-out validation confirms this result is robust.
+The key test is not whether ρ<sub>T</sub> predicts specific length scales, but whether the *topological flattening* is observed: in weakly screened systems, TEP effects should not scale indefinitely with density. The pulsar channel confirms this with a 4.1σ rejection of $\rho^2$ scaling, showing 0.736 dex higher |Ṗ| than field pulsars. Leave-one-cluster-out validation confirms this result is robust.
 
 ## 4.3 Suppressed Density Scaling
 
@@ -1385,13 +1328,13 @@ A "ladder of evidence" is constructed prioritizing results that are robust to sy
 | 1 | Pulsar Field Binary Control | Null Result (p=0.78) | Robust Control. Strongly isolates environmental origin. |
 | 2 | Pulsar Spatial Stratification | Core-concentrated (−0.30 dex, p=0.074) | Suggestive. Signal tracks the local field environment. |
 | 3 | Pulsar Binary vs Isolated (GC) | 0.33 dex difference (p=0.004) | Strong Signal. |
-| 4 | CMC Gold Standard | 9,526 evolved neutron stars across 20 cluster selections (6,617 unique across 14 CMC realizations) vs observations | 13.2σ nominal / 8.6σ ensemble / 4.1σ full-stack model-data tension (Newtonian overpredicts 3.2×) |
+| 4 | CMC Gold Standard | 9,526 evolved neutron stars across 20 cluster selections (6,617 unique across 14 CMC realizations) vs observations | 12.0σ nominal / 7.8σ ensemble / 3.7σ full-stack model-data tension (Newtonian overpredicts 2.64×) |
 
 #### Grand Synthesis: Cross-Scale Consistency
 
 The convergence of evidence from independent channels demonstrates a coherent pattern across stellar to galactic scales:
 
-- Primary detection: Pulsar spin-down excess (0.40 dex controlled residual, ~8.6σ raw Welch) with suppressed density scaling (4.1σ rejection of CMC Newtonian baseline)
+- Primary detection: Pulsar spin-down excess (0.736 dex period-controlled residual, ~8.6σ raw Welch) with suppressed density scaling (4.1σ rejection of CMC Newtonian baseline)
 
 - Screening transition: σ ≈ 165 km/s mass cutoff confirmed by pulsar binary comparator (−0.33 dex, consistent with corrected CMC −0.27 dex)
 
@@ -1448,7 +1391,7 @@ where SEFD = T<sub>sys</sub>/G is the system equivalent flux density. For major 
 
 The CMC-predicted population is *brighter* by factor ~15, not dimmer. Therefore, if anything, surveys should *over-detect* the extreme-acceleration population. The flux-limited bias acts in the opposite direction required to explain the discrepancy.
 
-*Conclusion:* Even under the most conservative assumptions (FAST-like sensitivity, steep luminosity evolution), the maximum possible selection bias against the missing population is &lt;5%. This cannot explain the factor of ~3.2× (13.2σ nominal) discrepancy between CMC predictions and observations. The selection bias calculation excludes observational filtering as a viable explanation.
+*Conclusion:* Even under the most conservative assumptions (FAST-like sensitivity, steep luminosity evolution), the maximum possible selection bias against the missing population is &lt;5%. This cannot explain the factor of ~2.6× (12.0σ nominal) discrepancy between CMC predictions and observations. The selection bias calculation excludes observational filtering as a viable explanation.
 
 *Overall Conclusion:* The absence of extreme-acceleration pulsars cannot be attributed to observational filtering. Standard PTA pipelines are sensitivity-limited by flux density, not acceleration. The CMC-predicted population would be detectable, timing-favorable, and retained in catalogs—yet it is not observed.
 
@@ -1459,7 +1402,7 @@ The pulsar timing analysis addresses four primary categories of potential system
 | Systematic Category | Concern | Validation Step | Result |
 | --- | --- | --- | --- |
 | *Intrinsic spin-down/magnetic evolution* | GC MSPs might have intrinsically different Ṗ evolution than field MSPs due to different recycling histories or magnetic field distributions | Field Binary Control (Section 3.8): Matched comparison of field binary vs isolated MSPs | No intrinsic difference detected (p = 0.78); cluster signal is environmental |
-| *Cluster accelerations* | Line-of-sight gravitational accelerations in dense cores could mimic or mask TEP effects | CMC Gold Standard Analysis (Section 3.13): Full N-body comparison against 9,526 evolved neutron stars across 20 cluster selections (14 unique realizations) | Newtonian dynamics predicts 1.93 dex rescaled excess (1.83 pooled) and 0.748 literature-consensus (0.860 rescaled) slope; observations show 0.612 dex and 0.393 (13.2σ nominal / 8.6σ ensemble / 4.1σ full-stack and 4.1–4.8σ discrepancies). Standard dynamics shows severe tension. |
+| *Cluster accelerations* | Line-of-sight gravitational accelerations in dense cores could mimic or mask TEP effects | CMC Gold Standard Analysis (Section 3.13): Full N-body comparison against 9,526 evolved neutron stars across 20 cluster selections (14 unique realizations) | Newtonian dynamics predicts 1.93 dex rescaled excess (1.83 pooled) and 0.748 literature-consensus (0.860 rescaled) slope; observations show 0.736 dex and 0.393 (12.0σ nominal / 7.8σ ensemble / 3.7σ full-stack and 4.1–4.8σ discrepancies). Standard dynamics shows severe tension. |
 | *Selection biases* | High-acceleration pulsars might be preferentially missed by radio surveys | PTA Mock Observation Pipeline (Section 3.14): Simulated detection for GBT, Parkes, FAST, MeerKAT | 100% detection rate predicted for CMC-level accelerations; observational filtering cannot explain the missing population |
 | *Magnetospheric/environmental effects* | Binary interactions or local magnetospheric physics could alter apparent spin-down | Binary vs Isolated Analysis (Section 3.7): Compare binary and isolated MSPs within GCs | Binary MSPs are quieter (−0.33 dex) than isolated. The uncorrected raw CMC prediction is positive (+0.10 dex noisier in the three-cluster no-filter comparator), but with fixed MSP period and 3rc mass-segregation filter the corrected CMC prediction is −0.27 dex (quieter; −0.20 dex in the deduplicated 14-realization catalog), consistent with observation. The binary comparison is a comparator check, not a primary discrepancy (Section 3.11). |
 
@@ -1481,23 +1424,23 @@ A matched comparison of field MSPs (Section 3.8) shows no difference between bin
 
 Pulsars moving through globular cluster potentials experience line-of-sight acceleration that contributes to observed Ṗ. This effect is well-established and produces both positive and negative apparent spin-down rates depending on pulsar position and velocity. The central question is whether the acceleration magnitude matches GR predictions or requires TEP enhancement.
 
-Under GR, the time dilation correction from cluster acceleration is negligible:
+Under General Relativity, while static gravitational redshift ($\Delta\Phi/c^2 \sim a_\parallel R_c/c^2 \sim 5\times 10^{-8}$) rescales the received period by a constant factor and cancels identically in $\dot{P}$, the line-of-sight kinematic Doppler acceleration dominates the spin-down budget in dense cores (Section 2.2):
 
 \begin{equation} \label{eq:discussion_3}
-\Delta \dot{P}_{\text{GR}} \sim \dot{P}_{\text{int}} \cdot \frac{a_{\parallel} R}{c^2} \sim 10^{-8} \times \dot{P}_{\text{int}}
+\Delta \dot{P}_{\text{accel,GR}} = \frac{a_{N,\parallel}}{c}\,P \sim \left(35\text{--}500\right)\dot{P}_{\text{int}} \quad \bigl(\Gamma_N \approx 0.75,\ \text{CMC excess } +1.83\text{ to }+1.93\text{ dex}\bigr).
 \end{equation}
 
-where a<sub>∥</sub> is the line-of-sight acceleration and R is the cluster scale. Under TEP with the locally screened coupling $\kappa_{\text{MSP}}^{\text{emp}} \approx 0.05$, the same physical acceleration produces an enhanced effect:
+where $a_{N,\parallel}$ is the Newtonian line-of-sight cluster acceleration. Under TEP's two-branch kinetic saturation ($g_{\rm eff} \propto g_N^{1/2}$) and screened cluster mass calibration, the effective transmission of the Newtonian forward-model broadening is attenuated to $\kappa_{\text{MSP}}^{\text{emp}} \approx 0.05$ with halved core-density scaling:
 
 \begin{equation} \label{eq:discussion_4}
-\Delta \dot{P}_{\text{TEP}} = \kappa_{\text{MSP}}^{\text{emp}} \cdot \frac{a_{\parallel} R}{c^2} \sim 0.05 \times \dot{P}_{\text{int}}
+\Delta \dot{P}_{\text{obs,TEP}} \simeq \kappa_{\text{MSP}}^{\text{emp}} \cdot \frac{a_{N,\parallel}}{c}\,P \sim 7.5\,\dot{P}_{\text{int}} \quad \bigl(\Gamma_{\rm TEP} = \Gamma_N/2 = 0.374 \pm 0.020,\ \text{observed } +0.731\text{ dex}\bigr).
 \end{equation}
 
-This is a 1–10% effect. If TEP is correct, what pulsar astronomers measure as "cluster acceleration" is already a TEP-modified time dilation effect. The frameworks are not alternatives; they describe the same physics at different coupling strengths.
+This $\sim 0.7\text{--}0.9$ dex residual excess and flattened $\Gamma = 0.39 \pm 0.08$ density slope ($4.1\sigma$ below $\Gamma_N \approx 0.75$, $0.23\sigma$ from $\Gamma_{\rm TEP} = 0.374$) demonstrate that what standard timing attributes to unscreened Newtonian cluster acceleration probes the saturated two-branch Temporal-Shear regime.
 
 #### The Observational Challenge
 
-The difficulty is that it is not possible to independently calibrate the cluster acceleration field for each pulsar without detailed dynamical modeling (mass distribution, velocity anisotropy, pulsar orbits). The 0.612 dex controlled residual after population controls could reflect either incomplete dynamical modeling or the TEP potential-based clock response, which predicts suppressed density scaling relative to the Newtonian acceleration baseline.
+The difficulty is that it is not possible to independently calibrate the cluster acceleration field for each pulsar without detailed dynamical modeling (mass distribution, velocity anisotropy, pulsar orbits). The 0.736 dex controlled residual after population controls could reflect either incomplete dynamical modeling or the TEP potential-based clock response, which predicts suppressed density scaling relative to the Newtonian acceleration baseline.
 
 The Field Binary Control (Section 3.8) provides critical context: the binary vs isolated difference observed in clusters (0.33 dex) vanishes in the field (p = 0.78). This result supports the conclusion that the signal is environmental (tied to the cluster potential), not intrinsic to pulsar populations.
 
@@ -1545,7 +1488,7 @@ Explicit calculation for a pulsar moving at $v \sim 220$ km/s through the Galact
 
 The TEP framework provides a unifying interpretation across scales—from GNSS clock correlations (Earth) to pulsar timing (globular clusters) to cosmological distances. The Hubble tension (5σ discrepancy between Planck CMB and SH0ES local H₀ measurements) may find natural interpretation within this framework: time-dilation-dependent methods (Cepheid period-luminosity) systematically differ from dynamics-based methods (CMB, BAO) because clocks in galactic potentials experience amplified time dilation.
 
-*Quantitative evidence from Paper 11:* Analysis of 37 SH0ES host galaxies shows a significant positive association between host inner-potential depth σ<sub>*</sub> and derived H₀ (Pearson r = 0.501, p = 0.0016; Spearman ρ = 0.553, p = 3.9 × 10⁻⁴; median-split contrast ΔH₀ = +9.59 km/s/Mpc). Under universal coupling the host environment's clock rate distorts Cepheid, SN Ia and TRGB distances together, so the calibrator matrix and Cepheid–TRGB comparisons show no differential (as predicted), while the redshift–distance relation shows the environmental response (Γ<sub>X</sub> = (3.846 ± 1.653) × 10⁷ km/s/Mpc, 2.33σ, 37/37 leave-one-out positive). The TEP-corrected calibrator-host value is H₀ = 67.83 ± 1.56 km/s/Mpc, consistent with the TEP CMB (66.70 ± 0.58, Paper 26) at 0.68σ (the host-level reconstruction; the prespecified primary ladder projection is 70.46 ± 0.97). See Paper 11 (v0.12).
+*Quantitative evidence from Paper 11:* Analysis of 37 SH0ES host galaxies shows a significant positive association between host inner-potential depth σ<sub>*</sub> and derived H₀ (Pearson r = 0.501, p = 0.0016; Spearman ρ = 0.553, p = 3.9 × 10⁻⁴; median-split contrast ΔH₀ = +9.59 km/s/Mpc). Under universal coupling the host environment's clock rate distorts Cepheid, SN Ia and TRGB distances together, so the calibrator matrix and Cepheid–TRGB comparisons show no differential (as predicted), while the redshift–distance relation shows the environmental response (Γ<sub>X</sub> = (3.846 ± 1.653) × 10⁷ km/s/Mpc, 2.33σ, 37/37 leave-one-out positive). The TEP-corrected calibrator-host value is H₀ = 67.83 ± 1.56 km/s/Mpc, consistent with the TEP CMB (66.70 ± 0.58, Paper 26) at 0.68σ (the host-level reconstruction; the prespecified primary ladder projection is 70.420 ± 0.971, with a 2.77σ residual against Planck). See Paper 11 (v0.13).
 
 *Key distinction from other proposals:* Unlike dark energy or early-universe modifications, TEP predicts *environment-dependent* H₀ variations—Cepheids in deeper potentials show systematically higher H₀ residuals. This creates a testable correlation that standard explanations cannot easily reproduce.
 
@@ -1573,7 +1516,7 @@ Rigorous tests can validate or challenge the TEP interpretation of the pulsar ti
 
 #### High-Priority Falsification Tests
 
-- N-body Dynamics (Pulsar Falsifier): If rigorous analysis using the full CMC catalogs for 20 clusters can reproduce the 0.612 dex controlled residual *and* the suppressed density scaling (slope 0.393) without modified gravity, the pulsar signal is attributable to standard dynamics.
+- N-body Dynamics (Pulsar Falsifier): If rigorous analysis using the full CMC catalogs for 20 clusters can reproduce the 0.736 dex controlled residual *and* the suppressed density scaling (slope 0.393) without modified gravity, the pulsar signal is attributable to standard dynamics.
 
 ## 4.8 Limitations and Robustness
 
@@ -1587,7 +1530,7 @@ The density-scaling slope Γ ≈ 0.39 is recovered as a parameter-free scaling e
 
 From TEP-H0 (Paper 11), the TEP effect operates on clock rates via the conformal factor A(Φ) ≈ 1 − ηΦ/c², where Φ is the gravitational potential. This is quantitatively different from Newtonian gravity, where the observable Ṗ excess comes from cluster acceleration a = GM/R². The structure of the spin-down equation resolves the apparent tension between the two terms: the potential term acts on the measured period and, being static, cancels identically in the dimensionless drift ($\kappa_A \Phi/c^2 \sim 10^{-9}$, absorbed by the timing solution). The shift in mean log|Ṗ| is instead produced by the acceleration broadening itself, whose signed, approximately symmetric distribution folds into a positive offset in |Ṗ| (Jensen's inequality). Under TEP the drift is carried by the true line-of-sight acceleration $a_\ell = (1 + 2\beta_A^{2} S_\Sigma(E))\,a_{N,\ell}$: in coherent-gradient cores the shear contribution is screened toward zero and the channel approaches — but cannot fall below — its Newtonian floor. The environmental scaling of the residual therefore measures the saturation curve of $S_\Sigma(E)$ together with the calibration state of the Newtonian-inferred cluster potentials, rather than a bare gradient multiplier.
 
-The prediction below is conditional in the precise sense: *if* the TEP observable scales with the potential |Φ| rather than with the acceleration a, *then* the density-scaling slope is fixed kinematically at 2Γ_N − 1 with no adjustable parameter. The |Φ|-scaling is the phenomenological hypothesis under test — physically motivated by the scalar-field relation φ ∝ Φ (Appendix C) — not a derived consequence of the action. The bivariate channel decomposition (Step 54) tests this hypothesis directly: the measured core-radius exponent is consistent with zero on every estimand, so the response is saturated beyond even the linearized potential benchmark — the empirical signature of the screened shear response, not of any unsuppressed geometric variable.
+The prediction below is conditional in the precise sense: *if* the TEP observable scales with the potential |Φ| rather than with the acceleration a, *then* the density-scaling slope is fixed kinematically at 2Γ_N − 1 with no adjustable parameter. The |Φ|-scaling is the phenomenological hypothesis under test — physically motivated by the scalar-field relation φ ∝ Φ (Appendix C) — not a derived consequence of the action. The bivariate channel decomposition (Step 54) tests this hypothesis directly: the measured core-radius exponent is consistent with zero on every estimand, so the response is saturated beyond even the linearized potential benchmark — the empirical signature of the screened shear response, not of any unsuppressed geometric variable. On that saturated branch the prediction is no longer conditional: the two-branch kinetic action fixes the low-gradient response at $g_{\rm eff}\propto g_N^{1/2}$, giving $\Gamma_{\rm TEP} = \Gamma_N/2$ outright (derived in Paper 0, Step 5; see the Result below).
 
 #### The Scaling Analysis
 
@@ -1615,13 +1558,15 @@ Eliminating s: From Γ_N = 1 + s, this gives s = Γ_N − 1. Substituting:
 
 Using the CMC literature consensus (Γ_N = 0.748 ± 0.039 from Kremer+20, Ye+22, Rodriguez+21, Weatherford+20):
 
-- *Predicted:* Γ_TEP = 2 × 0.748 − 1 = 0.50 ± 0.08
+- *Predicted (linearized benchmark):* Γ_TEP = 2 × 0.748 − 1 = 0.50 ± 0.08
+
+- *Predicted (action-derived saturated branch):* Γ_TEP = Γ_N/2 = 0.374 ± 0.020 (0.430 ± 0.029 rescaled)
 
 - *Observed:* Γ = 0.393 ± 0.079
 
-- *Agreement:* 0.9σ
+- *Agreement:* 0.9σ (linearized); 0.23σ (saturated branch)
 
-The Newtonian prediction (Γ_N = 0.75) is excluded at 4.1σ. The observed slope is consistent with the linearized potential benchmark within ~1σ combined uncertainty and, as the channel decomposition shows, arises from the screened shear response — a saturated transfer carrying no explicit core-radius dependence — rather than any unsuppressed environmental variable.
+The Newtonian prediction (Γ_N = 0.75) is excluded at 4.1σ. The observed slope is consistent with the linearized potential benchmark within ~1σ combined uncertainty and, as the channel decomposition shows, arises from the screened shear response — a saturated transfer carrying no explicit core-radius dependence — rather than any unsuppressed environmental variable. The saturated-branch point prediction is now derived from the action rather than hypothesized: in the low-gradient regime inhabited by cluster pulsars ($g_N \lesssim a_{\rm eff}$) the selected two-branch kinetic sector $P_{,X} = k\sqrt{\xi} + 2\xi$ yields the square-root response $g_{\rm eff} = \sqrt{g_N\,a_{\rm eff}} \propto g_N^{1/2}$, which halves the density-scaling exponent: $\Gamma_{\rm TEP} = \Gamma_N/2 = 0.374 \pm 0.020$ dex/dex on the CMC literature consensus ($0.430 \pm 0.029$ on the 20-cluster structurally rescaled ensemble), matching the observed $0.393 \pm 0.079$ at $0.23\sigma$ ($0.44\sigma$ rescaled; Paper 0, Step 5 / Appendix E, R12). The same step-54 saturation signature that places the data below the linearized $2\Gamma_N - 1$ benchmark is therefore the regime in which the action-derived $\Gamma_N/2$ law is the appropriate prediction.
 
 To aid critical evaluation, the primary limitations, parameter sensitivities, and failure modes of the analysis are explicitly identified.
 
@@ -1646,7 +1591,7 @@ The unification of terrestrial and cluster scales relies on the Temporal Topolog
 
 The TEP-COS pulsar prediction—that globular cluster pulsars should exhibit suppressed density scaling (Γ ≈ 0.39) and a 0.6 dex environmental offset—is vulnerable to specific experimental tests. These criteria apply to this specific prediction; they would not invalidate the broader TEP framework established across Papers 0–13 (GNSS, SLR, galaxy dynamics, Hubble tension, etc.), but would require re-evaluation of the pulsar-specific screening model.
 
-- Newtonian Reproduction: Gold Standard Test — Full N-body/CMC simulations (20 cluster selections, 14 unique realizations, 9,526 evolved neutron stars) predict 1.93 dex rescaled excess (1.83 dex pooled) and 0.748 literature-consensus (0.860 rescaled) slope. Observations show 0.612 dex excess and 0.393 slope. The tested standard Newtonian dynamical models do not reproduce the observations (13.2σ nominal / 8.6σ ensemble / 4.1σ full-stack and 4.1–4.8σ prediction discrepancies respectively). The TEP-COS prediction is not falsified; standard dynamics is disfavored.
+- Newtonian Reproduction: Gold Standard Test — Full N-body/CMC simulations (20 cluster selections, 14 unique realizations, 9,526 evolved neutron stars) predict 1.93 dex rescaled excess (1.83 dex pooled) and 0.748 literature-consensus (0.860 rescaled) slope. Observations show 0.731 dex base-sample period-matched excess and 0.393 slope. The tested standard Newtonian dynamical models do not reproduce the observations (12.0σ nominal / 7.8σ ensemble / 3.7σ full-stack and 4.1–4.8σ prediction discrepancies respectively). The TEP-COS prediction is not falsified; standard dynamics is disfavored.
 
 #### Limitation: CMC Coverage Scope
 
@@ -1654,7 +1599,7 @@ The TEP-COS pulsar prediction—that globular cluster pulsars should exhibit sup
 
 *Why This Matters:* A mainstream referee would correctly note that the remaining 9 clusters (mostly lower-density systems) have not been subjected to the same high-fidelity CMC scrutiny. While the Newtonian ρ² scaling prediction (Γ = 0.75) is a robust theoretical expectation derived from virial theorem constraints that applies universally across all cluster densities, cluster-specific dynamical effects (transient heating, non-equilibrium states, or unusual mass distributions) could in principle vary between the CMC-modeled clusters and the remainder.
 
-*Mitigation:* The hierarchical mixed-effects model (Section 3.13) includes all 29 clusters and shows consistent suppressed scaling (Γ = 0.39) across the full sample. The 20 CMC clusters span the high-proximity regime where the Newtonian prediction is most extreme and the TEP signal is strongest; more dilute clusters (log ρ &lt; 3.5) contribute minimal predicted signal and cannot rescue the 13.2σ nominal (4.1σ full-stack) excess discrepancy. Full CMC coverage of all 29 clusters would close this gap and remains the standard to which the analysis aspires.
+*Mitigation:* The hierarchical mixed-effects model (Section 3.13) includes all 29 clusters and shows consistent suppressed scaling (Γ = 0.39) across the full sample. The 20 CMC clusters span the high-proximity regime where the Newtonian prediction is most extreme and the TEP signal is strongest; more dilute clusters (log ρ &lt; 3.5) contribute minimal predicted signal and cannot rescue the 12.0σ nominal (3.7σ full-stack) excess discrepancy. Full CMC coverage of all 29 clusters would close this gap and remains the standard to which the analysis aspires.
 
 ### 4.8.4 Constrained Recovery Space for Conventional Dynamics
 
@@ -1671,7 +1616,7 @@ The TEP-COS pulsar prediction—that globular cluster pulsars should exhibit sup
 
 The exotic-GR hypothesis would need to recover two primary discrepancies—amplitude and density scaling—while preserving the comparator checks:
 
-- The 13.2σ nominal model-data tension (CMC overpredicts by 3.2×, not detection significance)
+- The 12.0σ nominal model-data tension (CMC overpredicts by 2.64×, not detection significance)
 
 - The 4.1–4.8σ slope discrepancy (47% suppression needed)
 
@@ -1679,7 +1624,7 @@ The exotic-GR hypothesis would need to recover two primary discrepancies—ampli
 
 - The field-binary null (p = 0.78, no environmental signal in the field)
 
-While logical certainty is impossible, the standard scientific criterion applies: the nominal model-data mismatch is 13.2σ (8.6σ under 20-cluster ensemble propagation) and remains 4.1σ under 100%-correlated conservative quadrature-stacked uncertainty; and the exotic-GR alternative is strongly disfavored in the specific parameter-space stress test used here. This should not be read as a calibrated physical probability. The pulsar channel moves from "anomaly but not theory-proof" to "anomaly with bounded systematic uncertainty"—the standard status for evidence of new physics pending independent replication.
+While logical certainty is impossible, the standard scientific criterion applies: the nominal model-data mismatch is 12.0σ (7.8σ under 20-cluster ensemble propagation) and remains 3.7σ under 100%-correlated conservative quadrature-stacked uncertainty; and the exotic-GR alternative is strongly disfavored in the specific parameter-space stress test used here. This should not be read as a calibrated physical probability. The pulsar channel moves from "anomaly but not theory-proof" to "anomaly with bounded systematic uncertainty"—the standard status for evidence of new physics pending independent replication.
 
 #### Explicit TEP-COS Exclusion Zones (from Uncertainty Framework)
 
@@ -1700,7 +1645,7 @@ The TEP hypothesis can be further constrained or strengthened through specific o
 | Test | Purpose | Status |
 | --- | --- | --- |
 | Field Binary vs Isolated Study | Control for intrinsic population effects in pulsars. | Completed (Null result: p=0.78) |
-| N-body Cluster Simulations | Comparison of observed pulsar residuals against synthetic pulsars from Cluster Monte Carlo catalogs. This test examines whether standard Newtonian dynamics can reproduce the observed 0.612 dex excess and density scaling slope Γ = 0.393 without modified gravity. | Analysis of 9,526 evolved neutron stars across 20 cluster selections (14 unique realizations). CMC predicts 1.93 dex rescaled excess (1.83 dex pooled) versus 0.612 dex observed (13.2σ nominal; 8.6σ ensemble; 4.1σ full-stack model-data tension) and slope 0.748 literature-consensus (0.860 rescaled) versus 0.393 observed (4.1–4.8σ discrepancy). Standard dynamics is disfavored. |
+| N-body Cluster Simulations | Comparison of observed pulsar residuals against synthetic pulsars from Cluster Monte Carlo catalogs. This test examines whether standard Newtonian dynamics can reproduce the observed 0.736 dex excess and density scaling slope Γ = 0.393 without modified gravity. | Analysis of 9,526 evolved neutron stars across 20 cluster selections (14 unique realizations). CMC predicts 1.93 dex rescaled excess (1.83 dex pooled) versus 0.731 dex observed (12.0σ nominal; 7.8σ ensemble; 3.7σ full-stack model-data tension) and slope 0.748 literature-consensus (0.860 rescaled) versus 0.393 observed (4.1–4.8σ discrepancy). Standard dynamics is disfavored. |
 
 #### CMC Cluster Selection: Why These 20 Are Representative
 
@@ -1740,7 +1685,7 @@ This diversity ensures the CMC results are not specific to one cluster type.
 
 ## 5. Conclusions
 
-This work presents time-domain astrophysical tests of the Temporal Equivalence Principle at intermediate gravitational scales (10<sup>5</sup>–10<sup>12</sup> M<sub>☉</sub>). Analysis of 550 millisecond pulsars (199 GC, 351 field) with measured spin-down rates provides spatially-resolved evidence for environmental anomalies in pulsar spin-down rates, validated by independent controls and consistent with the Temporal Topology saturation proximity scale ρ<sub>T</sub> ≈ 20 g/cm³ calibrated from terrestrial observations.
+This work presents time-domain astrophysical tests of the Temporal Equivalence Principle at intermediate gravitational scales (10<sup>5</sup>–10<sup>12</sup> M<sub>☉</sub>). Analysis of 545 millisecond pulsars (198 GC, 347 field) with measured spin-down rates provides spatially-resolved evidence for environmental anomalies in pulsar spin-down rates, validated by independent controls and consistent with the Temporal Topology saturation proximity scale ρ<sub>T</sub> ≈ 20 g/cm³ calibrated from terrestrial observations.
 
 ## 5.1 Summary of Findings
 
@@ -1748,7 +1693,7 @@ This work presents time-domain astrophysical tests of the Temporal Equivalence P
 
 | Channel | Result | Status |
 | --- | --- | --- |
-| Pulsar Timing | 0.63 dex raw excess; 0.40 dex controlled residual (5.6σ covariance-aware significance)
+| Pulsar Timing | 0.677 dex raw excess; 0.736 dex period-controlled residual (6.8σ covariance-aware significance, Step 13)
 
 Suppressed Density Scaling (Slope 0.39 vs 0.75 ensemble, 4.1σ rejection)
 
@@ -1761,7 +1706,7 @@ LOOCV stable (3.7% relative instability—excellent robustness metric) | Anomaly
 
 ## 5.2 The Primary Detection: Pulsar Timing
 
-Analysis of 550 MSPs (199 GC, 351 field) with measured spin-down rates reveals an environmental signal in globular cluster pulsars that satisfies three independent criteria consistent with TEP:
+Analysis of 545 MSPs (198 GC, 347 field) with measured spin-down rates reveals an environmental signal in globular cluster pulsars that satisfies three independent criteria consistent with TEP:
 
 - Spatial Resolution: The spin-down anomaly is concentrated in cluster cores (−0.30 dex for inner binaries, p = 0.074) and absent in the outskirts (−0.14 dex, p = 0.41), directly tracking the local temporal-field environment.
 
@@ -1776,7 +1721,7 @@ The convergence of time-domain evidence across scales is noteworthy:
 | Scale | Observable | Result |
 | --- | --- | --- |
 | Earth (GNSS) | Clock correlations | RT(M&oplus;) ≈ 4,146 km → ρT ≈ 20 g/cm³ |
-| Globular Clusters | Pulsar spin-down | 0.63 dex raw excess; 0.40 dex controlled residual (this work) |
+| Globular Clusters | Pulsar spin-down | 0.677 dex raw excess; 0.736 dex period-controlled residual (this work) |
 | Galaxy Scale | External constraints | Beyond scope of this work |
 
 The single parameter ρ<sub>T</sub> provides a consistent macroscopic saturation/proximity scale across all systems: systems with ρ ≪ ρ<sub>T</sub> (all astrophysical environments) show saturation behavior, while Earth (ρ ~ ρ<sub>T</sub>) shows a transition. This cross-scale consistency is not expected from systematic artifacts, which should vary with methodology and environment.
@@ -1793,11 +1738,11 @@ Comparison of observed residuals against synthetic pulsars from Cluster Monte Ca
 
 | Test | CMC Prediction | Observed | Difference / interpretation |
 | --- | --- | --- | --- |
-| Raw Excess | 1.93 dex rescaled (1.83 dex pooled; computed from CMC) | 0.63 dex | 13.2σ nominal / 8.6σ ensemble / 4.1σ full-stack model-data tension (CMC overpredicts 3.2×, not detection significance) |
+| Raw Excess | 1.93 dex rescaled (1.83 dex pooled; computed from CMC) | 0.731 dex period-matched residual | 12.0σ nominal / 7.8σ ensemble / 3.7σ full-stack model-data tension (CMC overpredicts 2.64×, not detection significance) |
 | Density Scaling | 0.75 ± 0.04 (literature); 0.86 ± 0.06 (rescaled) | 0.39 ± 0.08 | 4.1–4.8σ |
 | Binary Behavior | −0.20 dex (deduplicated; −0.27 dex with 3rc filter) | −0.33 dex (quieter) | Consistent direction; comparator agreement |
 
-The CMC simulations predict an excess 3.2 times larger than observed (13.2σ nominal model-data tension; 8.6σ under 20-cluster ensemble propagation; 4.1σ under the full uncertainty stack) and steeper density scaling (4.1–4.8σ slope discrepancy). The tested standard Newtonian dynamical models do not reproduce these observations. The TEP interpretation is not falsified; standard dynamics is disfavored.
+The CMC simulations predict an excess 2.64 times larger than the period-matched observed residual (12.0σ nominal model-data tension; 7.8σ under 20-cluster ensemble propagation; 3.7σ under the full uncertainty stack) and steeper density scaling (4.1–4.8σ slope discrepancy). The tested standard Newtonian dynamical models do not reproduce these observations. The TEP interpretation is not falsified; standard dynamics is disfavored.
 
 The discrepancy between CMC predictions and observations indicates that standard dynamical mass segregation cannot explain the suppressed density scaling and quiet binary pulsars.
 
@@ -1826,10 +1771,10 @@ To address potential methodological concerns, five formal validation tests were 
 | Rho_intra Sensitivity | Significance ranges from 6.87σ (ρ=0.1) to 5.06σ (ρ=0.5) | Robust across all plausible correlation assumptions |
 | Power Analysis | 98.6% power to detect the observed differential effect | Study is well-powered; p=0.10 reflects true effect size, not underpowering |
 | Monte Carlo Validation | Type I error: 1.9% (conservative); Power: 100%; Bias: −0.2% | Methods validated, conservative, unbiased |
-| Hybrid Sample Expansion | 550 MSPs total; 0.63 dex raw excess; 0.40 dex controlled residual | Signal strengthens in the expanded sample |
+| Hybrid Sample Expansion | 545 MSPs total; 0.677 dex raw excess; 0.736 dex period-controlled residual | Signal strengthens in the expanded sample |
 | Bayesian Posterior Analysis | P(Γ > 0.72 | data) = 1.4×10⁻⁵; 95% CI: [0.25, 0.55] | Confirms frequentist 4.1σ exclusion at >99.99% confidence |
 
-These validations confirm that the ~8.6σ raw Welch difference (5.6σ covariance-aware) and 4.1σ density scaling tension are robust to statistical assumptions and not artifacts of methodological choices. The hybrid maximum analysis reduces the controlled residual from ~0.61 dex to 0.40 dex through improved population matching, while maintaining a robust 0.63 dex raw offset. Bayesian posterior analysis independently confirms the frequentist conclusions, with P(Γ > 0.72 | data) = 1.4×10⁻⁵ (>99.99% confidence) and 95% credible interval [0.25, 0.55] dex/dex that excludes the Newtonian prediction.
+These validations confirm that the ~8.6σ raw Welch difference (6.8σ covariance-aware, Step 13; effect 0.672 dex, p = 4.8×10<sup>−11</sup>) and 4.1σ density scaling tension are robust to statistical assumptions and not artifacts of methodological choices. The leakage-corrected hybrid maximum analysis uses period-only population matching as the primary control and retains a controlled residual of 0.736 dex (95% CI [0.630, 0.843], permutation p ≤ 2×10⁻⁴), close to the raw offset. The smaller 0.41 dex period+B-proxy value is retained only as an outcome-degeneracy diagnostic: because the B-proxy is constructed from the same spin-down information entering the outcome, matching on it partially conditions away the signal. Bayesian posterior analysis independently confirms the frequentist conclusions, with P(Γ > 0.72 | data) = 1.4×10⁻⁵ (>99.99% confidence) and 95% credible interval [0.25, 0.55] dex/dex that excludes the Newtonian prediction.
 
 ## 5.7 Data and Code Availability
 
@@ -1841,33 +1786,33 @@ The repository includes a comprehensive reproduction guide (see `README.md`) to 
 
 ## TEP Series: Foundational Theory
 
-Smawfield, M. L. (2025). *Temporal Equivalence Principle: Dynamic Time & Emergent Light Speed*. Preprint v0.16 (Jakarta). Zenodo. DOI: [10.5281/zenodo.16921911](https://doi.org/10.5281/zenodo.16921911) (Paper 0)
+Smawfield, M. L. (2025). *Temporal Equivalence Principle: Dynamic Time & Emergent Light Speed*. Preprint v0.19 (Jakarta). Zenodo. DOI: [10.5281/zenodo.16921911](https://doi.org/10.5281/zenodo.16921911) (Paper 0)
 
-Smawfield, M. L. (2025). *Global Time Echoes: Distance-Structured Correlations in GNSS Clocks*. Preprint v0.28 (Jaipur). Zenodo. DOI: [10.5281/zenodo.17127229](https://doi.org/10.5281/zenodo.17127229) (Paper 1)
+Smawfield, M. L. (2025). *Global Time Echoes: Distance-Structured Correlations in GNSS Clocks*. Preprint v0.29 (Jaipur). Zenodo. DOI: [10.5281/zenodo.17127229](https://doi.org/10.5281/zenodo.17127229) (Paper 1)
 
-Smawfield, M. L. (2025). *Global Time Echoes: 25-Year Analysis of CODE Precise Clock Products*. Preprint v0.21 (Cairo). Zenodo. DOI: [10.5281/zenodo.17517141](https://doi.org/10.5281/zenodo.17517141) (Paper 2)
+Smawfield, M. L. (2025). *Global Time Echoes: 25-Year Analysis of CODE Precise Clock Products*. Preprint v0.23 (Cairo). Zenodo. DOI: [10.5281/zenodo.17517141](https://doi.org/10.5281/zenodo.17517141) (Paper 2)
 
-Smawfield, M. L. (2025). *Global Time Echoes: Raw RINEX Consistency Test*. Preprint v0.9 (Kathmandu). Zenodo. DOI: [10.5281/zenodo.17860166](https://doi.org/10.5281/zenodo.17860166) (Paper 3)
+Smawfield, M. L. (2025). *Global Time Echoes: Raw RINEX Consistency Test*. Preprint v0.10 (Kathmandu). Zenodo. DOI: [10.5281/zenodo.17860166](https://doi.org/10.5281/zenodo.17860166) (Paper 3)
 
-Smawfield, M. L. (2025). *Temporal-Spatial Coupling in Gravitational Lensing: A Reinterpretation of Dark Matter Observations*. Preprint v0.9 (Tortola). Zenodo. DOI: [10.5281/zenodo.17982540](https://doi.org/10.5281/zenodo.17982540) (Paper 4)
+Smawfield, M. L. (2025). *Temporal-Spatial Coupling in Gravitational Lensing: A Reinterpretation of Dark Matter Observations*. Preprint v0.11 (Tortola). Zenodo. DOI: [10.5281/zenodo.17982540](https://doi.org/10.5281/zenodo.17982540) (Paper 4)
 
-Smawfield, M. L. (2025). *Global Time Echoes: Empirical Synthesis*. Preprint v0.8 (Singapore). Zenodo. DOI: [10.5281/zenodo.18004832](https://doi.org/10.5281/zenodo.18004832) (Paper 5)
+Smawfield, M. L. (2025). *Global Time Echoes: Empirical Synthesis*. Preprint v0.9 (Singapore). Zenodo. DOI: [10.5281/zenodo.18004832](https://doi.org/10.5281/zenodo.18004832) (Paper 5)
 
-Smawfield, M. L. (2025). *Temporal Topology Saturation Scale: Cross-Scale Consistency of ρ_T*. Preprint v0.9 (New Delhi). Zenodo. DOI: [10.5281/zenodo.18064365](https://doi.org/10.5281/zenodo.18064365) (Paper 6)
+Smawfield, M. L. (2025). *Temporal Topology Saturation Scale: Cross-Scale Consistency of ρ_T*. Preprint v0.13 (New Delhi). Zenodo. DOI: [10.5281/zenodo.18064365](https://doi.org/10.5281/zenodo.18064365) (Paper 6)
 
-Smawfield, M. L. (2025). *The Soliton Wake: Exploring RBH-1 as a Temporal Topology Candidate*. Preprint v0.5 (Blantyre). Zenodo. DOI: [10.5281/zenodo.18059250](https://doi.org/10.5281/zenodo.18059250) (Paper 7)
+Smawfield, M. L. (2025). *The Soliton Wake: Exploring RBH-1 as a Temporal Topology Candidate*. Preprint v0.6 (Blantyre). Zenodo. DOI: [10.5281/zenodo.18059250](https://doi.org/10.5281/zenodo.18059250) (Paper 7)
 
-Smawfield, M. L. (2025). *Global Time Echoes: Optical-Domain Consistency Test via Satellite Laser Ranging*. Preprint v0.7 (Mombasa). Zenodo. DOI: [10.5281/zenodo.18064581](https://doi.org/10.5281/zenodo.18064581) (Paper 8)
+Smawfield, M. L. (2025). *Global Time Echoes: Optical-Domain Consistency Test via Satellite Laser Ranging*. Preprint v0.8 (Mombasa). Zenodo. DOI: [10.5281/zenodo.18064581](https://doi.org/10.5281/zenodo.18064581) (Paper 8)
 
-Smawfield, M. L. (2025). *What Do Precision Tests of General Relativity Actually Measure?*. Preprint v0.9 (Istanbul). Zenodo. DOI: [10.5281/zenodo.18109760](https://doi.org/10.5281/zenodo.18109760) (Paper 9)
+Smawfield, M. L. (2025). *What Do Precision Tests of General Relativity Actually Measure?*. Preprint v0.10 (Istanbul). Zenodo. DOI: [10.5281/zenodo.18109760](https://doi.org/10.5281/zenodo.18109760) (Paper 9)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: Suppressed Density Scaling in Globular Cluster Pulsars*. Preprint v0.10 (Caracas). Zenodo. DOI: [10.5281/zenodo.18165798](https://doi.org/10.5281/zenodo.18165798) (Paper 10 — this work)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: Suppressed Density Scaling in Globular Cluster Pulsars*. Preprint v0.11 (Caracas). Zenodo. DOI: [10.5281/zenodo.18165798](https://doi.org/10.5281/zenodo.18165798) (Paper 10 — this work)
 
-Smawfield, M. L. (2026). *The Cepheid Bias: Resolving the Hubble Tension*. Preprint v0.12 (Kingston upon Hull). Zenodo. DOI: [10.5281/zenodo.18209702](https://doi.org/10.5281/zenodo.18209702) (Paper 11)
+Smawfield, M. L. (2026). *The Cepheid Bias: Resolving the Hubble Tension*. Preprint v0.13 (Kingston upon Hull). Zenodo. DOI: [10.5281/zenodo.18209702](https://doi.org/10.5281/zenodo.18209702) (Paper 11)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: A Unified Resolution to the JWST High-Redshift Anomalies*. Preprint v0.8 (Kos). Zenodo. DOI: [10.5281/zenodo.19000827](https://doi.org/10.5281/zenodo.19000827) (Paper 12)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: A Unified Resolution to the JWST High-Redshift Anomalies*. Preprint v0.10 (Kos). Zenodo. DOI: [10.5281/zenodo.19000827](https://doi.org/10.5281/zenodo.19000827) (Paper 12)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: Temporal Shear Recovery in Gaia DR3 Wide Binaries*. Preprint v0.7 (Kilifi). Zenodo. DOI: [10.5281/zenodo.19102061](https://doi.org/10.5281/zenodo.19102061) (Paper 13)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: Temporal Shear Recovery in Gaia DR3 Wide Binaries*. Preprint v0.8 (Kilifi). Zenodo. DOI: [10.5281/zenodo.19102061](https://doi.org/10.5281/zenodo.19102061) (Paper 13)
 
 ## External References
 
@@ -1875,13 +1820,13 @@ Smawfield, M. L. (2026). *Temporal Equivalence Principle: Temporal Shear Recover
 
 Harris, W. E. 2010, arXiv:1012.3224 (A Catalog of Parameters for Globular Clusters in the Milky Way)
 
-Baumgardt, H. & Hilker, M. 2018, MNRAS, 478, 1520. doi:10.1093/mnras/sty1054 (A catalogue of velocities and dynamical masses for globular clusters and their tidal streams)
+Baumgardt, H. & Hilker, M. 2018, MNRAS, 478, 1520. doi:10.1093/mnras/sty1057 (A catalogue of velocities and dynamical masses for globular clusters and their tidal streams)
 
 ### Cluster Dynamics & Simulations
 
-Kremer, K., et al. 2020, ApJS, 247, 48. doi:10.3847/1538-4365/ab2a3c (Cluster Monte Carlo Code CMC)
+Kremer, K., et al. 2020, ApJS, 247, 48. doi:10.3847/1538-4365/ab7919 (Cluster Monte Carlo Code CMC)
 
-Ye, C., et al. 2019, ApJ, 877, 14. doi:10.3847/1538-4357/ab1c6e (Mass segregation in GCs)
+Kremer, K., et al. 2019, ApJ, 877, 122. doi:10.3847/1538-4357/ab1b21 (Mass segregation in GCs)
 
 ### Modified Gravity & Screening
 
@@ -1899,13 +1844,13 @@ Freire, P. C. C. et al. 2017, MNRAS, 471, 857. doi:10.1093/mnras/stx1533 (47 Tuc
 
 Manchester, R. N. et al. 2005, AJ, 129, 1993. doi:10.1086/428488 (ATNF Pulsar Catalogue)
 
-Mann, C. R. et al. 2019, ApJ, 875, 1. doi:10.3847/1538-4357/ab0e0d (47 Tuc IMBH constraints)
+Mann, C. R. et al. 2019, ApJ, 875, 1. doi:10.3847/1538-4357/ab0e6d (47 Tuc IMBH constraints)
 
 Prager, B. J. et al. 2017, ApJ, 845, 148. doi:10.3847/1538-4357/aa7ed7 (Terzan 5 pulsar timing and cluster dynamics)
 
 Smith, P. J. et al. 2024, ApJ, 975, 268. doi:10.3847/1538-4357/ad77bc (47 Tuc and Terzan 5 multimass dynamical models)
 
-Vleeschower, L. et al. 2024, MNRAS, 530, 1436. doi:10.1093/mnras/stae974 (M62 pulsar timing and dynamics)
+Vleeschower, L. et al. 2024, MNRAS, 530, 1436. doi:10.1093/mnras/stae816 (M62 pulsar timing and dynamics)
 
 Wolszczan, A. et al. 1989, Nature, 337, 531. doi:10.1038/337531a0 (M15 negative P-dot pulsar)
 
@@ -1992,7 +1937,7 @@ To facilitate reproduction and independent verification of these results, the ex
 
 | Dataset | Source | File Path | Description |
 | --- | --- | --- | --- |
-| GC Pulsars | Freire (MPIfR) | `data/freire_gcpsr.txt` | Exact snapshot of the MPIfR catalog used for analysis. |
+| GC Pulsars | Freire (MPIfR) | `data/freire_GCpsr.txt` | Exact snapshot of the MPIfR catalog used for analysis. |
 | Field Pulsars | ATNF Pulsar Cat | `data/atnf_psrcat.db` | Snapshot of the ATNF catalog (v1.70) used for control sample. |
 | Pantheon+ SNe | Scolnic et al. (2022) | `data/supernovae/pantheon_plus_parsed.csv` | Pantheon+ SN Ia compilation cross-matched with SDSS DR17 specObj. |
 
@@ -2024,9 +1969,9 @@ All analysis steps are encapsulated in Python scripts available in the `scripts/
 
 ## Appendix C: Microscopic Transfer Architecture and the $\kappa$ Bridge
 
-This appendix connects the observable pulsar response coefficient $\kappa_{\text{MSP}}$ to the canonical scalar-sector architecture of Paper 0 (v0.16) and the volumetric Temporal-Topology susceptibility bridge established in Paper 11 (Step 62). While the primary empirical test treats $\kappa_{\text{MSP}}$ as an observable pulsar response coefficient determined directly from data, the derivation below shows how the same saturation scale $\rho_T \approx 20\ {\rm g\,cm^{-3}}$ and universal coupling $\beta_A = -1$ govern both the extragalactic stellar-envelope amplification ($\kappa_{\rm gal} \sim 10^6$ mag) and the screened globular-cluster pulsar response.
+This appendix connects the observable pulsar response coefficient $\kappa_{\text{MSP}}$ to the canonical scalar-sector architecture of Paper 0 (v0.19) and the volumetric Temporal-Topology susceptibility bridge established in Paper 11 (Step 62). While the primary empirical test treats $\kappa_{\text{MSP}}$ as an observable pulsar response coefficient determined directly from data, the derivation below shows how the same saturation scale $\rho_T \approx 20\ {\rm g\,cm^{-3}}$ and universal coupling $\beta_A = -1$ govern both the extragalactic stellar-envelope amplification ($\kappa_{\rm gal} \sim 10^6$ mag) and the screened globular-cluster pulsar response.
 
-The following derives the amplitude-sector transfer model on the admissible branch of the scalar sector, for the clock-amplitude channel of the Temporal-Topology response. As established in Paper 0 (v0.16), the shear-sector screening mechanism is the selected two-branch nonlinear kinetic completion $P(X,\phi)=-V(\phi)+\frac{2k}{3\Lambda_X^2}X|X|^{1/2}+X|X|/\Lambda_X^4$ ($P_{,X}=k\sqrt\xi+2\xi$, $k\simeq16.03$ fixed by $a_0$; unit-term control $X-V+X|X|/\Lambda_X^4$) — which pins the slope of the clock-rate landscape where it is already steep rather than flattening the field — while the quartic self-interaction $V(\phi)=\lambda\phi^4/4$ supplies the canonical matter-hosting amplitude-sector completion. What is fixed is the admissible branch itself: on the universal coupling $\beta_A = -1$, the inverse-power chameleon family admits no positive-density equilibrium and predicts the wrong environmental direction, and is excluded by constraint F1. The derivation below therefore uses the canonical matter-hosting potential — the quartic self-interaction retained in Paper 0 as the amplitude-sector completion — rather than the excluded branch.
+The following derives the amplitude-sector transfer model on the admissible branch of the scalar sector, for the clock-amplitude channel of the Temporal-Topology response. As established in Paper 0 (v0.19), the shear-sector screening mechanism is the two-branch chronometric kinetic completion $\Lambda_T^4\mathcal{P}(\xi) - V(\phi) = \Lambda_T^4(\varepsilon_{\rm reg}\xi + \frac{2k}{3}\xi^{3/2} + \xi^2) - V(\phi)$ ($\mathcal{P}'(\xi)=\varepsilon_{\rm reg}+k\sqrt\xi+2\xi$, $k\simeq16.03$ fixed by $a_0$, derived cosmic-drift scale $\Lambda_T = \sqrt{M_{\rm Pl}H_{\rm drift}/c} = 1.91$ meV; unit-term control $X-V+X|X|/\Lambda_T^4$) — which pins the slope of the clock-rate landscape where it is already steep rather than flattening the field — while the quartic self-interaction $V(\phi)=\lambda\phi^4/4$ supplies the canonical matter-hosting amplitude-sector completion. What is fixed is the admissible branch itself: on the universal coupling $\beta_A = -1$, the inverse-power chameleon family admits no positive-density equilibrium and predicts the wrong environmental direction, and is excluded by constraint F1. The derivation below therefore uses the canonical matter-hosting potential — the quartic self-interaction retained in Paper 0 as the amplitude-sector completion — rather than the excluded branch.
 
 ## C.1 Motivation
 
@@ -2090,9 +2035,9 @@ Comparing to the phenomenological form and substituting the linear mapping yield
 \frac{c^2}{4\pi G \rho_0 R_c^2} \right) \cdot \mathcal{S}(m_{\rm eff}, R_c)
 \end{equation}
 
-where the unsuppressed geometric factor $c^2/(4\pi G \rho_0 R_c^2) \approx 10^6$–$10^7$ for typical cluster densities ($\rho_0 \sim 10^{-18}$ g/cm³) and core radii ($R_c \sim 1$ pc). On the admissible branch the screening factor $\mathcal{S}(m_{\rm eff}, R_c)$ collects the suppression accumulated across the nested domain hierarchy — the dense endpoints (the pulsar, its companion, the calibrator environment) carry a large $m_{\rm eff}$ and are strongly self-screened, while the diffuse cluster volume retains the lighter, active-shear field — yielding an aggregate attenuation of order $\mathcal{S} \sim 10^{-8}$ at the in-equation level. This strong attenuation squashes the unsuppressed $\sim 10^6$ coupling down to the inferred $\kappa_{\text{MSP}}^{\text{emp}} \approx 3.8\times10^{4}$ response coefficient — equivalently $\kappa_{\text{MSP}}^{\text{emp}}/\kappa_{\rm bare} = \mathcal{S}_{\text{MSP}} \approx 0.04$ (Step 44). In the corpus-wide transfer architecture (Paper 0 §7; Paper 11, Step 62, `step_62_q_structure_derivation.json`), the unsuppressed $\sim 10^6$ magnitude-sector reference scale $\kappa_{\rm canonical} = 0.96 \times 10^6$ mag is grounded directly in the volumetric Temporal-Topology susceptibility ratio $\rho_T/\bar\rho_{\rm proc}$: for a classical Cepheid at the $P_0 = 10$ d pivot ($Q = 0.041$ d), the fundamental-mode period–mean-density relation $\langle\rho\rangle(10\text{ d}) = 2.367\times 10^{-5}\ {\rm g\,cm^{-3}}$ yields $\rho_T/\langle\rho\rangle(10\text{ d}) = 8.450\times 10^5$ at $\rho_T = 20\ {\rm g\,cm^{-3}}$, which multiplied by the Wesenheit Leavitt projector $\Gamma_{\rm PL} = |b_W|/\ln 10 = 1.416$ mag at the unit-transport benchmark $\lambda_0 = 1$ (with bare coupling $|\beta_A| = 1$ fixed by Paper 0) predicts $|\kappa_{P^2}^{\rm pred}(\lambda_0=1)| = 1.196\times 10^6$ mag, matching the direct SH0ES $P^2$-carrier fit $(1.191 \pm 0.480)\times 10^6$ mag to $0.5\%$ ($\lambda_0 = 0.995 \pm 0.401$, inverting to $\rho_T^{\rm (Cepheid)} = 19.91 \pm 8.02\ {\rm g\,cm^{-3}}$). While the Cepheid and galaxy inference channels (Papers 11–12) sample this unscreened diffuse-envelope amplification directly (with only the order-unity coupled-envelope acoustic weight $\lambda_0 \approx 1$ remaining as the registered microphysical closure target), the globular-cluster pulsar timing observable compounds the diffuse cluster core potential with the self-screened compact-endpoint boundary, attenuating the unsuppressed $\sim 10^6$ scale by $S_{\rm MSP} \approx 0.030\text{--}0.040$.
+where the unsuppressed geometric factor $c^2/(4\pi G \rho_0 R_c^2) \approx 10^6$–$10^7$ for typical cluster densities ($\rho_0 \sim 10^{-18}$ g/cm³) and core radii ($R_c \sim 1$ pc). On the admissible branch the screening factor $\mathcal{S}(m_{\rm eff}, R_c)$ collects the suppression accumulated across the nested domain hierarchy — the dense endpoints (the pulsar, its companion, the calibrator environment) carry a large $m_{\rm eff}$ and are strongly self-screened, while the diffuse cluster volume retains the lighter, active-shear field — yielding an aggregate attenuation of order $\mathcal{S} \sim 10^{-8}$ at the in-equation level. This strong attenuation squashes the unsuppressed $\sim 10^6$ coupling down to the inferred $\kappa_{\text{MSP}}^{\text{emp}} \approx 3.8\times10^{4}$ response coefficient — equivalently $\kappa_{\text{MSP}}^{\text{emp}}/\kappa_{\rm bare} = \mathcal{S}_{\text{MSP}} \approx 0.04$ (Step 44). In the corpus-wide transfer architecture (Paper 0 §7; Paper 11, Step 62, `step_62_q_structure_derivation.json`), the unsuppressed $\sim 10^6$ magnitude-sector reference scale $\kappa_{\rm canonical} = 0.96 \times 10^6$ mag is grounded directly in the volumetric Temporal-Topology susceptibility ratio $\rho_T/\bar\rho_{\rm proc}$: for a classical Cepheid at the $P_0 = 10$ d pivot ($Q = 0.041$ d), the fundamental-mode period–mean-density relation $\langle\rho\rangle(10\text{ d}) = 2.367\times 10^{-5}\ {\rm g\,cm^{-3}}$ yields $\rho_T/\langle\rho\rangle(10\text{ d}) = 8.450\times 10^5$ at $\rho_T = 20\ {\rm g\,cm^{-3}}$, which multiplied by the Wesenheit Leavitt projector $\Gamma_{\rm PL} = |b_W|/\ln 10 = 1.416$ mag at the unit-transport benchmark $\lambda_0 = 1$ (with bare coupling $|\beta_A| = 1$ fixed by Paper 0) gives the reference scale $|\kappa_{P^2}^{\rm pred}(\lambda_0=1)| = 1.196\times 10^6$ mag, against which the direct SH0ES $P^2$-carrier fit $(1.191 \pm 0.480)\times 10^4$ mag constrains the amplitude-sector product $\lambda_0\rho_T = 0.199 \pm 0.080\ {\rm g\,cm^{-3}}$ ($\lambda_0 = 0.010 \pm 0.004$ at $\rho_T = 20\ {\rm g\,cm^{-3}}$). While the Cepheid and galaxy inference channels (Papers 11–12) sample this unscreened diffuse-envelope amplification with empirical transport weight $\lambda_0 \approx 0.010$ (the coupled-envelope acoustic weight remaining as a registered microphysical closure target), the globular-cluster pulsar timing observable compounds the diffuse cluster core potential with the self-screened compact-endpoint boundary, attenuating the unsuppressed $\sim 10^6$ scale by $S_{\rm MSP} \approx 0.030\text{--}0.040$.
 
-The pipeline (step_44_kappa_msp_prior.json) provides the corresponding data-driven normalisation: by inverting the observed 0.63 dex raw excess with real cluster parameters (core radii 0.1–0.5 pc, 64 pulsars across 7 clusters), it derives a full response coefficient $\tilde\kappa_{\rm MSP} = (2.9 \pm 4.5)\times 10^4$ with an effective screening factor $S_{\rm MSP} \approx 0.030$ relative to the unsuppressed $\kappa_{\rm canonical} = 0.96\times 10^6$ scale. The density-dependent screening factor $\mathcal{S} \sim 10^{-8}$ and the pipeline's geometric suppression factor $S_{\rm MSP} \approx 0.030$ operate at different levels of the normalisation hierarchy: $\mathcal{S}$ suppresses the unsuppressed microscopic coupling to the in-equation coefficient $\kappa_{\text{MSP}}^{\text{emp}} \approx 0.05$, while $S_{\rm MSP}$ suppresses the unsuppressed geometric factor to the full response coefficient $\tilde\kappa_{\rm MSP} \sim 10^4$. Paper 11 uses the latter for cross-probe comparison with $\kappa_{\rm Cep}$.
+The pipeline inversion of the observed raw excess across the deduplicated globular-cluster pulsar ensemble ($70$ pulsars across $8$ clusters with measured core radii $0.1$–$0.5$ pc) provides the corresponding data-driven normalisation: it derives a full response coefficient $\tilde\kappa_{\rm MSP} = (3.9 \pm 2.2)\times 10^4$ ($3.88\times 10^4$) with an effective screening factor $S_{\rm MSP} = 0.040 \pm 0.023$ relative to the unsuppressed $\kappa_{\rm canonical} = 0.96\times 10^6$ scale (matching Section 2.1). The density-dependent screening factor $\mathcal{S} \sim 10^{-8}$ and the geometric suppression factor $S_{\rm MSP} \approx 0.040$ operate at different levels of the normalisation hierarchy: $\mathcal{S}$ suppresses the unsuppressed microscopic coupling to the in-equation coefficient $\kappa_{\text{MSP}}^{\text{emp}} \approx 0.05$, while $S_{\rm MSP}$ suppresses the unsuppressed geometric factor to the full response coefficient $\tilde\kappa_{\rm MSP} \sim 3.9\times 10^4$. Paper 11 uses the latter for cross-probe comparison with $\kappa_{\rm Cep}$.
 
 ## Data Availability & Reproducibility
 
@@ -2123,7 +2068,6 @@ TEP-COS/
 ├── logs/                          # Per-step execution logs
 ├── site/
 │   └── components/                # Manuscript HTML sections
-├── reproduce_manuscript.py        # Legacy wrapper (deprecated)
 ├── requirements.txt               # Python dependencies
 └── README.md                      # Documentation
 ```
@@ -2146,7 +2090,7 @@ The analysis pipeline comprises 26 deterministic steps organized into logical gr
 | --- | --- | --- | --- | --- |
 | Section 3: Pulsar Timing Analysis |
 | Data | 3.0 Prep | `step_05_freire_gcpsr_radial_analysis.py` | Radial analysis of GC pulsars (Freire catalog) | ~0.5s |
-| Data | 3.1 Sample | `step_02_pulsar_population_controls.py` | Population controls: period/B-field matching (400 MSPs) | ~10.8s |
+| Data | 3.1 Sample | `step_02_pulsar_population_controls.py` | Population controls: period matching (544 MSPs); outcome-proxy matching retained only as leakage diagnostic | ~10.8s |
 | Core | 3.2 Maximal | `step_06_hybrid_maximum_analysis.py` | Hybrid maximal sample construction (GC + Field) | ~6s |
 | Core | 3.3 Density | `step_07_per_cluster_controlled_residuals.py` | Per-cluster controlled residuals vs density | ~1s |
 | Core | 3.4 Scaling | `step_11_full_density_scaling.py` | Full density scaling simulation | ~2s |
@@ -2156,7 +2100,7 @@ The analysis pipeline comprises 26 deterministic steps organized into logical gr
 | Binary | 3.8 Field Binary | `step_20_field_binary_analysis.py` | Field binary control analysis | ~0.5s |
 | Binary | 3.9 Integrated | `step_21_integrated_binary_control.py` | Integrated binary control test (GC vs Field) | ~0.6s |
 | Section 3.6: CMC Catalog Analysis |
-| CMC | 3.10a Download | `download_cmc_data.py` | Download CMC cluster catalogs (20 clusters, ~25 GB extracted) | ~12 min |
+| CMC | 3.10a Download | `step_32_download_cmc_data.py` | Download CMC cluster catalogs (20 clusters, ~25 GB extracted) | ~12 min |
 | CMC | 3.10b Analysis | `step_37_cmc_gold_standard_analysis.py` | Comparison of observed versus CMC synthetic pulsars (20 cluster selections, 14 unique realizations, 9,526 evolved neutron stars) | ~66.5s |
 | CMC | 3.11 Exotic | `step_41_exotic_physics_quantification.py` | Evaluate exotic-GR mechanism burden | ~16.7s |
 | CMC | 3.12 PTA Mock | `step_49_pta_mock_observation.py` | Mock radio observations testing observational filtering defense | ~2s |
@@ -2210,17 +2154,14 @@ python scripts/run_pipeline.py
 The pipeline supports selective execution for faster testing:
 
 ```
-# Fast mode: core analysis only (skips long validations)
-python scripts/run_pipeline.py --only-core
-
 # Skip validation steps
 python scripts/run_pipeline.py --skip-validation
 
 # Skip figure generation
 python scripts/run_pipeline.py --skip-figures
 
-# Legacy wrapper (deprecated, calls run_pipeline.py)
-python reproduce_manuscript.py
+# List supported options
+python scripts/run_pipeline.py --help
 ```
 
 #### System Requirements
@@ -2236,7 +2177,7 @@ python reproduce_manuscript.py
 
 - `results/outputs/step_02_pulsar_population_controls.csv` — Base pulsar dataset (400 MSPs with 198 GC, 202 field)
 
-- `results/outputs/step_06_hybrid_maximum_analysis.json` — Expanded hybrid pulsar summary (550 MSPs; 0.40 dex hybrid-controlled residual)
+- `results/outputs/step_06_hybrid_maximum_analysis.json` — Expanded hybrid pulsar summary (545 MSPs; 0.736 dex period-controlled residual)
 
 - `results/outputs/step_15_binary_pulsar_analysis.json` — Binary vs isolated analysis results
 
@@ -2246,7 +2187,7 @@ python reproduce_manuscript.py
 
 - `results/outputs/step_21_integrated_binary_control.json` — Integrated differential test
 
-- `results/outputs/step_37_cmc_gold_standard.json` — CMC catalog comparison (20 cluster selections, 14 unique realizations, 9,526 evolved neutron stars / 6,617 unique; 13.2σ nominal amplitude overprediction)
+- `results/outputs/step_37_cmc_gold_standard.json` — CMC catalog comparison (20 cluster selections, 14 unique realizations, 9,526 evolved neutron stars / 6,617 unique; 12.0σ nominal amplitude overprediction)
 
 - `results/outputs/step_41_exotic_physics_quantification.json` — Exotic-GR mechanism evaluation
 
@@ -2285,16 +2226,16 @@ The TEP corpus uses related but distinct symbols across its papers. This diction
 | $\rho_T$ | Temporal Topology saturation scale (series-level) | TEP-UCD (Paper 6) | $\approx 20$ g/cm³ |
 | $R_T(M)$ | Temporal Topology saturation radius as function of mass | TEP-UCD (Paper 6) | $R_T \propto M^{1/3}$ |
 | $\kappa_{\text{MSP}}^{\text{emp}}$ | In-equation acceleration coupling in the pulsar spin-down equation; screened by the density-dependent factor $\mathcal{S} \sim 10^{-8}$ from the unsuppressed $\sim\!10^6$ geometric factor | TEP-COS (Paper 10) | $\approx 0.05$ (dimensionless) |
-| $\tilde\kappa_{\rm MSP}$ | Full empirical response coefficient from pipeline inversion of the 0.63 dex raw excess with real cluster parameters; suitable for cross-probe comparison with $\kappa_{\rm Cep}$ | TEP-COS (Paper 10) | $(2.9 \pm 4.5) \times 10^4$ (dimensionless) |
-| $S_{\rm MSP}$ | Effective screening factor: ratio of $\tilde\kappa_{\rm MSP}$ to the unsuppressed geometric factor $\sim\!10^6$ | TEP-COS (Paper 10) | $\approx 0.030$ |
+| $\tilde\kappa_{\rm MSP}$ | Full empirical response coefficient from pipeline inversion across 70 pulsars in 8 clusters; suitable for cross-probe comparison with $\kappa_{\rm Cep}$ | TEP-COS (Paper 10) | $(3.9 \pm 2.2) \times 10^4$ (dimensionless) |
+| $S_{\rm MSP}$ | Effective screening factor: ratio of $\tilde\kappa_{\rm MSP}$ to the unsuppressed geometric factor $0.96\times 10^6$ | TEP-COS (Paper 10) | $0.040 \pm 0.023$ |
 | $\mathcal{S}(m_{\rm eff}, R_c)$ | Density-dependent screening factor suppressing the unsuppressed microscopic coupling to the in-equation coefficient | TEP-COS (Paper 10) | $\sim 10^{-8}$ aggregate across the nested domain hierarchy |
-| $\Gamma$ | Density-scaling slope of the spin-down excess: $d(\log|\dot{P}|)/d(\log\rho)$ | TEP-COS (Paper 10) | Observed: $0.39 \pm 0.08$; Newtonian: $0.75$; TEP prediction: $0.50$ |
-| $\Gamma_{\rm TEP} = 2\Gamma_N - 1$ | Parameter-free TEP prediction for the density-scaling slope, derived from potential-based ($|\Phi| \propto \rho R_c^2$) vs acceleration-based ($a \propto \rho R_c$) scaling | TEP-COS (Paper 10) | $0.50 \pm 0.08$ (matches observation at $0.9\sigma$) |
+| $\Gamma$ | Density-scaling slope of the spin-down excess: $d(\log|\dot{P}|)/d(\log\rho)$ | TEP-COS (Paper 10) | Observed: $0.39 \pm 0.08$; Newtonian: $0.75$; TEP prediction: $0.374$ (saturated branch) |
+| $\Gamma_{\rm TEP} = \Gamma_N/2$ | Parameter-free TEP prediction for the density-scaling slope on the saturated low-gradient branch, derived from the two-branch kinetic sector's square-root response $g_{\rm eff}\propto g_N^{1/2}$ (Paper 0, Step 5); supersedes the conditional linearized benchmark $\Gamma_{\rm TEP} = 2\Gamma_N - 1 \approx 0.50$ (potential-based $|\Phi| \propto \rho R_c^2$ scaling, retained as the field-depth reference) | TEP-COS (Paper 10) / TEP (Paper 0) | $0.374 \pm 0.020$ ($0.430 \pm 0.029$ rescaled), matches observation at $0.23\sigma$; linearized benchmark $0.50 \pm 0.08$ at $0.9\sigma$ |
 | $\kappa_{\rm canonical}$ | Prespecified theory benchmark (Paper 0 §7); unscreened reference used in the $S_{\rm MSP}$ ratio | TEP (Paper 0 §7) | $0.96 \times 10^6$ mag |
 | $\alpha_{\rm clock}$ | Shared underlying clock-response scale; unifies $\kappa_{\rm Cep}$ and $\tilde\kappa_{\rm MSP}$ via channel-specific transfer factors | TEP-H0 (Paper 11) | Derived; not independently fitted |
 | $T_{\rm GC}$, $T_{\rm disk}$ | Channel-specific environmental transfer factors: $T_{\rm GC} \sim 10^{-2}$–$10^{-1}$ (dense clusters), $T_{\rm disk} \sim 1$ (galactic disks) | TEP-H0 (Paper 11) | Derived from cluster/disk density contrast |
-| $S(\rho)$ | Continuous shear-suppression factor: $S(\rho) = [1 + (\rho/\rho_{\rm half})^2]^{-1}$ | TEP-H0 (Paper 11) / TEP-C0 (Paper 26) | $\rho_{\rm half} \approx 0.5\,M_\odot/\text{pc}^3$ |
-| $\mathcal{S}_\Sigma(\mathcal{E})$ | Unified covariant screening operator; reduces to $S(\rho)$ or gradient-dependent $f(g)$ in appropriate limits | TEP-C0 (Paper 26) | Environment-dependent |
+| $S_{\rm local}(\xi_{\rm disk})$ | Zero-parameter planar-disk shear-suppression factor: $(1 + \xi_{\rm disk})^{-1}$ with $\xi_{\rm disk} = (4\pi G\rho_* z_d)^2/(2g_t^2)$ | TEP / TEP-H0 (Paper 11) | Zero free density parameters ($g_{\rm disk}=g_t$ at $\rho_*\simeq 0.48\,M_\odot/\text{pc}^3$ for median $z_d\simeq 388$ pc) |
+| $\mathcal{S}_\Sigma(\mathcal{E})$ | Unified covariant screening operator; reduces to $(1+\xi_{\rm disk})^{-1}$ in planar disks and $y_{\rm tb}(g/g_t)$ in spherical halos | TEP / TEP-C0 (Paper 26) | Environment-dependent |
 
 *Note:* The two pulsar normalisations — $\kappa_{\text{MSP}}^{\text{emp}} \approx 0.05$ (in-equation coupling) and $\tilde\kappa_{\rm MSP} \sim 10^4$ (full response coefficient) — trace back to the same unsuppressed geometric factor $\sim\!10^6$ but absorb different combinations of the potential and acceleration normalisation. The cross-probe comparison with the Cepheid coefficient $\kappa_{\rm Cep}$ uses $\tilde\kappa_{\rm MSP}$, which is the quantity directly analogous to $\kappa_{\rm Cep}$. The key observational signature of the pulsar channel is the suppressed density scaling ($\Gamma = 0.39$ vs Newtonian $0.75$), reflecting the screened TEP shear response saturating where the unscreened Newtonian drift would grow with the potential gradient.
 

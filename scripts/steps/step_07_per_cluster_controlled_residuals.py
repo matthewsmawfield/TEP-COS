@@ -3,7 +3,7 @@
 Step 07: Per-Cluster Controlled Residuals
 
 For each cluster, compute the CONTROLLED residual by matching
-GC pulsars to field pulsars with similar period and B-proxy.
+GC pulsars to field pulsars with similar period only.
 
 This tests whether the ~0.58 dex controlled residual is truly constant across clusters.
 """
@@ -24,51 +24,17 @@ OUT_MD = RESULTS_DIR / "step_07_per_cluster_controlled_residuals.md"
 def match_to_field(gc_pulsars, field_pulsars, n_matches=5):
     """
     For each GC pulsar, find the n_matches closest field pulsars
-    by period and B-proxy in standardized space, and compute the residual.
+    by period only in standardized space, and compute the residual.
     
     Features are Z-scored (zero mean, unit variance) before computing
     Euclidean distance to ensure equal weighting between logP and log_b_proxy.
     """
     residuals = []
-    
-    # Compute standardization parameters from combined data
-    gc_logP = gc_pulsars['logP'].values
-    gc_logB = gc_pulsars['log_b_proxy'].values
-    field_logP = field_pulsars['logP'].values
-    field_logB = field_pulsars['log_b_proxy'].values
-    
-    combined_logP = np.concatenate([gc_logP, field_logP])
-    combined_logB = np.concatenate([gc_logB, field_logB])
-    
-    mean_logP = np.mean(combined_logP)
-    std_logP = np.std(combined_logP)
-    mean_logB = np.mean(combined_logB)
-    std_logB = np.std(combined_logB)
-    
-    # Standardize field pulsars (computed once)
-    field_logP_std = (field_logP - mean_logP) / std_logP
-    field_logB_std = (field_logB - mean_logB) / std_logB
-    
+    field_logP = field_pulsars['logP'].to_numpy()
     for _, gc in gc_pulsars.iterrows():
-        # Standardize this GC pulsar's features
-        gc_logP_std = (gc['logP'] - mean_logP) / std_logP
-        gc_logB_std = (gc['log_b_proxy'] - mean_logB) / std_logB
-        
-        # Distance in standardized (logP, log_b_proxy) space
-        dP = (field_logP_std - gc_logP_std)**2
-        dB = (field_logB_std - gc_logB_std)**2
-        dist = np.sqrt(dP + dB)
-        
-        # Find closest matches
-        closest_idx = np.argsort(dist)[:n_matches]
-        closest = field_pulsars.iloc[closest_idx]
-        
-        # Compute residual: GC - mean(matched field)
-        field_mean = closest['logPdot_abs'].mean()
-        residual = gc['logPdot_abs'] - field_mean
-        residuals.append(residual)
-    
-    return np.array(residuals)
+        nearest = np.argsort(np.abs(field_logP - gc['logP']))[:n_matches]
+        residuals.append(gc['logPdot_abs'] - field_pulsars.iloc[nearest]['logPdot_abs'].mean())
+    return np.asarray(residuals)
 
 
 def compute_cluster_controlled_residual(cluster_name, gc_cluster, field_pulsars, n_matches=5):
@@ -95,7 +61,7 @@ def main():
     print("="*70)
     
     # Load data
-    csv_path = REPO_ROOT / "results" / "outputs" / "step_02_pulsar_population_controls.csv"
+    csv_path = REPO_ROOT / "results" / "outputs" / "step_06_hybrid_pulsar_sample.csv"
     df = pd.read_csv(csv_path)
     
     field = df[df['environment'] == 'field'].copy()
@@ -110,7 +76,8 @@ def main():
     # Get per-cluster controlled residuals
     results = {
         "timestamp_utc": datetime.now(timezone.utc).isoformat(),
-        "method": "Period + B-proxy matching (5 nearest neighbors)",
+        "method": "Period-only matching (5 nearest neighbors)",
+        "sample": "step_06_hybrid_pulsar_sample.csv",
         "clusters": {},
     }
     
@@ -204,7 +171,7 @@ def main():
 **Generated:** {results['timestamp_utc']}
 
 ## Method
-For each GC pulsar, find the 5 closest field MSPs by period and B-proxy,
+For each GC pulsar, find the 5 closest field MSPs by period only,
 then compute the residual (GC - mean of matched field).
 
 ## Results

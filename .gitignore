@@ -56,3 +56,7 @@ research
 *.code-workspace
 .devin/
 manuscripts/
+
+# Cleanup / hygiene rules
+.pytest_cache/
+.venv*/

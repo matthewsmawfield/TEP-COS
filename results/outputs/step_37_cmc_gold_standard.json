@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-10-17T19:35:09.738793",
+  "timestamp": "2026-12-05T21:56:56.328858",
   "cmc_catalog": "Kremer et al. 2020, ApJS, 247, 48",
   "cmc_url": "https://cmc.ciera.northwestern.edu/",
   "data_status": "REAL_CMC_DATA",
@@ -62,12 +62,12 @@
   "provenance_note": "The 20 cluster directories map onto 14 discrete Kremer et al. (2020) CMC parameter-grid realizations (11,058,696 raw time-snapshot rows in the 14 unique initial.morepulsars.dat files, or 14,144,648 rows across the 20 mapped directories; id0 snapshot deduplication yields 6,617 unique evolved neutron stars across the 14 unique models and 9,526 across the 20 mapped directories). Line-of-sight accelerations are computed in step_01_cmc_parser.py from the King enclosed-mass profile rather than pre-tabulated in raw CMC files. Both unscaled grid-model statistics and structurally rescaled 20-cluster predictions (using each cluster's observed Harris/Baumgardt M and Rc) are reported.",
   "tests": {
     "raw_excess": {
-      "observed_excess": 0.6116545605061704,
+      "observed_excess": 0.7311785363025719,
       "cmc_predicted_excess": 1.830819412944976,
-      "difference": -1.2191648524388055,
-      "sigma": 12.191648524388054,
+      "difference": -1.099640876642404,
+      "sigma": 10.99640876642404,
       "verdict": "CMC_OVERPREDICTS",
-      "interpretation": "CMC predicts 3.0x larger excess than observed",
+      "interpretation": "CMC predicts 2.5x larger excess than observed",
       "model_ensemble": {
         "n_unique_models": 14,
         "unique_model_excesses": [
@@ -91,12 +91,12 @@
         "pooled_records_excess": 1.830819412944976,
         "model_std_dex": 0.8301846217054053,
         "model_sem_dex": 0.22187617301358287,
-        "sigma_model_aware": 5.0095083074718625,
+        "sigma_model_aware": 4.518388219407978,
         "structurally_rescaled_20_clusters": {
           "mean_excess_dex": 1.9316965926145222,
           "std_excess_dex": 0.9741654966285535,
           "sem_excess_dex": 0.21783002717962877,
-          "sigma_vs_observed": 5.507354637267908,
+          "sigma_vs_observed": 5.008687999118785,
           "ols_slope_vs_log_rho_c": 0.8599782033545404,
           "ols_slope_error": 0.057573659282535855,
           "pearson_r": 0.9619493645872382,
@@ -122,7 +122,7 @@
             "model_std_dex": 0.07260353000818699,
             "model_sem_dex": 0.019404109597214027,
             "per_cluster_realization_std_mean": 0.07603729264782849,
-            "sigma_matched_vs_observed": 12.95871406935778
+            "sigma_matched_vs_observed": 11.785359744946941
           }
         },
         "note": "sigma (headline) uses the observed bootstrap error (0.10 dex) against the 1.84 dex record-pooled catalog benchmark, which is duplicate-weighted and retained as a legacy diagnostic only; structurally_rescaled_20_clusters scales each cluster's dimensionless CMC radial profile (r / r_c,CMC) to its observed Harris/Baumgardt (M, Rc). Its 20-point SEM counts structural diversity; realization_ensemble instead rescales every unique CMC realization to every cluster structure and reports the spread of the per-realization ensemble means -- the model-noise term for the matched prediction."
@@ -131,8 +131,8 @@
     "density_scaling": {
       "cmc_slope": 0.7476777251184834,
       "cmc_slope_error": 0.0385519898860048,
-      "observed_slope": 0.3929054987420065,
-      "observed_error": 0.07848558701147679,
+      "observed_slope": 0.39134613511684224,
+      "observed_error": 0.077413402837799,
       "source": "CMC_LITERATURE_WEIGHTED_CONSENSUS",
       "n_clusters": 20,
       "references": [
@@ -142,7 +142,7 @@
         "Weatherford et al. 2020, ApJ, 900, 1 (slope=0.74)"
       ],
       "note": "Weighted consensus from step_14_cmc_literature.json",
-      "sigma_difference": 4.057191968834343
+      "sigma_difference": 4.1203102722285765
     },
     "binary_behavior": {
       "cmc_binary_diff": -0.2035084987882545,

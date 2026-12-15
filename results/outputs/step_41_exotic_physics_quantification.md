@@ -2,7 +2,7 @@
 
 ## Executive Summary
 
-Standard dynamics fails on amplitude (13.2σ nominal, 13.0σ model-aware, 8.6σ ensemble-propagated, 4.1σ full uncertainty stack) and slope (4.1σ discrepancy). No tested exotic mechanism addresses all three failures simultaneously (0/5). TEP is favored by Bayes factor 1.32e+44 (Decisive evidence).
+Standard dynamics fails on amplitude (12.0σ nominal, 11.8σ model-aware, 7.8σ ensemble-propagated, 3.7σ full uncertainty stack) and slope (4.1σ discrepancy). No tested exotic mechanism addresses all three failures simultaneously (0/5). TEP is favored by Bayes factor 8.45e+37 (Decisive evidence).
 
 ---
 
@@ -12,8 +12,8 @@ Any exotic but still-GR explanation must simultaneously address three independen
 
 | Observable | Observed | CMC Predicted | Discrepancy | Significance |
 |------------|----------|---------------|-------------|--------------|
-| Raw Excess | 0.61 | 1.93 | 1.32 | 13.2σ |
-| Density Scaling | 0.39 | 0.75 | 0.35 | 4.1σ |
+| Raw Excess | 0.73 | 1.93 | 1.20 | 12.0σ |
+| Density Scaling | 0.39 | 0.75 | 0.36 | 4.1σ |
 | Binary Inversion | -0.33 | -0.20 | 0.13 | Same sign; consistent magnitude |
 
 
@@ -48,15 +48,15 @@ physical causes (dependence structure unknown). Each mechanism is evaluated inde
 
 ## 3. Bayesian Model Comparison
 
-- **Bayes factor (TEP vs exotic-GR)**: 1.32e+44
+- **Bayes factor (TEP vs exotic-GR)**: 8.45e+37
 - **Evidence strength**: Decisive
-- **Interpretation**: TEP is favored over exotic-GR by factor of 1.32e+44 (Decisive; 2.03e+11 under full uncertainty stack)
+- **Interpretation**: TEP is favored over exotic-GR by factor of 8.45e+37 (Decisive; 6.14e+10 under full uncertainty stack)
 
 ---
 
 ## 4. Parameter Sensitivity Sweep
 
-Standard dynamics cannot reach observed slope 0.39 with any single-parameter variation. Would need 47% suppression of density scaling, requiring physically implausible parameter combinations.
+Standard dynamics cannot reach observed slope 0.39 with any single-parameter variation. Would need 48% suppression of density scaling, requiring physically implausible parameter combinations.
 
 ---
 
@@ -71,4 +71,4 @@ are constrained:
 3. CMC parameter sensitivity tests exclude standard explanations
 
 The standard scientific criterion—falsification of the null hypothesis—favors TEP over
-exotic-GR by 131694387240801958253108066553881105811898368.0:1 odds (Decisive evidence).
+exotic-GR by 84545223030415057888838534648177885184.0:1 odds (Decisive evidence).

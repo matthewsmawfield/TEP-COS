@@ -22,38 +22,38 @@ NGC 6517, NGC 6440, Terzan 1, NGC 6441, NGC 6760, M92 (NGC 6341), NGC 6544, NGC 
 
 | Group | N | Slope | Std Err | r | p | vs Newtonian 0.748 |
 |-------|---|-------|---------|---|---|--------------------|
-| PCC | 6 | -0.090 | 0.291 | -0.153 | 0.7719 | 2.85σ |
+| PCC | 6 | -0.104 | 0.302 | -0.170 | 0.7468 | 2.80σ |
 | non-PCC | 11 | 0.295 | 0.177 | 0.486 | 0.1298 | 2.50σ |
 
-Joint fit (y = a + b·ρ + c·I_PCC): shared slope 0.239 ± 0.149, PCC offset 0.396 ± 0.316 (t=1.25, p=0.230)
+Joint fit (y = a + b·ρ + c·I_PCC): shared slope 0.237 ± 0.150, PCC offset 0.418 ± 0.319 (t=1.31, p=0.211)
 
-Pooled slope (classified subset): 0.369 ± 0.108
-Pooled slope (full sample): 0.430 ± 0.102
+Pooled slope (classified subset): 0.374 ± 0.109
+Pooled slope (full sample): 0.433 ± 0.102
 
 ### Estimand B — controlled residual (GC − matched field) vs log ρ_c
 
 | Group | N | Slope | Std Err | r | p | vs Newtonian 0.748 |
 |-------|---|-------|---------|---|---|--------------------|
-| PCC | 6 | 0.008 | 0.155 | 0.026 | 0.9613 | 4.62σ |
-| non-PCC | 11 | 0.069 | 0.027 | 0.656 | 0.0284 | 14.37σ |
+| PCC | 6 | -0.003 | 0.312 | -0.005 | 0.9931 | 2.39σ |
+| non-PCC | 11 | 0.416 | 0.159 | 0.657 | 0.0280 | 2.02σ |
 
-Joint fit: shared slope 0.060 ± 0.038, PCC offset 0.227 ± 0.081 (t=2.82, p=0.014)
+Joint fit: shared slope 0.355 ± 0.140, PCC offset 0.215 ± 0.297 (t=0.72, p=0.482)
 
 ### Residual Analysis
 
 | Group | N | Mean Residual | Std Dev |
 |-------|---|---------------|---------|
-| PCC | 6 | 0.3850373973305741 | 0.15937194236705404 |
-| non-PCC | 11 | 0.0682663846637175 | 0.09241920313680725 |
+| PCC | 6 | 1.0110405494708998 | 0.3200999308129429 |
+| non-PCC | 11 | 0.26751640231157486 | 0.5534426142103884 |
 
-Welch t-test p: 0.003000823986638495
+Welch t-test p: 0.0032125660620672264
 
 ## Conclusions
 
 - non-PCC subsample alone shows sub-Newtonian density scaling (0.295 +/- 0.177 vs Newtonian 0.748; 2.50sigma below) — the anomaly is not a core-collapse artifact
-- Pooled slope decomposes into shared within-class slope 0.239 +/- 0.149 plus a PCC intercept offset +0.396 +/- 0.316 dex (pooled-classified slope 0.369 exceeds each within-class slope — between-class offset structure)
-- PCC within-class slope -0.090 +/- 0.291 is flat at the highest densities (mean log rho_c ~ 5.2): consistent with a saturated response, not a steepening Newtonian one
-- PCC clusters carry systematically larger controlled residuals (+0.317 dex, p=0.0030) — the anomaly is strongest in the densest class rather than explained by it
+- Pooled slope decomposes into shared within-class slope 0.237 +/- 0.150 plus a PCC intercept offset +0.418 +/- 0.319 dex (pooled-classified slope 0.374 exceeds each within-class slope — between-class offset structure)
+- PCC within-class slope -0.104 +/- 0.302 is flat at the highest densities (mean log rho_c ~ 5.2): consistent with a saturated response, not a steepening Newtonian one
+- PCC clusters carry systematically larger controlled residuals (+0.744 dex, p=0.0032) — the anomaly is strongest in the densest class rather than explained by it
 
 ## Implications for N-Body Pushback
 

@@ -355,7 +355,7 @@ def main_analysis():
         },
         "interpretation": {
             "nbody_prediction": "Corrected CMC per-cluster predictions pending (see step_37 for overall test)",
-            "observed_shift": "~0.61 dex period-matched excess",
+            "observed_shift": "~0.73 dex period-matched excess",
             "ratio": f"{avg_ratio:.0%} of Newtonian prediction" if avg_ratio is not None else "N/A (pending corrected CMC predictions)",
             "conclusion": conclusion
         },
@@ -365,7 +365,7 @@ def main_analysis():
             "The overall gold-standard test (step_37) already shows standard dynamics fails on all three tests"
         ],
         "priority_clusters": [
-            "M15 (10 pulsars, corrected CMC available: 1.90 dex predicted vs 0.61 dex observed)",
+            "M15 (10 pulsars, corrected CMC available: 1.90 dex predicted vs 0.73 dex observed)",
             "47 Tuc (25 pulsars, CMC download required)",
             "Terzan 5 (37 pulsars, CMC download required)"
         ]

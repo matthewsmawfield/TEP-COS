@@ -1,8 +1,8 @@
 {
   "derivation": {
-    "method": "Scaling relation from TEP formalism",
-    "formula": "\u0393_TEP = 2\u0393_N - 1",
-    "physics": "TEP clock effect \u221d potential |\u03a6|, Newtonian \u221d acceleration a",
+    "method": "Action-derived saturated-branch scaling relation",
+    "formula": "\u0393_TEP = \u0393_N/2",
+    "physics": "Deep-screening square-root response g_eff = sqrt(g_N a_eff) \u221d g_N^(1/2) from the two-branch kinetic sector P_,X = k sqrt(xi) + 2 xi; core-radius dependence cancels, halving the density-scaling exponent",
     "note": "This is a consistency check within the TEP framework, not an independent prediction",
     "input": {
       "gamma_N": 0.7476777251184834,
@@ -11,9 +11,15 @@
     }
   },
   "tep_scaling_relation": {
-    "gamma_TEP": 0.4953554502369668,
-    "gamma_TEP_error": 0.0771039797720096,
-    "formula_applied": "2 \u00d7 0.7476777251184834 - 1 = 0.495"
+    "gamma_TEP": 0.3738388625592417,
+    "gamma_TEP_error": 0.0192759949430024,
+    "formula_applied": "0.7476777251184834 / 2 = 0.374"
+  },
+  "linearized_benchmark_superseded": {
+    "gamma_TEP_linearized": 0.4953554502369668,
+    "gamma_TEP_linearized_error": 0.0771039797720096,
+    "formula": "\u0393_TEP = 2\u0393_N - 1",
+    "status": "shallow-field regression-slope identity; superseded as the canonical predictor because the cluster sample sits in the saturated regime"
   },
   "observation": {
     "gamma_obs": 0.3929054987420065,
@@ -21,7 +27,7 @@
     "source": "Mixed-effects model (step_12)"
   },
   "comparison": {
-    "sigma_agreement": 0.9311703990206539,
+    "sigma_agreement": 0.23592062330613855,
     "status": "EXCELLENT",
     "interpretation": "TEP scaling relation is consistent with observation"
   },

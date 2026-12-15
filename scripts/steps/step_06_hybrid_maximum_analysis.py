@@ -10,6 +10,8 @@ This gives us MAXIMUM pulsars with RELIABLE P-dot values.
 """
 
 import csv
+import hashlib
+import sys
 import json
 import math
 import re
@@ -23,6 +25,9 @@ from scipy import stats
 REPO_ROOT = Path(__file__).resolve().parents[2]
 RESULTS_DIR = REPO_ROOT / "results" / "outputs"
 DATA_DIR = REPO_ROOT / "data"
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from step_02_pulsar_population_controls import _parse_atnf_psrcat_db, _looks_like_gc_assoc
 
 OUT_JSON = RESULTS_DIR / "step_06_hybrid_maximum_analysis.json"
 OUT_CSV = RESULTS_DIR / "step_06_hybrid_pulsar_sample.csv"
@@ -89,37 +94,15 @@ def parse_freire_names_without_pdot():
                 current_cluster = line_stripped.split('(')[0].strip() if '(' in line_stripped else line_stripped.strip()
             continue
         
-        # Parse pulsar line - tab-separated
-        parts = [p for p in line.split('\t') if p.strip()]
-        if len(parts) < 4:
-            parts = line.split()
+        parts = line.split()
         if len(parts) < 4:
             continue
-        
-        name = parts[0].strip()
-        
-        # Check period (column 2 or 3)
-        period_ms = None
-        pdot_col = None
-        
-        for i, part in enumerate(parts[1:], 1):
-            part = part.strip()
-            if part in ('*', 'i', ''):
-                continue
-            
-            # Try to parse as number
-            clean = re.sub(r'\([^)]*\)', '', part)
-            try:
-                val = float(clean)
-                if period_ms is None and 0.5 < val < 1000:
-                    period_ms = val
-                    # P-dot is typically the next column
-                    if i + 1 < len(parts):
-                        pdot_col = parts[i + 1].strip() if i + 1 < len(parts) else None
-                    break
-            except (ValueError, TypeError):
-                pass
-        
+        name = parts[0]
+        try:
+            period_ms = float(re.sub(r'\([^)]*\)', '', parts[2]))
+        except ValueError:
+            continue
+        pdot_col = parts[3]
         # Check if P-dot is missing (marked with * or i)
         is_msp = period_ms is not None and period_ms < 30
         pdot_missing = pdot_col in ('*', 'i', None, '')
@@ -127,7 +110,7 @@ def parse_freire_names_without_pdot():
         if is_msp and pdot_missing:
             missing_pdot.append({
                 'name': name,
-                'cluster': current_cluster,
+                'cluster': '47 Tuc (NGC 104)' if current_cluster == '47 Tuc' else current_cluster,
                 'period_ms': period_ms
             })
     
@@ -142,53 +125,11 @@ def parse_atnf_db():
         print(f"Warning: ATNF db not found at {db_path}")
         return {}
     
-    atnf = {}
-    current = {}
-    
-    with open(db_path, 'r', errors='ignore') as f:
-        content = f.read()
-    
-    for line in content.splitlines():
-        line = line.strip()
-        if not line or line.startswith('#'):
-            continue
-        
-        if line.startswith('@'):
-            if current:
-                name = current.get('PSRJ') or current.get('PSRB')
-                p0 = current.get('P0')
-                p1 = current.get('P1')
-                f0 = current.get('F0')
-                f1 = current.get('F1')
-                
-                if p0 is None and f0:
-                    p0 = 1.0 / f0
-                if p1 is None and f0 and f1:
-                    p1 = -f1 / (f0 * f0)
-                
-                if name and p0 and p1 is not None:
-                    atnf[name] = {
-                        'period_s': p0,
-                        'period_ms': p0 * 1000,
-                        'pdot': p1
-                    }
-            current = {}
-            continue
-        
-        parts = line.split()
-        if len(parts) >= 2:
-            key = parts[0]
-            val = parts[1]
-            
-            if key in ('PSRJ', 'PSRB'):
-                current[key] = val
-            elif key in ('P0', 'P1', 'F0', 'F1'):
-                try:
-                    current[key] = float(val)
-                except (ValueError, TypeError):
-                    pass
-    
-    return atnf
+    rows = _parse_atnf_psrcat_db(db_path.read_text(errors='ignore'))
+    return {r['name']: dict(period_s=r['P0_s'], period_ms=r['P_ms'],
+                           pdot=r['P1_sps'], assoc=r['assoc'],
+                           aliases=[a for a in (r['name'], r['PSRJ'], r['PSRB']) if a])
+            for r in rows}
 
 
 def crossmatch_missing(missing_pdot, atnf, existing_gc_names):
@@ -206,20 +147,14 @@ def crossmatch_missing(missing_pdot, atnf, existing_gc_names):
         # Try exact match
         atnf_data = atnf.get(name)
         
-        # Try variations
         if not atnf_data:
-            # Try base name without letter suffix
-            base = re.sub(r'[A-Za-z]+$', '', name)
-            for atnf_name, data in atnf.items():
-                if atnf_name.startswith(base) and atnf_name.endswith(name[-1]):
-                    atnf_data = data
-                    break
-        
+            atnf_data = next((d for d in atnf.values() if name in d['aliases']), None)
+
         if atnf_data and atnf_data['pdot'] is not None and atnf_data['pdot'] != 0:
             p0 = atnf_data['period_s']
             p1 = atnf_data['pdot']
             p1_abs = abs(p1)
-            if p1_abs <= 0 or p0 <= 0:
+            if p1_abs <= 0 or not 0 < p0 < 0.030:
                 continue
             
             found.append({
@@ -247,23 +182,19 @@ def get_additional_field_msps(atnf, existing_field_names, gc_names):
     
     for name, data in atnf.items():
         # Skip if already in sample
-        if name in existing_field_names:
+        if set(data['aliases']) & existing_field_names:
             continue
         
         # Skip if GC pulsar
-        if name in gc_names:
-            continue
-        
-        # Skip if looks like GC (letter suffix + GC-like name)
-        if re.search(r'[A-Z]$', name):
+        if set(data['aliases']) & gc_names or _looks_like_gc_assoc(data['assoc'], set()):
             continue
         
         # MSP cut
-        if data['period_ms'] >= 30:
+        if not 0 < data['period_ms'] < 30:
             continue
         
         # Must have P-dot
-        if data['pdot'] is None:
+        if data['pdot'] is None or data['pdot'] == 0:
             continue
         
         p0 = data['period_s']
@@ -278,7 +209,7 @@ def get_additional_field_msps(atnf, existing_field_names, gc_names):
             'P0_s': p0,
             'P_ms': p0 * 1000,
             'P1_sps': p1,
-            'assoc': '',
+            'assoc': data['assoc'],
             'logP': math.log10(p0),
             'logPdot_abs': math.log10(p1_abs),
             'log_b_proxy': math.log10(math.sqrt(p0 * p1_abs)),
@@ -317,10 +248,12 @@ def ttest_logpdot(gc: np.ndarray, field: np.ndarray) -> dict:
     }
 
 
-def two_dim_match_bootstrap(gc_rows: list, field_rows: list, n_boot=5000, seed=42) -> dict:
-    """Bootstrap matching in (logP, log_b_proxy) WITHOUT replacement.
-    
-    Each GC pulsar is matched to a unique field pulsar to avoid bias from overmatching.
+def match_bootstrap(gc_rows: list, field_rows: list, n_boot=5000, seed=42, outcome_proxy=False) -> dict:
+    """Period-only primary; outcome_proxy=True is an invalid-control diagnostic.
+
+    Random-order nearest matching without replacement, with GC bootstrap.
+    This is the mean log-absolute-spin-down broadening contrast, not a
+    uniform positive shift in signed spin-down.
     """
     rng = np.random.default_rng(seed)
     gc_x = np.array([[r["logP"], r["log_b_proxy"]] for r in gc_rows])
@@ -335,7 +268,9 @@ def two_dim_match_bootstrap(gc_rows: list, field_rows: list, n_boot=5000, seed=4
     for i in range(n_gc):
         dx = field_x[:, 0] - gc_x[i, 0]
         dy = field_x[:, 1] - gc_x[i, 1]
-        distances[i, :] = np.sqrt(dx*dx + dy*dy)
+        distances[i, :] = np.sqrt(dx*dx + (dy*dy if outcome_proxy else 0.0))
+
+    nearest_order = np.argsort(distances, axis=1)
 
     diffs = []
     for _ in range(n_boot):
@@ -352,7 +287,7 @@ def two_dim_match_bootstrap(gc_rows: list, field_rows: list, n_boot=5000, seed=4
         for idx in order:
             i = idx_gc[idx]
             # Find nearest unused field pulsar
-            sorted_indices = np.argsort(distances[i, :])
+            sorted_indices = nearest_order[i]
             for j in sorted_indices:
                 if j not in used_field:
                     used_field.add(j)
@@ -371,6 +306,8 @@ def two_dim_match_bootstrap(gc_rows: list, field_rows: list, n_boot=5000, seed=4
     p_two_sided = max(p_two_sided_raw, p_floor)  # Ensure we don't report p=0.0
     
     return {
+        "matching_covariates": ["logP", "log_b_proxy"] if outcome_proxy else ["logP"],
+        "estimand": "period-controlled log-absolute-spin-down broadening",
         "n_boot": int(n_boot),
         "diff_mean": float(np.mean(diffs)),
         "diff_ci_2_5": float(np.percentile(diffs, 2.5)),
@@ -416,7 +353,7 @@ def main():
     
     # Get additional field MSPs
     print("\nFinding additional field MSPs...")
-    all_gc_names = existing_gc_names | set(r['name'] for r in gc_additional)
+    all_gc_names = existing_gc_names | set(r['name'] for r in gc_additional) | set(re.findall(r'^\s*([JB]\S+)', FREIRE_TXT.read_text(), re.M))
     field_additional = get_additional_field_msps(atnf, existing_field_names, all_gc_names)
     print(f"  Additional Field MSPs: {len(field_additional)}")
     
@@ -447,7 +384,8 @@ def main():
     print(f"  p-value:           {base['t_p']:.2e}")
     
     print("\nRunning population-controlled bootstrap...")
-    controlled = two_dim_match_bootstrap(gc_all, field_all)
+    controlled = match_bootstrap(gc_all, field_all)
+    leakage = match_bootstrap(gc_all, field_all, outcome_proxy=True)
     
     print(f"\n--- CONTROLLED RESIDUAL ---")
     print(f"  Residual:          {controlled['diff_mean']:.3f} dex")
@@ -490,6 +428,14 @@ def main():
         },
         "base_comparison": base,
         "controlled_residual": controlled,
+        "outcome_degenerate_period_bproxy_leakage": leakage,
+        "signed_diagnostics": {
+            "gc_negative_fraction": float(np.mean([r['P1_sps'] < 0 for r in gc_all])),
+            "field_negative_fraction": float(np.mean([r['P1_sps'] < 0 for r in field_all])),
+            "interpretation": "Absolute-value contrast measures rectified broadening; not a uniform positive clock shift."
+        },
+        "provenance": {str(p.relative_to(REPO_ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
+                       for p in [Path(__file__), STEP_5_10_CSV, FREIRE_TXT, DATA_DIR / 'atnf_psrcat.db']},
         "manuscript_values": {
             "gc_count": len(gc_all),
             "field_count": len(field_all),
@@ -508,11 +454,10 @@ def main():
     with open(OUT_CSV, 'w', newline='') as f:
         w = csv.writer(f)
         w.writerow(['source', 'environment', 'cluster', 'name', 'P_ms', 'P1_sps', 
-                    'logP', 'logPdot_abs', 'log_b_proxy'])
+                    'logP', 'logPdot_abs', 'log_b_proxy', 'assoc'])
         for r in gc_all + field_all:
             w.writerow([r['source'], r['environment'], r.get('cluster', ''), r['name'],
-                       f"{r['P_ms']:.4f}", f"{r['P1_sps']:.4e}",
-                       f"{r['logP']:.4f}", f"{r['logPdot_abs']:.4f}", f"{r['log_b_proxy']:.4f}"])
+                       r['P_ms'], r['P1_sps'], r['logP'], r['logPdot_abs'], r['log_b_proxy'], r['assoc']])
     
     print(f"\nResults saved to:")
     print(f"  {OUT_JSON}")

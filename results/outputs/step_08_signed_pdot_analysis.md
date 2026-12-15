@@ -1,54 +1,54 @@
 # Step 08: Signed P-dot Latent-Mixture Analysis
 
-**Timestamp:** 2026-07-03T10:04:31.819831+00:00
+**Timestamp:** 2026-12-05T18:56:01.526178+00:00
 
 ## Sample Counts
 
-- GC MSPs: 198
-- Field MSPs: 202
+- GC MSPs: 197
+- Field MSPs: 347
 
 ## Sign Analysis (Signed Pdot/P)
 
 | Environment | N | Positive | Negative | Frac. Positive | Median signed Pdot/P (s⁻¹) |
 |-------------|---|----------|----------|----------------|----------------------------|
-| GC          | 198 | 109 | 89 | 0.551 | 2.929e-18 |
-| Field       | 202 | 198 | 4 | 0.980 | 2.404e-18 |
+| GC          | 197 | 108 | 89 | 0.548 | 2.698e-18 |
+| Field       | 347 | 343 | 4 | 0.988 | 2.831e-18 |
 
-**Difference in positive fraction:** -0.430  
-**Fisher exact test p-value:** 9.49e-28
+**Difference in positive fraction:** -0.440  
+**Fisher exact test p-value:** 5.25e-41
 
 ## Latent Mixture (2-component Gaussian on log|Pdot/P|)
 
 ### GC Mixture
-- Means (dex): ['-17.237', '-16.581']
-- Stds (dex): ['0.798', '0.554']
-- Weights: ['0.375', '0.625']
+- Means (dex): ['-17.238', '-16.591']
+- Stds (dex): ['0.802', '0.558']
+- Weights: ['0.371', '0.629']
 
 ### Field Mixture
-- Means (dex): ['-17.664', '-17.419']
-- Stds (dex): ['0.224', '0.813']
-- Weights: ['0.600', '0.400']
+- Means (dex): ['-17.559', '-17.392']
+- Stds (dex): ['0.302', '0.799']
+- Weights: ['0.733', '0.267']
 
 ### Inferred Acceleration Component
-- Mean offset (dex): 0.182
-- Std (dex): 0.000
+- Mean offset (dex): 0.154
+- Std (dex): 0.062
 
 ## log|Pdot/P| Base Comparison
 
-- GC mean: -16.827 dex
-- Field mean: -17.566 dex
-- Difference: 0.739 dex
-- t-statistic: 11.36, p = 8.01e-26
-- Mann-Whitney U p = 2.28e-26
+- GC mean: -16.831 dex
+- Field mean: -17.514 dex
+- Difference: 0.684 dex
+- t-statistic: 11.70, p = 2.77e-26
+- Mann-Whitney U p = 6.91e-31
 
 ## Controls on log|Pdot/P|
 
 ### Period-Matched Bootstrap (N_boot=2000)
-- Mean difference: 0.747 dex
-- 16th–84th percentile CI: [0.695, 0.800]
+- Mean difference: 0.731 dex
+- 16th–84th percentile CI: [0.677, 0.784]
 - Two-sided p: 0.0000
 
 ### Period+B-Proxy Matched Bootstrap (N_boot=2000)
-- Mean difference: 0.746 dex
-- 16th–84th percentile CI: [0.697, 0.794]
+- Mean difference: 0.512 dex
+- 16th–84th percentile CI: [0.469, 0.555]
 - Two-sided p: 0.0000

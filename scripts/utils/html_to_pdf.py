@@ -169,12 +169,46 @@ class HTMLToPDFConverter:
             page.on('requestfailed', lambda request: 
                 logger.warning(f"Request failed: {request.url} - {request.failure}")
             )
+
+            # PDF rendering must not depend on external CDN availability. The
+            # site loads MathJax from jsDelivr with an integrity hash matching
+            # the vendored copy; serve that copy locally and stub unrelated
+            # analytics/polyfill requests so synchronous scripts cannot block
+            # DOMContentLoaded when the network is unavailable.
+            repo_root = Path(__file__).resolve().parents[2]
+            mathjax_path = repo_root / "site" / "assets" / "mathjax" / "tex-mml-chtml.js"
+
+            async def route_external_assets(route):
+                url = route.request.url
+                try:
+                    if "cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" in url and mathjax_path.exists():
+                        await route.fulfill(
+                            status=200,
+                            content_type="application/javascript",
+                            path=str(mathjax_path),
+                        )
+                    elif "cdn.jsdelivr.net/npm/core-js-bundle" in url or "googletagmanager.com" in url or "google-analytics.com" in url:
+                        await route.fulfill(
+                            status=200,
+                            content_type="application/javascript",
+                            body="",
+                        )
+                    else:
+                        await route.continue_()
+                except Exception as exc:
+                    logger.warning(f"Asset route handling failed for {url}: {exc}")
+                    try:
+                        await route.abort()
+                    except Exception:
+                        pass
+
+            await page.route("**/*", route_external_assets)
             
             # Navigate to the HTML file
             file_url = input_path.resolve().as_uri()
             logger.info(f"Loading HTML file: {file_url}")
             
-            await page.goto(file_url, wait_until='networkidle', timeout=60000)
+            await page.goto(file_url, wait_until='domcontentloaded', timeout=60000)
             
             # Inject CSS for better PDF rendering
             css_content = self._get_css_for_pdf(options)
@@ -191,7 +225,7 @@ class HTMLToPDFConverter:
                 await page.wait_for_timeout(options['wait_time'] * 1000)
             else:
                 # Default wait for images to load
-                await page.wait_for_load_state('networkidle')
+                await page.wait_for_load_state('domcontentloaded')
             
             # Additional check for dynamic content completion
             try:

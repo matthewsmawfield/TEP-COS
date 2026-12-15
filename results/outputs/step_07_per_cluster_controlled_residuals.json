@@ -1,189 +1,190 @@
 {
-  "timestamp_utc": "2026-07-03T10:04:14.569477+00:00",
-  "method": "Period + B-proxy matching (5 nearest neighbors)",
+  "timestamp_utc": "2026-12-05T18:54:20.013978+00:00",
+  "method": "Period-only matching (5 nearest neighbors)",
+  "sample": "step_06_hybrid_pulsar_sample.csv",
   "clusters": {
     "Terzan 5": {
       "cluster": "Terzan 5",
       "n_pulsars": 47,
-      "controlled_residual": 0.34034669787234006,
-      "residual_std": 0.23828039181253097,
-      "residual_sem": 0.03475676732584981
+      "controlled_residual": 1.0163295999999995,
+      "residual_std": 0.5593248405423658,
+      "residual_sem": 0.08158591311027341
     },
     "47 Tuc (NGC 104)": {
       "cluster": "47 Tuc (NGC 104)",
-      "n_pulsars": 23,
-      "controlled_residual": 0.10809385217391303,
-      "residual_std": 0.12290989844924693,
-      "residual_sem": 0.02562848545695929
+      "n_pulsars": 24,
+      "controlled_residual": 0.6275796533638284,
+      "residual_std": 0.6526517300258287,
+      "residual_sem": 0.13322197652566362
     },
     "NGC 6517": {
       "cluster": "NGC 6517",
       "n_pulsars": 13,
-      "controlled_residual": 0.30934869230769135,
-      "residual_std": 0.2849281723103562,
-      "residual_sem": 0.07902485654532525
+      "controlled_residual": 1.0662462615384618,
+      "residual_std": 0.6693099241288648,
+      "residual_sem": 0.18563317312488728
     },
     "M62 (NGC 6266)": {
       "cluster": "M62 (NGC 6266)",
       "n_pulsars": 9,
-      "controlled_residual": 0.3717489111111097,
-      "residual_std": 0.24845504986482803,
-      "residual_sem": 0.08281834995494268
+      "controlled_residual": 1.181681311111111,
+      "residual_std": 0.31674116133440383,
+      "residual_sem": 0.10558038711146794
     },
     "M28 (NGC 6626)": {
       "cluster": "M28 (NGC 6626)",
       "n_pulsars": 9,
-      "controlled_residual": 0.20410868888888897,
-      "residual_std": 0.12132081479522996,
-      "residual_sem": 0.04044027159840999
+      "controlled_residual": 1.012947311111112,
+      "residual_std": 0.3445883447921664,
+      "residual_sem": 0.11486278159738879
     },
     "Omega Centauri (NGC 5139)": {
       "cluster": "Omega Centauri (NGC 5139)",
       "n_pulsars": 8,
-      "controlled_residual": 0.09087897499999986,
-      "residual_std": 0.09610176479146684,
-      "residual_sem": 0.0339771047840204
-    },
-    "M15 (NGC 7078)": {
-      "cluster": "M15 (NGC 7078)",
-      "n_pulsars": 8,
-      "controlled_residual": 0.33450127499999915,
-      "residual_std": 0.274793209997771,
-      "residual_sem": 0.09715407110672143
+      "controlled_residual": 0.41968392499999974,
+      "residual_std": 0.3211109988424552,
+      "residual_sem": 0.11352988239754283
     },
     "M13 (NGC 6205)": {
       "cluster": "M13 (NGC 6205)",
       "n_pulsars": 8,
-      "controlled_residual": 0.01671629999999924,
-      "residual_std": 0.39865807569652983,
-      "residual_sem": 0.1409469143498981
+      "controlled_residual": -0.03695517499999923,
+      "residual_std": 1.033816783951874,
+      "residual_sem": 0.36550942921841895
     },
     "NGC 6440": {
       "cluster": "NGC 6440",
       "n_pulsars": 7,
-      "controlled_residual": 0.19595148571428567,
-      "residual_std": 0.1681591277075329,
-      "residual_sem": 0.06355817608566902
+      "controlled_residual": 0.7038691714285719,
+      "residual_std": 0.3801818223341708,
+      "residual_sem": 0.14369522212622252
     },
     "M5 (NGC 5904)": {
       "cluster": "M5 (NGC 5904)",
       "n_pulsars": 7,
-      "controlled_residual": 0.014494028571429039,
-      "residual_std": 0.15167963637989065,
-      "residual_sem": 0.05732951383055658
+      "controlled_residual": 0.2515119142857135,
+      "residual_std": 0.4771434738805725,
+      "residual_sem": 0.18034328165506255
     },
     "M2 (NGC 7089)": {
       "cluster": "M2 (NGC 7089)",
       "n_pulsars": 7,
-      "controlled_residual": 0.09173719999999973,
-      "residual_std": 0.03917728329456768,
-      "residual_sem": 0.014807621234364476
+      "controlled_residual": 0.6379642000000005,
+      "residual_std": 0.20830108847108728,
+      "residual_sem": 0.07873041113122292
+    },
+    "M15 (NGC 7078)": {
+      "cluster": "M15 (NGC 7078)",
+      "n_pulsars": 7,
+      "controlled_residual": 1.095087285714285,
+      "residual_std": 0.6250880705647696,
+      "residual_sem": 0.23626108317536776
     },
     "NGC 6752": {
       "cluster": "NGC 6752",
       "n_pulsars": 6,
-      "controlled_residual": 0.39438829999999864,
-      "residual_std": 0.37876010827392703,
-      "residual_sem": 0.15462816669873838
+      "controlled_residual": 0.8867939999999989,
+      "residual_std": 1.0664562651253904,
+      "residual_sem": 0.43537894709191693
     },
     "Terzan 1": {
       "cluster": "Terzan 1",
       "n_pulsars": 6,
-      "controlled_residual": 0.6954125333333341,
-      "residual_std": 0.4484583745748352,
-      "residual_sem": 0.1830823647643792
+      "controlled_residual": 1.7020516666666676,
+      "residual_std": 0.6659912251735213,
+      "residual_sem": 0.27188977914102375
     },
     "M3 (NGC 5272)": {
       "cluster": "M3 (NGC 5272)",
       "n_pulsars": 5,
-      "controlled_residual": 0.008927119999999178,
-      "residual_std": 0.1252430355417874,
-      "residual_sem": 0.056010388235971764
+      "controlled_residual": 0.04006968000000129,
+      "residual_std": 0.46492185445664186,
+      "residual_sem": 0.20791937415806294
     },
     "M53 (NGC 5024)": {
       "cluster": "M53 (NGC 5024)",
       "n_pulsars": 4,
-      "controlled_residual": 0.04121649999999821,
-      "residual_std": 0.014462403807457377,
-      "residual_sem": 0.007231201903728689
+      "controlled_residual": -0.07405675000000045,
+      "residual_std": 0.19927728927147517,
+      "residual_sem": 0.09963864463573759
     },
     "M71 (NGC 6838)": {
       "cluster": "M71 (NGC 6838)",
       "n_pulsars": 3,
-      "controlled_residual": 0.06300006666666746,
-      "residual_std": 0.049704418617618755,
-      "residual_sem": 0.028696859468796035
+      "controlled_residual": 0.2057138666666655,
+      "residual_std": 0.3171912116105062,
+      "residual_sem": 0.1831304314079093
     },
     "NGC 6441": {
       "cluster": "NGC 6441",
       "n_pulsars": 3,
-      "controlled_residual": 0.22076526666666632,
-      "residual_std": 0.33012773293444314,
-      "residual_sem": 0.19059933547666164
+      "controlled_residual": 0.9423799333333372,
+      "residual_std": 0.6318798676462971,
+      "residual_sem": 0.36481601168109473
     },
     "NGC 1851": {
       "cluster": "NGC 1851",
       "n_pulsars": 2,
-      "controlled_residual": 0.22046179999999893,
-      "residual_std": 0.14485940000000141,
-      "residual_sem": 0.10243106405861556
+      "controlled_residual": 0.857299600000001,
+      "residual_std": 0.4875027999999979,
+      "residual_sem": 0.3447165357274277
     },
     "NGC 6624": {
       "cluster": "NGC 6624",
       "n_pulsars": 2,
-      "controlled_residual": 0.6767611999999978,
-      "residual_std": 0.6088948000000016,
-      "residual_sem": 0.43055364210922775
+      "controlled_residual": 1.4182867000000012,
+      "residual_std": 1.2514667,
+      "residual_sem": 0.8849205899991506
     },
     "NGC 6760": {
       "cluster": "NGC 6760",
       "n_pulsars": 2,
-      "controlled_residual": -0.07209589999999899,
-      "residual_std": 0.05557049999999997,
-      "residual_sem": 0.03929427738392701
+      "controlled_residual": -0.5105056000000001,
+      "residual_std": 0.3160329999999991,
+      "residual_sem": 0.22346907737872754
     },
     "M92 (NGC 6341)": {
       "cluster": "M92 (NGC 6341)",
       "n_pulsars": 2,
-      "controlled_residual": 0.15832259999999998,
-      "residual_std": 0.07850900000000216,
-      "residual_sem": 0.055514246284176186
+      "controlled_residual": 0.8703278999999995,
+      "residual_std": 0.0041858999999995206,
+      "residual_sem": 0.00295987827536843
     },
     "NGC 6397": {
       "cluster": "NGC 6397",
       "n_pulsars": 2,
-      "controlled_residual": 0.19247799999999948,
-      "residual_std": 0.22452239999999968,
-      "residual_sem": 0.15876131156827825
+      "controlled_residual": 0.46806440000000293,
+      "residual_std": 0.7791913999999984,
+      "residual_sem": 0.5509715227822385
     },
     "M22 (NGC 6656)": {
       "cluster": "M22 (NGC 6656)",
       "n_pulsars": 2,
-      "controlled_residual": -0.1087043000000012,
-      "residual_std": 0.10402730000000027,
-      "residual_sem": 0.07355840925852752
+      "controlled_residual": -0.9990777999999985,
+      "residual_std": 0.4663661999999995,
+      "residual_sem": 0.3297707025362013
     },
     "NGC 6544": {
       "cluster": "NGC 6544",
       "n_pulsars": 2,
-      "controlled_residual": 0.055534199999998535,
-      "residual_std": 0.05168620000000068,
-      "residual_sem": 0.03654766251376461
+      "controlled_residual": 0.274049999999999,
+      "residual_std": 0.7271403999999997,
+      "residual_sem": 0.5141659077146984
     },
     "NGC 6522": {
       "cluster": "NGC 6522",
       "n_pulsars": 2,
-      "controlled_residual": 0.44076490000000135,
-      "residual_std": 0.3010510999999987,
-      "residual_sem": 0.21287527429366848
+      "controlled_residual": 1.331385899999999,
+      "residual_std": 0.4314868999999977,
+      "residual_sem": 0.3051073129831601
     }
   },
   "summary": {
     "n_clusters": 25,
-    "mean_controlled_residual": 0.20260633573225262,
-    "weighted_mean": 0.23315028465608423,
-    "std_across_clusters": 0.2020904912998577,
-    "density_correlation_r": 0.6659064662893677,
-    "density_correlation_p": 0.000523489423640838
+    "mean_controlled_residual": 0.6155491582087903,
+    "weighted_mean": 0.7652077189456714,
+    "std_across_clusters": 0.6101269486572872,
+    "density_correlation_r": 0.7067748410823189,
+    "density_correlation_p": 0.00016312389995953625
   }
 }

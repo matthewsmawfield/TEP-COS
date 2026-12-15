@@ -40,15 +40,15 @@
         </tr>
         <tr>
             <td>$\tilde\kappa_{\rm MSP}$</td>
-            <td>Full empirical response coefficient from pipeline inversion of the 0.63 dex raw excess with real cluster parameters; suitable for cross-probe comparison with $\kappa_{\rm Cep}$</td>
+            <td>Full empirical response coefficient from pipeline inversion across 70 pulsars in 8 clusters; suitable for cross-probe comparison with $\kappa_{\rm Cep}$</td>
             <td>TEP-COS (Paper 10)</td>
-            <td>$(2.9 \pm 4.5) \times 10^4$ (dimensionless)</td>
+            <td>$(3.9 \pm 2.2) \times 10^4$ (dimensionless)</td>
         </tr>
         <tr>
             <td>$S_{\rm MSP}$</td>
-            <td>Effective screening factor: ratio of $\tilde\kappa_{\rm MSP}$ to the unsuppressed geometric factor $\sim\!10^6$</td>
+            <td>Effective screening factor: ratio of $\tilde\kappa_{\rm MSP}$ to the unsuppressed geometric factor $0.96\times 10^6$</td>
             <td>TEP-COS (Paper 10)</td>
-            <td>$\approx 0.030$</td>
+            <td>$0.040 \pm 0.023$</td>
         </tr>
         <tr>
             <td>$\mathcal{S}(m_{\rm eff}, R_c)$</td>
@@ -60,13 +60,13 @@
             <td>$\Gamma$</td>
             <td>Density-scaling slope of the spin-down excess: $d(\log|\dot{P}|)/d(\log\rho)$</td>
             <td>TEP-COS (Paper 10)</td>
-            <td>Observed: $0.39 \pm 0.08$; Newtonian: $0.75$; TEP prediction: $0.50$</td>
+            <td>Observed: $0.39 \pm 0.08$; Newtonian: $0.75$; TEP prediction: $0.374$ (saturated branch)</td>
         </tr>
         <tr>
-            <td>$\Gamma_{\rm TEP} = 2\Gamma_N - 1$</td>
-            <td>Parameter-free TEP prediction for the density-scaling slope, derived from potential-based ($|\Phi| \propto \rho R_c^2$) vs acceleration-based ($a \propto \rho R_c$) scaling</td>
-            <td>TEP-COS (Paper 10)</td>
-            <td>$0.50 \pm 0.08$ (matches observation at $0.9\sigma$)</td>
+            <td>$\Gamma_{\rm TEP} = \Gamma_N/2$</td>
+            <td>Parameter-free TEP prediction for the density-scaling slope on the saturated low-gradient branch, derived from the two-branch kinetic sector's square-root response $g_{\rm eff}\propto g_N^{1/2}$ (Paper 0, Step 5); supersedes the conditional linearized benchmark $\Gamma_{\rm TEP} = 2\Gamma_N - 1 \approx 0.50$ (potential-based $|\Phi| \propto \rho R_c^2$ scaling, retained as the field-depth reference)</td>
+            <td>TEP-COS (Paper 10) / TEP (Paper 0)</td>
+            <td>$0.374 \pm 0.020$ ($0.430 \pm 0.029$ rescaled), matches observation at $0.23\sigma$; linearized benchmark $0.50 \pm 0.08$ at $0.9\sigma$</td>
         </tr>
         <tr>
             <td>$\kappa_{\rm canonical}$</td>
@@ -87,15 +87,15 @@
             <td>Derived from cluster/disk density contrast</td>
         </tr>
         <tr>
-            <td>$S(\rho)$</td>
-            <td>Continuous shear-suppression factor: $S(\rho) = [1 + (\rho/\rho_{\rm half})^2]^{-1}$</td>
-            <td>TEP-H0 (Paper 11) / TEP-C0 (Paper 26)</td>
-            <td>$\rho_{\rm half} \approx 0.5\,M_\odot/\text{pc}^3$</td>
+            <td>$S_{\rm local}(\xi_{\rm disk})$</td>
+            <td>Zero-parameter planar-disk shear-suppression factor: $(1 + \xi_{\rm disk})^{-1}$ with $\xi_{\rm disk} = (4\pi G\rho_* z_d)^2/(2g_t^2)$</td>
+            <td>TEP / TEP-H0 (Paper 11)</td>
+            <td>Zero free density parameters ($g_{\rm disk}=g_t$ at $\rho_*\simeq 0.48\,M_\odot/\text{pc}^3$ for median $z_d\simeq 388$ pc)</td>
         </tr>
         <tr>
             <td>$\mathcal{S}_\Sigma(\mathcal{E})$</td>
-            <td>Unified covariant screening operator; reduces to $S(\rho)$ or gradient-dependent $f(g)$ in appropriate limits</td>
-            <td>TEP-C0 (Paper 26)</td>
+            <td>Unified covariant screening operator; reduces to $(1+\xi_{\rm disk})^{-1}$ in planar disks and $y_{\rm tb}(g/g_t)$ in spherical halos</td>
+            <td>TEP / TEP-C0 (Paper 26)</td>
             <td>Environment-dependent</td>
         </tr>
     </tbody>

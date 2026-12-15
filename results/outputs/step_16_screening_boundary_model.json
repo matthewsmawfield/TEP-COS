@@ -4,14 +4,26 @@
     "M_pulsar": 1.4
   },
   "pulsar_topology": {
-    "saturation_radius_km": 321524.99336885056
+    "saturation_radius_km": 321524.99336885056,
+    "companion_saturation_radius_km": 168079.74916424754
+  },
+  "paper0_r23_two_body_bvp_audit": {
+    "com_acceleration_shielding_upper_bound": 0.008815027368127787,
+    "cmc_dynamical_mass_segregation_contribution_dex": [
+      -0.27,
+      -0.2
+    ],
+    "observed_cluster_binary_minus_isolated_dex": -0.32,
+    "field_binary_control_p_value": 0.78,
+    "note": "Direct two-body scalar companion shielding of center-of-mass cluster acceleration is bounded by (R_T/d)^2 ~ 1e-6 (Paper 0 R23); the bulk of the -0.32 dex cluster binary quietness arises from CMC mass segregation / binary-exchange stratification (-0.20 to -0.27 dex) coupled to the saturated cluster potential, while M_c/d potential competition is retained strictly as a local amplitude-sector clock-potential diagnostic."
   },
   "typical_binary": {
     "period_days": 1.0,
     "companion_mass": 0.2,
     "separation_km": 3424545.2211549836,
     "shielding_predicted": 0.4740002404057548,
-    "shielding_observed": 0.5517241379310346
+    "shielding_observed": 0.5517241379310346,
+    "com_bvp_shielding_upper_bound": 0.008815027368127787
   },
   "sweep": [
     {

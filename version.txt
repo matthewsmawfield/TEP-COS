@@ -1,5 +1,5 @@
-v0.10 (Caracas) — 17 October 2026 — Globular-cluster pulsar spin-down calibration and N-body benchmark refinement
+v0.11 (Caracas) — 15 December 2026 — Action-derived saturated-branch point prediction for globular-cluster pulsar density scaling
 
-- Refined the 20-cluster Cluster Monte Carlo (CMC) synthetic millisecond-pulsar benchmark across 14 unique Kremer et al. (2020) realizations (+1.93 dex structurally rescaled excess [+1.83 dex pooled], 3.2x overprediction of the observed +0.61 dex controlled residual, 13.2 sigma nominal / 8.6 sigma ensemble-propagated / 4.1 sigma conservative quadrature-ceiling model-data tension) and added the 15-cluster Plummer-consistent Monte Carlo calibration (+1.79 +/- 0.61 dex)
-- Distinguished the computed +1.83 dex pooled (+1.93 dex structurally rescaled) CMC catalog prediction from the +2.10 dex literature-benchmark excess in the radio-survey selection-effects simulation
-- Synchronized cross-paper references and the shared core library across the corpus
+- Validated the globular-cluster pulsar catalogue cross-matching and documented pipeline execution options
+- Derived the parameter-free saturated-branch point prediction Gamma_TEP = Gamma_N/2 = 0.374 +/- 0.020 (0.430 +/- 0.029 rescaled) from the two-branch square-root response g_eff = sqrt(g_N a_eff), eliminating explicit core-radius dependence and matching the globular-cluster pulsar spin-down decomposition within 0.23 sigma
+- Aligned environmental screening terminology with the standalone chronometric formulation and synchronized companion citation versions

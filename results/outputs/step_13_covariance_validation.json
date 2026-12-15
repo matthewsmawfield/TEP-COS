@@ -2,545 +2,545 @@
   "primary_test": {
     "name": "covariance_aware_ttest",
     "description": "Primary hypothesis test: GC vs Field mean difference accounting for intra-cluster correlation",
-    "p_value": 6.79471423570277e-08,
-    "significance_sigma": 5.550195361671123,
-    "effect_size_dex": 0.5905561111111126
+    "p_value": 4.8010706521495194e-11,
+    "significance_sigma": 6.756222454566599,
+    "effect_size_dex": 0.6724422570692923
   },
   "robustness_checks": {
     "leave_one_cluster_out": {
       "description": "Stability check: result not driven by single clusters",
       "assessment": "STABLE",
-      "relative_instability": 0.037108348480726736,
+      "relative_instability": 0.032750561057828864,
       "note": "Does NOT provide independent p-value; validates stability of primary result"
     },
     "hierarchical_bootstrap": {
       "description": "Uncertainty quantification: confidence intervals for effect size",
-      "ci_95_lower": 0.29883290634531506,
-      "ci_95_upper": 0.812013934461984,
+      "ci_95_lower": 0.411847632629315,
+      "ci_95_upper": 0.8698716562784751,
       "note": "Does NOT provide independent p-value; quantifies uncertainty in primary result"
     },
     "permutation_test": {
       "description": "Null validation: observed difference unlikely under null hypothesis",
-      "p_value": 0.002,
+      "p_value": 0.0001,
       "note": "Correlated with primary test; validates null model, not independent confirmation"
     },
     "density_scaling_loocv": {
       "description": "Stability check: density scaling slope robust to cluster removal",
       "assessment": "STABLE",
-      "relative_instability": 0.033144236366915825,
+      "relative_instability": 0.03307494832850024,
       "note": "Separate analysis of slope stability; not a test of the same hypothesis"
     }
   },
   "covariance_aware_ttest": {
-    "mean_gc": -19.170465888888888,
-    "mean_field": -19.761022,
-    "difference_dex": 0.5905561111111126,
-    "t_statistic": 5.550195361671123,
-    "p_value": 6.79471423570277e-08,
-    "effective_df": 270.91439762976864,
-    "effective_sample_size_gc": 70.91439762976863,
-    "design_effect": 2.7920987361934952,
-    "rho_intra_assumed": 0.3715326648206027,
-    "se_diff": 0.10640276109727793
+    "mean_gc": -19.1682911319797,
+    "mean_field": -19.840733389048992,
+    "difference_dex": 0.6724422570692923,
+    "t_statistic": 6.756222454566599,
+    "p_value": 4.8010706521495194e-11,
+    "effective_df": 415.3784532213184,
+    "effective_sample_size_gc": 70.37845322131844,
+    "design_effect": 2.7991521692086074,
+    "rho_intra_assumed": 0.37528327455885063,
+    "se_diff": 0.09952932449919286
   },
   "leave_one_cluster_out": {
-    "full_difference": 0.5905561111111126,
+    "full_difference": 0.6724422570692923,
     "n_clusters_tested": 34,
-    "loocv_mean_diff": 0.5900261198759509,
-    "loocv_std_diff": 0.021914561968533947,
-    "min_diff": 0.4995661788079495,
-    "max_diff": 0.6316173371428562,
-    "max_abs_change": 0.0909899323031631,
-    "relative_instability": 0.037108348480726736,
+    "loocv_mean_diff": 0.671913100993024,
+    "loocv_std_diff": 0.02202286119801211,
+    "min_diff": 0.5815271490489877,
+    "max_diff": 0.714026935026002,
+    "max_abs_change": 0.09091510802030456,
+    "relative_instability": 0.032750561057828864,
     "cluster_results": [
       {
         "removed_cluster": "47 Tuc (NGC 104)",
-        "n_remaining": 175,
-        "mean_without": -19.129404662857144,
-        "diff_without": 0.6316173371428562,
-        "diff_change": 0.04106122603174356,
-        "relative_change": 0.06952976230232917
+        "n_remaining": 174,
+        "mean_without": -19.12670645402299,
+        "diff_without": 0.714026935026002,
+        "diff_change": 0.041584677956709726,
+        "relative_change": 0.06184126223409634
       },
       {
         "removed_cluster": "NGC 1851",
-        "n_remaining": 196,
-        "mean_without": -19.170460403061224,
-        "diff_without": 0.5905615969387767,
-        "diff_change": 5.485827664131193e-06,
-        "relative_change": 9.289257296499367e-06
+        "n_remaining": 195,
+        "mean_without": -19.168263312820514,
+        "diff_without": 0.6724700762284783,
+        "diff_change": 2.7819159186037723e-05,
+        "relative_change": 4.137033164346642e-05
       },
       {
         "removed_cluster": "M53 (NGC 5024)",
-        "n_remaining": 194,
-        "mean_without": -19.15953120103093,
-        "diff_without": 0.6014907989690705,
-        "diff_change": 0.010934687857957925,
-        "relative_change": 0.018515916865858278
+        "n_remaining": 193,
+        "mean_without": -19.157254715025907,
+        "diff_without": 0.6834786740230854,
+        "diff_change": 0.011036416953793093,
+        "relative_change": 0.016412438150292863
       },
       {
         "removed_cluster": "Omega Centauri (NGC 5139)",
-        "n_remaining": 190,
-        "mean_without": -19.151357536842106,
-        "diff_without": 0.6096644631578947,
-        "diff_change": 0.019108352046782073,
-        "relative_change": 0.03235653934870018
+        "n_remaining": 189,
+        "mean_without": -19.148989624338626,
+        "diff_without": 0.6917437647103668,
+        "diff_change": 0.019301507641074522,
+        "relative_change": 0.028703591182975857
       },
       {
         "removed_cluster": "M3 (NGC 5272)",
-        "n_remaining": 193,
-        "mean_without": -19.14955941450777,
-        "diff_without": 0.6114625854922302,
-        "diff_change": 0.02090647438111759,
-        "relative_change": 0.035401334416441346
+        "n_remaining": 192,
+        "mean_without": -19.147219135416666,
+        "diff_without": 0.6935142536323262,
+        "diff_change": 0.021071996563033935,
+        "relative_change": 0.031336514535645184
       },
       {
         "removed_cluster": "M5 (NGC 5904)",
-        "n_remaining": 191,
-        "mean_without": -19.148398162303668,
-        "diff_without": 0.6126238376963329,
-        "diff_change": 0.02206772658522027,
-        "relative_change": 0.037367705066501715
+        "n_remaining": 190,
+        "mean_without": -19.146027136842104,
+        "diff_without": 0.6947062522068883,
+        "diff_change": 0.022263995137596027,
+        "relative_change": 0.033109155326777474
       },
       {
         "removed_cluster": "M80 (NGC 6093)",
-        "n_remaining": 197,
-        "mean_without": -19.170241502538072,
-        "diff_without": 0.5907804974619282,
-        "diff_change": 0.00022438635081556413,
-        "relative_change": 0.00037995771543772246
+        "n_remaining": 196,
+        "mean_without": -19.16805450510204,
+        "diff_without": 0.6726788839469506,
+        "diff_change": 0.00023662687765835244,
+        "relative_change": 0.0003518917426302807
       },
       {
         "removed_cluster": "M4 (NGC 6121)",
-        "n_remaining": 197,
-        "mean_without": -19.170000903553298,
-        "diff_without": 0.5910210964467026,
-        "diff_change": 0.0004649853355900291,
-        "relative_change": 0.0007873685951961007
+        "n_remaining": 196,
+        "mean_without": -19.167812678571426,
+        "diff_without": 0.6729207104775661,
+        "diff_change": 0.00047845340827379346,
+        "relative_change": 0.0007115159751545639
       },
       {
         "removed_cluster": "M13 (NGC 6205)",
-        "n_remaining": 190,
-        "mean_without": -19.134971168421057,
-        "diff_without": 0.6260508315789437,
-        "diff_change": 0.03549472046783109,
-        "relative_change": 0.06010389156933605
+        "n_remaining": 189,
+        "mean_without": -19.132516555555558,
+        "diff_without": 0.7082168334934345,
+        "diff_change": 0.03577457642414217,
+        "relative_change": 0.0532009641691149
       },
       {
         "removed_cluster": "M62 (NGC 6266)",
-        "n_remaining": 189,
-        "mean_without": -19.18701924867725,
-        "diff_without": 0.5740027513227517,
-        "diff_change": -0.016553359788360922,
-        "relative_change": -0.028030121908680785
+        "n_remaining": 188,
+        "mean_without": -19.184828430851063,
+        "diff_without": 0.6559049581979295,
+        "diff_change": -0.016537298871362793,
+        "relative_change": -0.02459289061255217
       },
       {
         "removed_cluster": "NGC 6316",
-        "n_remaining": 197,
-        "mean_without": -19.16586279695432,
-        "diff_without": 0.5951592030456823,
-        "diff_change": 0.0046030919345696475,
-        "relative_change": 0.007794503939530955
+        "n_remaining": 196,
+        "mean_without": -19.163653459183674,
+        "diff_without": 0.6770799298653181,
+        "diff_change": 0.004637672796025782,
+        "relative_change": 0.006896759903576212
       },
       {
         "removed_cluster": "M92 (NGC 6341)",
-        "n_remaining": 196,
-        "mean_without": -19.168235275510202,
-        "diff_without": 0.5927867244897982,
-        "diff_change": 0.0022306133786855753,
-        "relative_change": 0.0037771404557794632
+        "n_remaining": 195,
+        "mean_without": -19.166026774358976,
+        "diff_without": 0.6747066146900167,
+        "diff_change": 0.002264357620724411,
+        "relative_change": 0.003367363661220771
       },
       {
         "removed_cluster": "Terzan 1",
-        "n_remaining": 192,
-        "mean_without": -19.203083322916665,
-        "diff_without": 0.5579386770833352,
-        "diff_change": -0.03261743402777739,
-        "relative_change": -0.055231727204395065
+        "n_remaining": 191,
+        "mean_without": -19.20101102094241,
+        "diff_without": 0.6397223681065825,
+        "diff_change": -0.03271988896270983,
+        "relative_change": -0.048658287932874786
       },
       {
         "removed_cluster": "M14 (NGC 6402)",
-        "n_remaining": 197,
-        "mean_without": -19.171229690355332,
-        "diff_without": 0.5897923096446682,
-        "diff_change": -0.0007638014664443915,
-        "relative_change": -0.0012933596860208985
+        "n_remaining": 196,
+        "mean_without": -19.16904773469388,
+        "diff_without": 0.6716856543551124,
+        "diff_change": -0.000756602714179877,
+        "relative_change": -0.001125156407447357
       },
       {
         "removed_cluster": "NGC 6397",
-        "n_remaining": 196,
-        "mean_without": -19.16712094897959,
-        "diff_without": 0.5939010510204099,
-        "diff_change": 0.0033449399092972953,
-        "relative_change": 0.005664050962073523
+        "n_remaining": 195,
+        "mean_without": -19.164906733333332,
+        "diff_without": 0.6758266557156603,
+        "diff_change": 0.00338439864636797,
+        "relative_change": 0.005032995191465521
       },
       {
         "removed_cluster": "Terzan 5",
-        "n_remaining": 151,
-        "mean_without": -19.26145582119205,
-        "diff_without": 0.4995661788079495,
-        "diff_change": -0.0909899323031631,
-        "relative_change": -0.1540749991257705
+        "n_remaining": 150,
+        "mean_without": -19.259206240000005,
+        "diff_without": 0.5815271490489877,
+        "diff_change": -0.09091510802030456,
+        "relative_change": -0.13520136051018006
       },
       {
         "removed_cluster": "NGC 6440",
-        "n_remaining": 191,
-        "mean_without": -19.182275240837697,
-        "diff_without": 0.5787467591623034,
-        "diff_change": -0.011809351948809166,
-        "relative_change": -0.019997002362045234
+        "n_remaining": 190,
+        "mean_without": -19.180082515789476,
+        "diff_without": 0.6606508732595167,
+        "diff_change": -0.011791383809775624,
+        "relative_change": -0.01753516184596438
       },
       {
         "removed_cluster": "NGC 6441",
-        "n_remaining": 195,
-        "mean_without": -19.178084497435897,
-        "diff_without": 0.5829375025641035,
-        "diff_change": -0.007618608547009131,
-        "relative_change": -0.012900736109012505
+        "n_remaining": 194,
+        "mean_without": -19.1759153814433,
+        "diff_without": 0.6648180076056924,
+        "diff_change": -0.0076242494635998526,
+        "relative_change": -0.011338147451988887
       },
       {
         "removed_cluster": "NGC 6517",
-        "n_remaining": 185,
-        "mean_without": -19.203291432432433,
-        "diff_without": 0.5577305675675674,
-        "diff_change": -0.032825543543545166,
-        "relative_change": -0.05558412304257583
+        "n_remaining": 184,
+        "mean_without": -19.201141423913047,
+        "diff_without": 0.6395919651359456,
+        "diff_change": -0.032850291933346654,
+        "relative_change": -0.048852212346853705
       },
       {
         "removed_cluster": "NGC 6522",
-        "n_remaining": 196,
-        "mean_without": -19.17447819387755,
-        "diff_without": 0.5865438061224495,
-        "diff_change": -0.004012304988663118,
-        "relative_change": -0.006794113062540481
+        "n_remaining": 195,
+        "mean_without": -19.17230170769231,
+        "diff_without": 0.6684316813566831,
+        "diff_change": -0.00401057571260921,
+        "relative_change": -0.005964193461143442
       },
       {
         "removed_cluster": "NGC 6539",
-        "n_remaining": 197,
-        "mean_without": -19.174742862944164,
-        "diff_without": 0.5862791370558362,
-        "diff_change": -0.0042769740552763835,
-        "relative_change": -0.007242282273955971
+        "n_remaining": 196,
+        "mean_without": -19.172578831632652,
+        "diff_without": 0.6681545574163401,
+        "diff_change": -0.0042876996529521705,
+        "relative_change": -0.006376309055351859
       },
       {
         "removed_cluster": "NGC 6544",
-        "n_remaining": 196,
-        "mean_without": -19.164820224489798,
-        "diff_without": 0.5962017755102025,
-        "diff_change": 0.005645664399089867,
-        "relative_change": 0.009559911908231257
+        "n_remaining": 195,
+        "mean_without": -19.16259421025641,
+        "diff_without": 0.6781391787925806,
+        "diff_change": 0.005696921723288284,
+        "relative_change": 0.008471986499059711
       },
       {
         "removed_cluster": "NGC 6624",
-        "n_remaining": 196,
-        "mean_without": -19.176209581632655,
-        "diff_without": 0.5848124183673455,
-        "diff_change": -0.00574369274376707,
-        "relative_change": -0.009725905186148178
+        "n_remaining": 195,
+        "mean_without": -19.174041974358975,
+        "diff_without": 0.6666914146900176,
+        "diff_change": -0.005750842379274701,
+        "relative_change": -0.008552172798209648
       },
       {
         "removed_cluster": "M28 (NGC 6626)",
-        "n_remaining": 189,
-        "mean_without": -19.17839319047619,
-        "diff_without": 0.5826288095238112,
-        "diff_change": -0.007927301587301372,
-        "relative_change": -0.013423451960197999
+        "n_remaining": 188,
+        "mean_without": -19.176156489361706,
+        "diff_without": 0.6645768996872867,
+        "diff_change": -0.007865357382005556,
+        "relative_change": -0.01169670302441309
       },
       {
         "removed_cluster": "NGC 6652",
-        "n_remaining": 197,
-        "mean_without": -19.170431817258883,
-        "diff_without": 0.5905901827411171,
-        "diff_change": 3.4071630004461895e-05,
-        "relative_change": 5.769414516828418e-05
+        "n_remaining": 196,
+        "mean_without": -19.168245790816325,
+        "diff_without": 0.6724875982326672,
+        "diff_change": 4.534116337495675e-05,
+        "relative_change": 6.742759381685398e-05
       },
       {
         "removed_cluster": "M22 (NGC 6656)",
-        "n_remaining": 196,
-        "mean_without": -19.15203367346939,
-        "diff_without": 0.6089883265306106,
-        "diff_change": 0.01843221541949802,
-        "relative_change": 0.031211624217753656
+        "n_remaining": 195,
+        "mean_without": -19.149742087179487,
+        "diff_without": 0.6909913018695057,
+        "diff_change": 0.018549044800213466,
+        "relative_change": 0.027584591249597907
       },
       {
         "removed_cluster": "NGC 6712",
-        "n_remaining": 197,
-        "mean_without": -19.16311075634518,
-        "diff_without": 0.5979112436548206,
-        "diff_change": 0.0073551325437080095,
-        "relative_change": 0.012454587134607007
+        "n_remaining": 196,
+        "mean_without": -19.16088737755102,
+        "diff_without": 0.6798460114979719,
+        "diff_change": 0.0074037544286795764,
+        "relative_change": 0.011010245639450722
       },
       {
         "removed_cluster": "NGC 6749",
-        "n_remaining": 197,
-        "mean_without": -19.167695426395937,
-        "diff_without": 0.5933265736040632,
-        "diff_change": 0.002770462492950543,
-        "relative_change": 0.004691277324584797
+        "n_remaining": 196,
+        "mean_without": -19.16549543877551,
+        "diff_without": 0.675237950273484,
+        "diff_change": 0.002795693204191707,
+        "relative_change": 0.0041575215935658
       },
       {
         "removed_cluster": "NGC 6752",
-        "n_remaining": 192,
-        "mean_without": -19.17689436979167,
-        "diff_without": 0.5841276302083322,
-        "diff_change": -0.006428480902780365,
-        "relative_change": -0.010885470121857484
+        "n_remaining": 191,
+        "mean_without": -19.17468495287958,
+        "diff_without": 0.6660484361694117,
+        "diff_change": -0.006393820899880609,
+        "relative_change": -0.009508356788502292
       },
       {
         "removed_cluster": "NGC 6760",
-        "n_remaining": 196,
-        "mean_without": -19.157507663265307,
-        "diff_without": 0.603514336734694,
-        "diff_change": 0.012958225623581399,
-        "relative_change": 0.021942412210756584
+        "n_remaining": 195,
+        "mean_without": -19.15524414871795,
+        "diff_without": 0.6854892403310409,
+        "diff_change": 0.01304698326174858,
+        "relative_change": 0.01940238455359914
       },
       {
         "removed_cluster": "M71 (NGC 6838)",
-        "n_remaining": 195,
-        "mean_without": -19.16610334871795,
-        "diff_without": 0.5949186512820503,
-        "diff_change": 0.004362540170937734,
-        "relative_change": 0.0073871730202397755
+        "n_remaining": 194,
+        "mean_without": -19.163872474226803,
+        "diff_without": 0.6768609148221891,
+        "diff_change": 0.0044186577528968485,
+        "relative_change": 0.006571059011304111
       },
       {
         "removed_cluster": "M15 (NGC 7078)",
         "n_remaining": 190,
         "mean_without": -19.1854729,
-        "diff_without": 0.5755490999999999,
-        "diff_change": -0.01500701111111269,
-        "relative_change": -0.02541166000784832
+        "diff_without": 0.6552604890489917,
+        "diff_change": -0.01718176802030058,
+        "relative_change": -0.0255512913408862
       },
       {
         "removed_cluster": "M2 (NGC 7089)",
-        "n_remaining": 191,
-        "mean_without": -19.16450116230367,
-        "diff_without": 0.5965208376963318,
-        "diff_change": 0.005964726585219182,
-        "relative_change": 0.010100186033121794
+        "n_remaining": 190,
+        "mean_without": -19.162214889473685,
+        "diff_without": 0.6785184995753077,
+        "diff_change": 0.006076242506015461,
+        "relative_change": 0.00903608070750576
       },
       {
         "removed_cluster": "M30 (NGC 7099)",
-        "n_remaining": 197,
-        "mean_without": -19.16988152284264,
-        "diff_without": 0.5911404771573601,
-        "diff_change": 0.0005843660462474531,
-        "relative_change": 0.0009895182443341191
+        "n_remaining": 196,
+        "mean_without": -19.167692688775514,
+        "diff_without": 0.6730407002734786,
+        "diff_change": 0.0005984432041863386,
+        "relative_change": 0.0008899547848086406
       }
     ],
     "stability_assessment": "STABLE"
   },
   "hierarchical_bootstrap": {
     "n_bootstrap": 1000,
-    "mean_diff": 0.5754856467989791,
-    "std_diff": 0.13568907067808078,
-    "ci_95_lower": 0.29883290634531506,
-    "ci_95_upper": 0.812013934461984,
-    "ci_99_lower": 0.20883937070075995,
-    "ci_99_upper": 0.9017191405423745,
+    "mean_diff": 0.6618659116042671,
+    "std_diff": 0.11906902946692645,
+    "ci_95_lower": 0.411847632629315,
+    "ci_95_upper": 0.8698716562784751,
+    "ci_99_lower": 0.31813556549771216,
+    "ci_99_upper": 0.9174649171928743,
     "fraction_positive": 1.0,
     "fraction_negative": 0.0
   },
   "permutation_test": {
-    "observed_difference": 0.4233593554329005,
+    "observed_difference": 0.5063684067718057,
     "n_permutations": 10000,
-    "p_value": 0.002,
-    "tension_sigma": 3.1916469019862865,
-    "perm_mean": -0.00049838541087816,
-    "perm_std": 0.1326460502787534,
-    "perm_min": -0.6326430512971726,
-    "perm_max": 0.49339659363333865,
+    "p_value": 0.0001,
+    "tension_sigma": 4.438671030312652,
+    "perm_mean": -0.0011170054843454799,
+    "perm_std": 0.11408108492693093,
+    "perm_min": -0.39778454604185853,
+    "perm_max": 0.508064761371017,
     "note": "Permutation test uses GC cluster means (not individual pulsars) to preserve within-cluster correlation structure. observed_difference here differs from covariance_aware_ttest.difference_dex because the latter uses all GC individuals."
   },
   "density_scaling_loocv": {
-    "full_slope": 0.38902650106261516,
+    "full_slope": 0.3902368286885716,
     "n_clusters_tested": 29,
-    "loocv_mean_slope": 0.38915933598773633,
-    "loocv_std_slope": 0.012893986304213548,
-    "min_slope": 0.36072476083442423,
-    "max_slope": 0.4284089027168663,
-    "max_abs_change": 0.039382401654251165,
-    "relative_instability": 0.033144236366915825,
+    "loocv_mean_slope": 0.3903977643834069,
+    "loocv_std_slope": 0.012907062944752306,
+    "min_slope": 0.361921885474164,
+    "max_slope": 0.4296191981885224,
+    "max_abs_change": 0.039382369499950776,
+    "relative_instability": 0.03307494832850024,
     "cluster_results": [
       {
         "removed_cluster": "47 Tuc (NGC 104)",
-        "slope_without": 0.39901368139767135,
-        "slope_change": 0.00998718033505619,
-        "n_remaining": 162
+        "slope_without": 0.4004427452117269,
+        "slope_change": 0.010205916523155278,
+        "n_remaining": 161
       },
       {
         "removed_cluster": "NGC 1851",
-        "slope_without": 0.38968309178684774,
-        "slope_change": 0.0006565907242325753,
-        "n_remaining": 183
+        "slope_without": 0.39091433006095044,
+        "slope_change": 0.0006775013723788192,
+        "n_remaining": 182
       },
       {
         "removed_cluster": "M53 (NGC 5024)",
-        "slope_without": 0.39819753685646214,
-        "slope_change": 0.009171035793846982,
-        "n_remaining": 181
-      },
-      {
-        "removed_cluster": "Omega Centauri (NGC 5139)",
-        "slope_without": 0.408841998469421,
-        "slope_change": 0.019815497406805826,
-        "n_remaining": 177
-      },
-      {
-        "removed_cluster": "M3 (NGC 5272)",
-        "slope_without": 0.3741248037020574,
-        "slope_change": -0.014901697360557742,
+        "slope_without": 0.39936136782993636,
+        "slope_change": 0.00912453914136474,
         "n_remaining": 180
       },
       {
+        "removed_cluster": "Omega Centauri (NGC 5139)",
+        "slope_without": 0.4099368376758238,
+        "slope_change": 0.01970000898725216,
+        "n_remaining": 176
+      },
+      {
+        "removed_cluster": "M3 (NGC 5272)",
+        "slope_without": 0.3752840654050284,
+        "slope_change": -0.014952763283543224,
+        "n_remaining": 179
+      },
+      {
         "removed_cluster": "M5 (NGC 5904)",
-        "slope_without": 0.38099513150285697,
-        "slope_change": -0.008031369559758195,
-        "n_remaining": 178
-      },
-      {
-        "removed_cluster": "M80 (NGC 6093)",
-        "slope_without": 0.38905134278865133,
-        "slope_change": 2.4841726036173295e-05,
-        "n_remaining": 184
-      },
-      {
-        "removed_cluster": "M4 (NGC 6121)",
-        "slope_without": 0.3976588495398954,
-        "slope_change": 0.008632348477280227,
-        "n_remaining": 184
-      },
-      {
-        "removed_cluster": "M13 (NGC 6205)",
-        "slope_without": 0.36259802693502324,
-        "slope_change": -0.026428474127591917,
+        "slope_without": 0.38211441424340153,
+        "slope_change": -0.00812241444517009,
         "n_remaining": 177
       },
       {
-        "removed_cluster": "M62 (NGC 6266)",
-        "slope_without": 0.38359244470617887,
-        "slope_change": -0.00543405635643629,
+        "removed_cluster": "M80 (NGC 6093)",
+        "slope_without": 0.39026373684693033,
+        "slope_change": 2.690815835870719e-05,
+        "n_remaining": 183
+      },
+      {
+        "removed_cluster": "M4 (NGC 6121)",
+        "slope_without": 0.39885833088950584,
+        "slope_change": 0.008621502200934217,
+        "n_remaining": 183
+      },
+      {
+        "removed_cluster": "M13 (NGC 6205)",
+        "slope_without": 0.36373357655522115,
+        "slope_change": -0.026503252133350474,
         "n_remaining": 176
+      },
+      {
+        "removed_cluster": "M62 (NGC 6266)",
+        "slope_without": 0.3848740926356813,
+        "slope_change": -0.005362736052890338,
+        "n_remaining": 175
       },
       {
         "removed_cluster": "M92 (NGC 6341)",
-        "slope_without": 0.38878426773141495,
-        "slope_change": -0.0002422333312002145,
-        "n_remaining": 183
+        "slope_without": 0.38998100671013985,
+        "slope_change": -0.00025582197843176946,
+        "n_remaining": 182
       },
       {
         "removed_cluster": "Terzan 1",
-        "slope_without": 0.37795638802861725,
-        "slope_change": -0.011070113033997908,
-        "n_remaining": 179
+        "slope_without": 0.3791235216494027,
+        "slope_change": -0.011113307039168907,
+        "n_remaining": 178
       },
       {
         "removed_cluster": "M14 (NGC 6402)",
-        "slope_without": 0.3949808108613878,
-        "slope_change": 0.00595430979877265,
-        "n_remaining": 184
+        "slope_without": 0.39617484046783935,
+        "slope_change": 0.005938011779267727,
+        "n_remaining": 183
       },
       {
         "removed_cluster": "NGC 6397",
-        "slope_without": 0.39822718068742197,
-        "slope_change": 0.009200679624806807,
-        "n_remaining": 183
+        "slope_without": 0.3995172974460882,
+        "slope_change": 0.009280468757516591,
+        "n_remaining": 182
       },
       {
         "removed_cluster": "Terzan 5",
-        "slope_without": 0.3875349641542747,
-        "slope_change": -0.001491536908340474,
-        "n_remaining": 138
+        "slope_without": 0.3904992039092409,
+        "slope_change": 0.0002623752206692975,
+        "n_remaining": 137
       },
       {
         "removed_cluster": "NGC 6517",
-        "slope_without": 0.3819169878700747,
-        "slope_change": -0.00710951319254044,
-        "n_remaining": 172
+        "slope_without": 0.38359727400214916,
+        "slope_change": -0.006639554686422466,
+        "n_remaining": 171
       },
       {
         "removed_cluster": "NGC 6522",
-        "slope_without": 0.38789938285865927,
-        "slope_change": -0.0011271182039558902,
-        "n_remaining": 183
+        "slope_without": 0.3891483849116816,
+        "slope_change": -0.0010884437768900468,
+        "n_remaining": 182
       },
       {
         "removed_cluster": "NGC 6539",
-        "slope_without": 0.40310184657953174,
-        "slope_change": 0.014075345516916582,
-        "n_remaining": 184
+        "slope_without": 0.40429285306738444,
+        "slope_change": 0.014056024378812815,
+        "n_remaining": 183
       },
       {
         "removed_cluster": "NGC 6544",
-        "slope_without": 0.3938053175321625,
-        "slope_change": 0.0047788164695473645,
-        "n_remaining": 183
+        "slope_without": 0.3950605545105325,
+        "slope_change": 0.004823725821960889,
+        "n_remaining": 182
       },
       {
         "removed_cluster": "NGC 6624",
-        "slope_without": 0.3861492089238951,
-        "slope_change": -0.0028772921387200667,
-        "n_remaining": 183
+        "slope_without": 0.3874005557454277,
+        "slope_change": -0.002836272943143925,
+        "n_remaining": 182
       },
       {
         "removed_cluster": "M28 (NGC 6626)",
-        "slope_without": 0.3925109372707376,
-        "slope_change": 0.0034844362081224434,
-        "n_remaining": 176
+        "slope_without": 0.39365889709300106,
+        "slope_change": 0.0034220684044294347,
+        "n_remaining": 175
       },
       {
         "removed_cluster": "NGC 6652",
-        "slope_without": 0.3891726068429265,
-        "slope_change": 0.00014610578031132304,
-        "n_remaining": 184
+        "slope_without": 0.3903777510860366,
+        "slope_change": 0.00014092239746499313,
+        "n_remaining": 183
       },
       {
         "removed_cluster": "M22 (NGC 6656)",
-        "slope_without": 0.36072476083442423,
-        "slope_change": -0.02830174022819093,
-        "n_remaining": 183
+        "slope_without": 0.361921885474164,
+        "slope_change": -0.02831494321440764,
+        "n_remaining": 182
       },
       {
         "removed_cluster": "NGC 6712",
-        "slope_without": 0.3816190606174798,
-        "slope_change": -0.00740744044513536,
-        "n_remaining": 184
-      },
-      {
-        "removed_cluster": "NGC 6752",
-        "slope_without": 0.3960487218709942,
-        "slope_change": 0.007022220808379054,
-        "n_remaining": 179
-      },
-      {
-        "removed_cluster": "NGC 6760",
-        "slope_without": 0.3773424677641655,
-        "slope_change": -0.011684033298449636,
+        "slope_without": 0.38282447766331323,
+        "slope_change": -0.00741235102525839,
         "n_remaining": 183
       },
       {
-        "removed_cluster": "M71 (NGC 6838)",
-        "slope_without": 0.4284089027168663,
-        "slope_change": 0.039382401654251165,
+        "removed_cluster": "NGC 6752",
+        "slope_without": 0.3971916706154012,
+        "slope_change": 0.0069548419268296024,
+        "n_remaining": 178
+      },
+      {
+        "removed_cluster": "NGC 6760",
+        "slope_without": 0.3785424859665739,
+        "slope_change": -0.011694342721997708,
         "n_remaining": 182
+      },
+      {
+        "removed_cluster": "M71 (NGC 6838)",
+        "slope_without": 0.4296191981885224,
+        "slope_change": 0.039382369499950776,
+        "n_remaining": 181
       },
       {
         "removed_cluster": "M15 (NGC 7078)",
         "slope_without": 0.38450314645825573,
-        "slope_change": -0.004523354604359431,
+        "slope_change": -0.005733682230315895,
         "n_remaining": 177
       },
       {
         "removed_cluster": "M2 (NGC 7089)",
-        "slope_without": 0.3911768763559994,
-        "slope_change": 0.0021503752933842435,
-        "n_remaining": 178
+        "slope_without": 0.3923166647994389,
+        "slope_change": 0.0020798361108672614,
+        "n_remaining": 177
       }
     ],
     "stability_assessment": "STABLE"
   },
   "metadata": {
-    "rho_intra_assumed": 0.3715326648206027,
-    "n_gc_pulsars": 198,
-    "n_field_pulsars": 202,
+    "rho_intra_assumed": 0.37528327455885063,
+    "n_gc_pulsars": 197,
+    "n_field_pulsars": 347,
     "n_clusters": 34,
     "multiple_testing_note": "Only the covariance-aware t-test is a formal hypothesis test. Other analyses are robustness checks and their p-values/assessments should NOT be combined for family-wise error correction."
   }

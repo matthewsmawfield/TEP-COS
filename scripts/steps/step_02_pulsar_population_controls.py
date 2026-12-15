@@ -114,13 +114,13 @@ def _parse_freire_gcpsr(text: str) -> list[dict]:
         
         # Use stripped line for parsing
         line_stripped = line.lstrip()
-        parts = [p for p in line_stripped.split("\t") if p != ""]
-        if len(parts) < 4:
-            parts = line.split()
+        parts = line_stripped.split()
         if len(parts) < 4:
             continue
 
         name = parts[0].strip()
+        if not re.fullmatch(r"[JB][0-9][A-Za-z0-9+()\-]*", name):
+            raise ValueError(f"Invalid pulsar name: {name!r}")
         
         # Handle duplicates: keep first occurrence, skip subsequent
         if name in seen_names:
@@ -232,6 +232,9 @@ def _parse_atnf_psrcat_db(db_text: str) -> list[dict]:
                 "environment": None,
                 "cluster": None,
                 "name": name,
+                "PSRJ": current.get("PSRJ", ""),
+                "PSRB": current.get("PSRB", ""),
+                "TYPE": current.get("TYPE", ""),
                 "P0_s": p0,
                 "P_ms": p0 * 1000.0,
                 "P1_sps": p1,
@@ -282,16 +285,13 @@ def _parse_atnf_psrcat_db(db_text: str) -> list[dict]:
 
 
 def _looks_like_gc_assoc(assoc: str, freire_cluster_tokens: set[str]) -> bool:
-    if not assoc:
-        return False
-    a = assoc.lower()
-    if "gc" in a:
-        return True
-    # Common globular cluster tokens
-    for tok in freire_cluster_tokens:
-        if tok and tok.lower() in a:
-            return True
-    return False
+    # Structured association tags only: bare numbers such as 104 also
+    # occur in unrelated SNR/other associations and are not GC identifiers.
+    return bool(re.search(r"(?:^|[\s,;])(?:GC|EXGAL):", assoc or "", re.I))
+
+
+def _is_freire_alias(row, freire_names):
+    return bool({row.get('name'), row.get('PSRJ'), row.get('PSRB')} & freire_names)
 
 
 def _compute_proxies(rows: list[dict]) -> list[dict]:
@@ -516,9 +516,9 @@ def _run_analysis_for_period_cut(period_cut_ms, freire_rows, atnf_rows_raw, frei
             continue
         if _looks_like_gc_assoc(r.get("assoc", ""), freire_cluster_tokens):
             continue
-        if r.get("TYPE") and "gc" in str(r.get("TYPE")).lower():
+        if re.search(r"(?:^|,)GC(?:\[|,|$)", r.get("TYPE", "")):
             continue
-        if any(fr["name"] == r.get("name") for fr in freire_rows):
+        if _is_freire_alias(r, {fr["name"] for fr in freire_rows}):
             continue
         r2 = dict(r)
         r2["environment"] = "field"
@@ -563,7 +563,12 @@ def main():
     DATA_DIR.mkdir(parents=True, exist_ok=True)
 
     # --- Freire ---
-    freire_raw, freire_sha = _download_with_retry(FREIRE_GCPSR_URL)
+    refresh = "--refresh-data" in __import__('sys').argv
+    if RAW_FREIRE_PATH.exists() and not refresh:
+        freire_raw = RAW_FREIRE_PATH.read_bytes()
+        freire_sha = _sha256_bytes(freire_raw)
+    else:
+        freire_raw, freire_sha = _download_with_retry(FREIRE_GCPSR_URL)
     RAW_FREIRE_PATH.write_bytes(freire_raw)
     freire_rows = _parse_freire_gcpsr(freire_raw.decode("utf-8", errors="replace"))
 
@@ -577,10 +582,15 @@ def main():
                     freire_cluster_tokens.add(tok)
 
     # --- ATNF psrcat package ---
-    atnf_tgz_raw, atnf_sha = _download_with_retry(ATNF_PSRCAT_TGZ_URL)
-    RAW_ATNF_TGZ_PATH.write_bytes(atnf_tgz_raw)
-    db_raw = _extract_psrcat_db_from_tgz(atnf_tgz_raw)
-    RAW_ATNF_DB_PATH.write_bytes(db_raw)
+    if RAW_ATNF_DB_PATH.exists() and not refresh:
+        db_raw = RAW_ATNF_DB_PATH.read_bytes()
+        atnf_tgz_raw = RAW_ATNF_TGZ_PATH.read_bytes() if RAW_ATNF_TGZ_PATH.exists() else b""
+        atnf_sha = _sha256_bytes(RAW_ATNF_TGZ_PATH.read_bytes()) if RAW_ATNF_TGZ_PATH.exists() else None
+    else:
+        atnf_tgz_raw, atnf_sha = _download_with_retry(ATNF_PSRCAT_TGZ_URL)
+        RAW_ATNF_TGZ_PATH.write_bytes(atnf_tgz_raw)
+        db_raw = _extract_psrcat_db_from_tgz(atnf_tgz_raw)
+        RAW_ATNF_DB_PATH.write_bytes(db_raw)
     atnf_rows_raw = _parse_atnf_psrcat_db(db_raw.decode("utf-8", errors="replace"))
 
     # Define samples
@@ -597,9 +607,9 @@ def main():
             continue
         if _looks_like_gc_assoc(r.get("assoc", ""), freire_cluster_tokens):
             continue
-        if r.get("TYPE") and "gc" in str(r.get("TYPE")).lower():
+        if re.search(r"(?:^|,)GC(?:\[|,|$)", r.get("TYPE", "")):
             continue
-        if any(fr["name"] == r.get("name") for fr in freire_rows):
+        if _is_freire_alias(r, {fr["name"] for fr in freire_rows}):
             continue
         r2 = dict(r)
         r2["environment"] = "field"

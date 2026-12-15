@@ -3,7 +3,7 @@
 <p>
     This work presents time-domain astrophysical tests of the Temporal Equivalence Principle at 
     intermediate gravitational scales (10<sup>5</sup>–10<sup>12</sup> M<sub>☉</sub>). Analysis of 
-    550 millisecond pulsars (199 GC, 351 field) with measured spin-down rates provides 
+    545 millisecond pulsars (198 GC, 347 field) with measured spin-down rates provides 
     spatially-resolved evidence for environmental anomalies in pulsar spin-down rates, validated 
     by independent controls and consistent with the Temporal Topology saturation proximity scale ρ<sub>T</sub> ≈ 
     20 g/cm³ calibrated from terrestrial observations.
@@ -26,7 +26,7 @@
             <tr>
                 <td>Pulsar Timing</td>
                 <td>
-                    0.63 dex raw excess; 0.40 dex controlled residual (5.6σ covariance-aware significance)<br>
+                    0.677 dex raw excess; 0.736 dex period-controlled residual (6.8σ covariance-aware significance, Step 13)<br>
                     Suppressed Density Scaling (Slope 0.39 vs 0.75 ensemble, 4.1σ rejection)<br>
                     Binary/Isolated Inversion (-0.33 dex)<br>
                     LOOCV stable (3.7% relative instability—excellent robustness metric)<br>
@@ -55,7 +55,7 @@
 <h2>5.2 The Primary Detection: Pulsar Timing</h2>
 
 <p>
-    Analysis of 550 MSPs (199 GC, 351 field) with measured spin-down rates reveals 
+    Analysis of 545 MSPs (198 GC, 347 field) with measured spin-down rates reveals 
     an environmental signal in globular cluster pulsars that satisfies three independent criteria 
     consistent with TEP:
 </p>
@@ -94,7 +94,7 @@
         <tr>
             <td>Globular Clusters</td>
             <td>Pulsar spin-down</td>
-            <td>0.63 dex raw excess; 0.40 dex controlled residual (this work)</td>
+            <td>0.677 dex raw excess; 0.736 dex period-controlled residual (this work)</td>
         </tr>
         <tr>
             <td>Galaxy Scale</td>
@@ -139,8 +139,8 @@
             <tr>
                 <td>Raw Excess</td>
                 <td>1.93 dex rescaled (1.83 dex pooled; computed from CMC)</td>
-                <td>0.63 dex</td>
-                <td>13.2σ nominal / 8.6σ ensemble / 4.1σ full-stack model-data tension (CMC overpredicts 3.2×, not detection significance)</td>
+                <td>0.731 dex period-matched residual</td>
+                <td>12.0σ nominal / 7.8σ ensemble / 3.7σ full-stack model-data tension (CMC overpredicts 2.64×, not detection significance)</td>
             </tr>
             <tr>
                 <td>Density Scaling</td>
@@ -157,7 +157,7 @@
         </tbody>
     </table>
     <p>
-        The CMC simulations predict an excess 3.2 times larger than observed (13.2σ nominal model-data tension; 8.6σ under 20-cluster ensemble propagation; 4.1σ under the full uncertainty stack) and steeper density scaling (4.1–4.8σ slope discrepancy). The tested standard Newtonian dynamical models do not reproduce these observations. The TEP interpretation is not falsified; standard dynamics is disfavored.
+        The CMC simulations predict an excess 2.64 times larger than the period-matched observed residual (12.0σ nominal model-data tension; 7.8σ under 20-cluster ensemble propagation; 3.7σ under the full uncertainty stack) and steeper density scaling (4.1–4.8σ slope discrepancy). The tested standard Newtonian dynamical models do not reproduce these observations. The TEP interpretation is not falsified; standard dynamics is disfavored.
     </p>
     <p>
         The discrepancy between CMC predictions and observations indicates that standard dynamical mass segregation cannot explain the suppressed density scaling and quiet binary pulsars.
@@ -227,7 +227,7 @@
         </tr>
         <tr>
             <td>Hybrid Sample Expansion</td>
-            <td>550 MSPs total; 0.63 dex raw excess; 0.40 dex controlled residual</td>
+            <td>545 MSPs total; 0.677 dex raw excess; 0.736 dex period-controlled residual</td>
             <td>Signal strengthens in the expanded sample</td>
         </tr>
         <tr>
@@ -239,8 +239,8 @@
 </table>
 
 <p>
-    These validations confirm that the ~8.6σ raw Welch difference (5.6σ covariance-aware) and 4.1σ density scaling tension are robust to statistical assumptions and not artifacts of methodological choices.
-    The hybrid maximum analysis reduces the controlled residual from ~0.61 dex to 0.40 dex through improved population matching, while maintaining a robust 0.63 dex raw offset.
+    These validations confirm that the ~8.6σ raw Welch difference (6.8σ covariance-aware, Step 13; effect 0.672 dex, p = 4.8×10<sup>−11</sup>) and 4.1σ density scaling tension are robust to statistical assumptions and not artifacts of methodological choices.
+    The leakage-corrected hybrid maximum analysis uses period-only population matching as the primary control and retains a controlled residual of 0.736 dex (95% CI [0.630, 0.843], permutation p ≤ 2×10⁻⁴), close to the raw offset. The smaller 0.41 dex period+B-proxy value is retained only as an outcome-degeneracy diagnostic: because the B-proxy is constructed from the same spin-down information entering the outcome, matching on it partially conditions away the signal.
     Bayesian posterior analysis independently confirms the frequentist conclusions, with P(Γ > 0.72 | data) = 1.4×10⁻⁵ 
     (>99.99% confidence) and 95% credible interval [0.25, 0.55] dex/dex that excludes the Newtonian prediction.
 </p>

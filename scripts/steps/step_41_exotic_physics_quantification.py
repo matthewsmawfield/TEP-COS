@@ -13,7 +13,7 @@ This analysis:
 3. Calculates Bayesian model comparison factors
 
 The triple discrepancy requires simultaneous explanation of:
-- Raw excess: ~0.61 dex observed (period-matched) vs ~1.90 dex CMC-predicted (M15, fixed MSP period; 12.9σ overprediction)
+- Raw excess: ~0.73 dex observed (period-matched) vs ~1.90 dex CMC-predicted (M15, fixed MSP period; 12.9σ overprediction)
 - Density scaling: ~0.39 slope observed vs ~0.75 CMC-predicted (literature consensus; 4.1σ discrepancy)
 - Binary inversion: ~-0.33 dex observed vs ~+0.02 dex CMC-predicted (opposite signs)
 
@@ -61,7 +61,7 @@ def load_observed_results() -> Dict:
     if pop_controls_path.exists():
         with open(pop_controls_path) as f:
             pop_data = json.load(f)
-            # Period-only matching is now primary (0.61 dex)
+            # Period-only matching is now primary (~0.73 dex)
             observed["raw_excess"] = pop_data["controls"]["period_matched"]["diff_mean"]
             observed["controlled_residual"] = pop_data["controls"]["period_and_bproxy_matched"]["diff_mean"]
     else:

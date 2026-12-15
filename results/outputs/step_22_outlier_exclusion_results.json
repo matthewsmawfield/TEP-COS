@@ -1,13 +1,13 @@
 {
   "full_sample": {
-    "slope": 0.3929054987420065,
-    "slope_err": 0.07848558701147679,
-    "slope_p": 5.554831274118857e-07,
+    "slope": 0.39134613511684224,
+    "slope_err": 0.077413402837799,
+    "slope_p": 4.297682732812598e-07,
     "n_clusters": 29,
-    "n_pulsars": 185,
-    "newtonian_z": 4.520221353821299,
-    "newtonian_p": 6.177500573967265e-06,
-    "significance_sigma": 4.520221353821299
+    "n_pulsars": 184,
+    "newtonian_z": 4.602970247261285,
+    "newtonian_p": 4.165077493789582e-06,
+    "significance_sigma": 4.602970247261285
   },
   "exclusion_tests": [
     {
@@ -16,13 +16,13 @@
         "NGC 6517"
       ],
       "status": "success",
-      "slope": 0.40398491094964023,
-      "slope_err": 0.0882859938792448,
-      "significance_sigma": 3.8929483496435116,
-      "slope_change": 0.011079412207633754,
-      "sigma_change": -0.6272730041777872,
+      "slope": 0.40408713539488533,
+      "slope_err": 0.08722163229743266,
+      "significance_sigma": 3.939281812015705,
+      "slope_change": 0.012741000278043091,
+      "sigma_change": -0.6636884352455801,
       "n_clusters_remaining": 28,
-      "n_pulsars_remaining": 172
+      "n_pulsars_remaining": 171
     },
     {
       "n_excluded": 2,
@@ -31,13 +31,13 @@
         "NGC 6397"
       ],
       "status": "success",
-      "slope": 0.4360992816131716,
-      "slope_err": 0.08789242077176596,
-      "significance_sigma": 3.544997859535591,
-      "slope_change": 0.0431937828711651,
-      "sigma_change": -0.9752234942857076,
+      "slope": 0.4354878844269398,
+      "slope_err": 0.08678096465712919,
+      "significance_sigma": 3.5974460750119897,
+      "slope_change": 0.04414174931009757,
+      "sigma_change": -1.0055241722492956,
       "n_clusters_remaining": 27,
-      "n_pulsars_remaining": 170
+      "n_pulsars_remaining": 169
     },
     {
       "n_excluded": 3,
@@ -47,18 +47,18 @@
         "NGC 6624"
       ],
       "status": "success",
-      "slope": 0.4333740733549928,
-      "slope_err": 0.09242622389727258,
-      "significance_sigma": 3.4005895568429194,
-      "slope_change": 0.04046857461298631,
-      "sigma_change": -1.1196317969783793,
+      "slope": 0.43306467364201684,
+      "slope_err": 0.09118860510526636,
+      "significance_sigma": 3.4501355856171214,
+      "slope_change": 0.0417185385251746,
+      "sigma_change": -1.1528346616441638,
       "n_clusters_remaining": 26,
-      "n_pulsars_remaining": 168
+      "n_pulsars_remaining": 167
     }
   ],
   "interpretation": {
-    "full_sample_slope": 0.3929054987420065,
-    "full_sample_sigma": 4.520221353821299,
+    "full_sample_slope": 0.39134613511684224,
+    "full_sample_sigma": 4.602970247261285,
     "robustness_conclusion": "The suppressed density scaling conclusion is ROBUST to exclusion of the top 3 densest clusters. Even after removing NGC 6517, NGC 6397, NGC 6624, the slope remains suppressed (0.43 vs Newtonian 0.75) with >3\u03c3 significance.",
     "reviewer_response": "Addressing the concern that Terzan 5 and other dense clusters drive the fit: We explicitly tested the mixed-effects model after sequentially removing the top 1, 2, and 3 densest clusters (NGC 6517, NGC 6397, NGC 6624). The suppressed scaling (slope < 0.75) persists in all cases, with significance remaining above 3\u03c3. This confirms the result is not an artifact of outlier influence."
   }

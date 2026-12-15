@@ -1,126 +1,126 @@
 {
-  "timestamp": "2026-10-13T17:34:43.813163",
+  "timestamp": "2026-12-05T21:56:20.878733",
   "method": "King Model Monte Carlo",
   "clusters_analyzed": 15,
   "newtonian": {
-    "mean_predicted_shift_dex": 1.7852593539318693,
-    "std_predicted_shift_dex": 0.6096345949809758,
+    "mean_predicted_shift_dex": 1.864252807376083,
+    "std_predicted_shift_dex": 0.6104146172007628,
     "cluster_predictions": {
       "47_Tuc": {
-        "predicted_shift_dex": 1.8882969154757419,
-        "predicted_std": 0.5675131092246416,
+        "predicted_shift_dex": 1.9681111238484164,
+        "predicted_std": 0.5662688381444355,
         "n_pulsars": 10000,
         "a_los_mean": 4195.181392127341,
         "a_los_std": 5340.796379584689,
         "p_spin_s": 0.005
       },
       "M15": {
-        "predicted_shift_dex": 2.4514020952634645,
-        "predicted_std": 0.5794003187873216,
+        "predicted_shift_dex": 2.5312011173585702,
+        "predicted_std": 0.5786424723490129,
         "n_pulsars": 10000,
         "a_los_mean": 15450.369211785179,
         "a_los_std": 19649.090280089353,
         "p_spin_s": 0.005
       },
       "M13": {
-        "predicted_shift_dex": 1.2944704824946243,
-        "predicted_std": 0.5676500815389312,
+        "predicted_shift_dex": 1.373893868269441,
+        "predicted_std": 0.5681727318017877,
         "n_pulsars": 10000,
         "a_los_mean": 1072.0240655393402,
         "a_los_std": 1367.5378894222163,
         "p_spin_s": 0.005
       },
       "Terzan_5": {
-        "predicted_shift_dex": 2.8852008383928727,
-        "predicted_std": 0.5614939784388369,
+        "predicted_shift_dex": 2.964853911309408,
+        "predicted_std": 0.5619954133638784,
         "n_pulsars": 10000,
         "a_los_mean": 41341.75793345128,
         "a_los_std": 52657.81681611856,
         "p_spin_s": 0.005
       },
       "M28": {
-        "predicted_shift_dex": 1.9296964152271876,
-        "predicted_std": 0.565971365665431,
+        "predicted_shift_dex": 2.0089195658590846,
+        "predicted_std": 0.5680045658422322,
         "n_pulsars": 10000,
         "a_los_mean": 4639.390733424148,
         "a_los_std": 5934.906500363463,
         "p_spin_s": 0.005
       },
       "M62": {
-        "predicted_shift_dex": 2.4910074582583057,
-        "predicted_std": 0.5609419544007412,
+        "predicted_shift_dex": 2.570660259149445,
+        "predicted_std": 0.5616477721881881,
         "n_pulsars": 10000,
         "a_los_mean": 16704.99438322568,
         "a_los_std": 21259.633146540895,
         "p_spin_s": 0.005
       },
       "M5": {
-        "predicted_shift_dex": 1.5122696375344162,
-        "predicted_std": 0.5660521622248377,
+        "predicted_shift_dex": 1.590827111463181,
+        "predicted_std": 0.5693294311292005,
         "n_pulsars": 10000,
         "a_los_mean": 1760.1686325868282,
         "a_los_std": 2236.2904594823817,
         "p_spin_s": 0.005
       },
       "M3": {
-        "predicted_shift_dex": 1.1140862526623394,
-        "predicted_std": 0.5629085259960506,
+        "predicted_shift_dex": 1.190328076171756,
+        "predicted_std": 0.5734904622161168,
         "n_pulsars": 10000,
         "a_los_mean": 705.3280758838383,
         "a_los_std": 899.8310294082254,
         "p_spin_s": 0.005
       },
       "M53": {
-        "predicted_shift_dex": 0.8591160869288963,
-        "predicted_std": 0.5359864564624973,
+        "predicted_shift_dex": 0.9352262354367511,
+        "predicted_std": 0.544076921657425,
         "n_pulsars": 10000,
         "a_los_mean": 380.1291566738801,
         "a_los_std": 485.3199205267913,
         "p_spin_s": 0.005
       },
       "Omega_Cen": {
-        "predicted_shift_dex": 2.037981383351646,
-        "predicted_std": 0.5746057281308508,
+        "predicted_shift_dex": 2.1177632996588365,
+        "predicted_std": 0.5737774231366389,
         "n_pulsars": 10000,
         "a_los_mean": 5960.089000957093,
         "a_los_std": 7596.673337191501,
         "p_spin_s": 0.005
       },
       "M2": {
-        "predicted_shift_dex": 1.567954158564259,
-        "predicted_std": 0.5705331020614328,
+        "predicted_shift_dex": 1.6474413219621908,
+        "predicted_std": 0.5702338601296253,
         "n_pulsars": 10000,
         "a_los_mean": 2012.3888168962023,
         "a_los_std": 2564.760507078839,
         "p_spin_s": 0.005
       },
       "NGC_6440": {
-        "predicted_shift_dex": 2.7820416402777326,
-        "predicted_std": 0.5866460628730867,
+        "predicted_shift_dex": 2.861913780917593,
+        "predicted_std": 0.585599895550584,
         "n_pulsars": 10000,
         "a_los_mean": 33401.072169378625,
         "a_los_std": 42692.17428216084,
         "p_spin_s": 0.005
       },
       "NGC_6544": {
-        "predicted_shift_dex": 1.3938895835839098,
-        "predicted_std": 0.5666331661464468,
+        "predicted_shift_dex": 1.4730476048083325,
+        "predicted_std": 0.5683839179558157,
         "n_pulsars": 10000,
         "a_los_mean": 1350.6842472590913,
         "a_los_std": 1729.0602844442383,
         "p_spin_s": 0.005
       },
       "M30": {
-        "predicted_shift_dex": 1.211073786145544,
-        "predicted_std": 0.551445107724456,
+        "predicted_shift_dex": 1.2899785963874884,
+        "predicted_std": 0.5518868198958812,
         "n_pulsars": 10000,
         "a_los_mean": 867.2911403479563,
         "a_los_std": 1104.501481234758,
         "p_spin_s": 0.005
       },
       "NGC_6752": {
-        "predicted_shift_dex": 1.3604035748170986,
-        "predicted_std": 0.5603185375120207,
+        "predicted_shift_dex": 1.4396262380407485,
+        "predicted_std": 0.5609617157194121,
         "n_pulsars": 10000,
         "a_los_mean": 1231.856505932097,
         "a_los_std": 1565.9400610676535,
@@ -129,14 +129,14 @@
     }
   },
   "observed": {
-    "residual_dex": 0.5905561131808206,
-    "uncertainty_dex": 0.04862485845905251
+    "residual_dex": 0.6724422694850816,
+    "uncertainty_dex": 0.03883118646969855
   },
   "comparison": {
-    "difference_dex": -1.1947032407510487,
-    "significance_sigma": -24.569803977056726,
-    "deficit_ratio": 3.0230139254950803,
-    "deficit_sigma_model_scatter": 1.959703813705537,
+    "difference_dex": -1.1918105378910013,
+    "significance_sigma": -30.69209690054195,
+    "deficit_ratio": 2.772361125964944,
+    "deficit_sigma_model_scatter": 1.952460678868409,
     "interpretation": "OBSERVED_MUCH_LESS_THAN_NEWTONIAN",
     "verdict": "TEP_SUPPORTED"
   }
