@@ -287,6 +287,10 @@ def run_pipeline():
         ("step_32_download_cmc_data.py --all", "N-Body: Download CMC Data (All Clusters)"),
         ("step_37_cmc_gold_standard_analysis.py", "N-Body: CMC Gold Standard Test"),
         (
+            "step_37b_cmc_enclosed_mass_normalizations.py",
+            "N-Body: CMC Enclosed-Mass Normalization Benchmark",
+        ),
+        (
             "step_29_pulsar_dynamical_calibration.py",
             "N-Body Pushback: Dynamical Calibration",
         ),

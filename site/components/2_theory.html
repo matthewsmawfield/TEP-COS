@@ -1,601 +1,601 @@
 <h2>2. Theoretical Framework: The Screening Transition</h2>
 
 <p>
-    The Temporal Equivalence Principle predicts that gravitational time dilation
-    is enhanced at intermediate astrophysical scales while remaining consistent
-    with precision tests in the screened Solar System regime. This section
-    establishes the theoretical basis for the time-domain probe examined in this
-    work: pulsar spin-down in globular clusters, based on the continuous geometric
-    screening framework established in TEP v0.19 (Jakarta). This theoretical foundation is
-    necessary to derive the specific quantitative predictions (Pulsar Ṗ drift)
-    tested in the subsequent sections.
+ The Temporal Equivalence Principle predicts that gravitational time dilation
+ is enhanced at intermediate astrophysical scales while remaining consistent
+ with precision tests in the screened Solar System regime. This section
+ establishes the theoretical basis for the time-domain probe examined in this
+ work: pulsar spin-down in globular clusters, based on the continuous geometric
+ screening framework established in TEP (Jakarta). This theoretical foundation is
+ necessary to derive the specific quantitative predictions (Pulsar Ṗ drift)
+ tested in the subsequent sections.
 </p>
 
 <h2>2.1 The TEP Modification</h2>
 
 <div class="key-concept">
-    <h4>Notation and Conventions</h4>
-    <p>
-        To ensure consistency with the foundational theory (see Section 1) while
-        adapting for astrophysical phenomenology, the following conventions are
-        adopted:
-    </p>
-    <ul>
-        <li>
-            Metrics: $g_{\mu\nu}$ denotes the gravitational metric (Einstein
-            frame); $\tilde{g}_{\mu\nu}$ denotes the physical matter metric
-            (Jordan frame) to which clocks and rulers couple.
-        </li>
-        <li>
-            Fields: $\phi$ represents the fundamental scalar time field. $\Phi$
-            represents the standard Newtonian gravitational potential ($\Phi
-            \leq 0$).
-        </li>
-        <li>
-            Weak-Field Limit: In the non-relativistic limit appropriate for
-            clusters and halos, a linear mapping $\phi \propto \Phi$ is assumed,
-            absorbing coupling constants into the observable pulsar response
-            coefficient $\kappa_{\text{MSP}}$.
-        </li>
-        <li>
-            Proper Time ($\tau$): Always refers to the physical time measured by
-            an atomic clock ($\tilde{g}$-frame invariant).
-        </li>
-    </ul>
+ <h4>Notation and Conventions</h4>
+ <p>
+ To ensure consistency with the foundational theory (see Section 1) while
+ adapting for astrophysical phenomenology, the following conventions are
+ adopted:
+ </p>
+ <ul>
+ <li>
+ Metrics: $g_{\mu\nu}$ denotes the gravitational metric (Einstein
+ frame); $\tilde{g}_{\mu\nu}$ denotes the physical matter metric
+ (Jordan frame) to which clocks and rulers couple.
+ </li>
+ <li>
+ Fields: $\phi$ represents the fundamental scalar time field. $\Phi$
+ represents the standard Newtonian gravitational potential ($\Phi
+ \leq 0$).
+ </li>
+ <li>
+ Weak-Field Limit: In the non-relativistic limit appropriate for
+ clusters and halos, a linear mapping $\phi \propto \Phi$ is assumed,
+ absorbing coupling constants into the observable pulsar response
+ coefficient $\kappa_{\text{MSP}}$.
+ </li>
+ <li>
+ Proper Time ($\tau$): Always refers to the physical time measured by
+ an atomic clock ($\tilde{g}$-frame invariant).
+ </li>
+ </ul>
 </div>
 
 <p>
-    Under the Temporal Equivalence Principle, the local proper time τ is related
-    to coordinate time t by:
+ Under the Temporal Equivalence Principle, the local proper time τ is related
+ to coordinate time t by:
 </p>
 
 <div class="equation">
-    \begin{equation} \label{eq:theory_1}
-    \frac{d\tau}{dt} = 1 + \frac{\Phi}{c^2} + \kappa_{\text{MSP}} \cdot
-    f(\Phi, \nabla\Phi)
+ \begin{equation} \label{eq:theory_1}
+ \frac{d\tau}{dt} = 1 + \frac{\Phi}{c^2} + \kappa_{\text{MSP}} \cdot
+ f(\Phi, \nabla\Phi)
 \end{equation}
 </div>
 
 <p>
-    where Φ is the gravitational potential, and κ<sub>MSP</sub> is the
-    enhancement factor. Standard GR corresponds to κ<sub>MSP</sub> = 0. The
-    function f(Φ, ∇Φ) encodes the scale-dependent modification.
+ where Φ is the gravitational potential, and κ<sub>MSP</sub> is the
+ enhancement factor. Standard GR corresponds to κ<sub>MSP</sub> = 0. The
+ function f(Φ, ∇Φ) encodes the scale-dependent modification.
 </p>
 
 <h3>2.1.1 The Screening Mechanism: A Self-Contained Derivation</h3>
 
 <p>
-    To make the screening physics explicit and evaluable without recourse to
-    external references, the effective screening framework is presented here. The TEP
-    framework employs a scalar-tensor structure with two metrics on a single
-    spacetime manifold:
+ To make the screening physics explicit and evaluable without recourse to
+ external references, the effective screening framework is presented here. The TEP
+ framework employs a scalar-tensor structure with two metrics on a single
+ spacetime manifold:
 </p>
 
 <div class="key-concept">
-    <h4>Axiomatic Foundation</h4>
-    <ul>
-        <li>
-            Two-metric structure: Gravity is described by a
-            Lorentzian metric $g_{\mu\nu}$ (Einstein frame); matter fields and
-            clocks couple to the canonical causal (matter) metric $\tilde{g}_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu + A_{\rm loc}^{-2}(u_{\rm grav}(\mathbf x))A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu} + B_{\rm eff}(u_{\rm grav},\xi_{\rm grav})\bigl[\nabla_\mu\phi\nabla_\nu\phi-(U\cdot\nabla\phi)^2U_\mu U_\nu\bigr]$ ($U_\mu\equiv-\nabla_\mu\theta/\sqrt{-(\nabla\theta)^2}$, $\Pi_{\mu\nu}=g_{\mu\nu}+U_\mu U_\nu$; Paper 0, §2.2, Step 86), written in conformal–disformal shorthand as
-            $\tilde{g}_{\mu\nu} = A^2(\phi) g_{\mu\nu} + B(\phi) \nabla_\mu\phi
-            \nabla_\nu\phi$, where $A(\phi) = \exp(\beta_A \phi/M_{\rm Pl})$ is
-            the universal conformal factor.
-        </li>
-        <li>
-            Temporal Equivalence Principle: All
-            non-gravitational processes evolve according to proper time $d\tau$
-            defined by $\tilde{g}_{\mu\nu}$. In local freely falling frames,
-            physics reduces to special relativity with invariant $c$.
-        </li>
-        <li>
-            Screening via continuous gradient: Rather than 
-            operating via discrete boundary cutoffs or thin-shell transitions, 
-            screening manifests as a continuous spatial profile governed by the 
-            non-linear superposition of field gradients (Temporal Shear). 
-            This suppresses Temporal Shear and the associated clock-rate
-            responses in regions of high curvature (Solar System) while
-            leaving low-curvature astrophysical environments accessible to
-            dynamics.
-        </li>
-    </ul>
+ <h4>Axiomatic Foundation</h4>
+ <ul>
+ <li>
+ Two-metric structure: Gravity is described by a
+ Lorentzian metric $g_{\mu\nu}$ (Einstein frame); matter fields and
+ clocks couple to the canonical causal (matter) metric $\tilde{g}_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu + A_{\rm loc}^{-2}(u_{\rm grav}(\mathbf x))A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu}$ $+$ $B_{\rm eff}(u_{\rm grav},\xi_{\rm grav})\bigl[\nabla_\mu\phi\nabla_\nu\phi-(U\cdot\nabla\phi)^2U_\mu U_\nu\bigr]$ ($U_\mu\equiv-\nabla_\mu\theta/\sqrt{-(\nabla\theta)^2}$, $\Pi_{\mu\nu}=g_{\mu\nu}+U_\mu U_\nu$; Paper 0, §2.2, Step 86), written in conformal–disformal shorthand as
+ $\tilde{g}_{\mu\nu} = A^2(\phi) g_{\mu\nu} + B(\phi) \nabla_\mu\phi
+ \nabla_\nu\phi$, where $A(\phi) = \exp(\beta_A \phi/M_{\rm Pl})$ is
+ the universal conformal factor.
+ </li>
+ <li>
+ Temporal Equivalence Principle: All
+ non-gravitational processes evolve according to proper time $d\tau$
+ defined by $\tilde{g}_{\mu\nu}$. In local freely falling frames,
+ physics reduces to special relativity with invariant $c$.
+ </li>
+ <li>
+ Screening via continuous gradient: Rather than 
+ operating via discrete boundary cutoffs or thin-shell transitions, 
+ screening manifests as a continuous spatial profile governed by the 
+ non-linear superposition of field gradients (Temporal Shear). 
+ This suppresses Temporal Shear and the associated clock-rate
+ responses in regions of high curvature (Solar System) while
+ leaving low-curvature astrophysical environments accessible to
+ dynamics.
+ </li>
+ </ul>
 </div>
 
 <p>
-    The Action and Field Equations. For comparison, the canonical scalar baseline in the Einstein
-    frame is:
+ The Action and Field Equations. For comparison, the canonical scalar baseline in the Einstein
+ frame is:
 </p>
 
 <div class="equation">
-    \begin{equation} \label{eq:theory_2}
-    S = \int d^4x \sqrt{-g} \left[ \frac{M_{\rm Pl}^2}{2} R - \frac{1}{2}
-    g^{\mu\nu} \partial_\mu\phi \partial_\nu\phi - V(\phi) \right] +
-    S_{\rm matter}[\psi, \tilde{g}_{\mu\nu}, \phi]
+ \begin{equation} \label{eq:theory_2}
+ S = \int d^4x \sqrt{-g} \left[ \frac{M_{\rm Pl}^2}{2} R - \frac{1}{2}
+ g^{\mu\nu} \partial_\mu\phi \partial_\nu\phi - V(\phi) \right] +
+ S_{\rm matter}[\psi, \tilde{g}_{\mu\nu}, \phi]
 \end{equation}
 </div>
 
 <p>
-    where $\tilde{g}_{\mu\nu} = A^2(\phi) g_{\mu\nu} + B(\phi) \nabla_\mu\phi
-    \nabla_\nu\phi$ (in isotropic shorthand; canonical $\sigma = 1$ Causal Area Reciprocity form $\tilde g_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav})U_\mu U_\nu + A_{\rm loc}^{-2}(u_{\rm grav})A_{\rm sp}^2(u_{\rm drift})\Pi_{\mu\nu} + B_{\rm eff}(u_{\rm grav},\xi_{\rm grav})\bigl[\nabla_\mu\phi\nabla_\nu\phi-(U\cdot\nabla\phi)^2U_\mu U_\nu\bigr]$). The operative TEP screening realization used across the corpus replaces this canonical scalar kinetic sector with the two-branch chronometric completion $\Lambda_T^4\mathcal{P}(\xi) - V(\phi) = \Lambda_T^4(\varepsilon_{\rm reg}\xi + \frac{2k}{3}\xi^{3/2} + \xi^2) - V(\phi)$ ($\mathcal{P}'(\xi)=\varepsilon_{\rm reg}+k\sqrt{\xi}+2\xi$, $k\simeq 16.03$, derived cosmic-drift scale $\Lambda_T = \sqrt{M_{\rm Pl}H_{\rm drift}/c} = 1.91$ meV; Paper 0, §2.2), for which static ellipticity and time-dependent hyperbolicity are certified on the adopted branch; the canonical equations below are retained to display the baseline scalar-tensor sourcing structure. Variation of the baseline action yields the Einstein equations
-    $G_{\mu\nu} = M_{\rm Pl}^{-2} [T_{\mu\nu}(\phi) + T_{\mu\nu}^{\rm (matt)}]$
-    and the scalar field equation:
+ where $\tilde{g}_{\mu\nu} = A^2(\phi) g_{\mu\nu} + B(\phi) \nabla_\mu\phi
+ \nabla_\nu\phi$ (in isotropic shorthand; canonical $\sigma = 1$ Causal Area Reciprocity form $\tilde g_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav})U_\mu U_\nu + A_{\rm loc}^{-2}(u_{\rm grav})A_{\rm sp}^2(u_{\rm drift})\Pi_{\mu\nu} + B_{\rm eff}(u_{\rm grav},\xi_{\rm grav})\bigl[\nabla_\mu\phi\nabla_\nu\phi-(U\cdot\nabla\phi)^2U_\mu U_\nu\bigr]$). The operative TEP screening realization used across the corpus replaces this canonical scalar kinetic sector with the two-branch chronometric completion $\Lambda_T^4\mathcal{P}(\xi) - V(\phi) = \Lambda_T^4(\varepsilon_{\rm reg}\xi + \frac{2k}{3}\xi^{3/2} + \xi^2) - V(\phi)$ ($\mathcal{P}'(\xi)=\varepsilon_{\rm reg}+k\sqrt{\xi}+2\xi$, $k\simeq 16.03$, derived cosmic-drift scale $\Lambda_T = \sqrt{M_{\rm Pl}H_{\rm drift}/c} = 1.91$ meV; Paper 0, §2.2), for which static ellipticity and time-dependent hyperbolicity are certified on the adopted branch; the canonical equations below are retained to display the baseline scalar-tensor sourcing structure. Variation of the baseline action yields the Einstein equations
+ $G_{\mu\nu} = M_{\rm Pl}^{-2} [T_{\mu\nu}(\phi) + T_{\mu\nu}^{\rm (matt)}]$
+ and the scalar field equation:
 </p>
 
 <div class="equation">
-    \begin{equation} \label{eq:theory_3}
-    \Box\phi - V'(\phi) = -\alpha(\phi) T + S_{\rm disf}
+ \begin{equation} \label{eq:theory_3}
+ \Box\phi - V'(\phi) = -\alpha(\phi) T + S_{\rm disf}
 \end{equation}
 </div>
 
 <p>
-    where $\alpha(\phi) \equiv d \ln A/d\phi = \beta_A/M_{\rm Pl}$, $T \equiv
-    \tilde{g}^{\mu\nu} \tilde{T}_{\mu\nu}$ is the matter-frame trace, and
-    $S_{\rm disf}$ represents disformal source terms. In the non-relativistic 
-    limit for slow observers, the proper time increment is $d\tau/dt \approx
-    A(\phi) = \exp(\beta_A \phi/M_{\rm Pl})$.
+ where $\alpha(\phi) \equiv d \ln A/d\phi = \beta_A/M_{\rm Pl}$, $T \equiv
+ \tilde{g}^{\mu\nu} \tilde{T}_{\mu\nu}$ is the matter-frame trace, and
+ $S_{\rm disf}$ represents disformal source terms. In the non-relativistic 
+ limit for slow observers, the proper time increment is $d\tau/dt \approx
+ A(\phi) = \exp(\beta_A \phi/M_{\rm Pl})$.
 </p>
 
 <div class="key-concept">
-    <h4>Observable Response Coefficient</h4>
-    <p>
-        <em>$\kappa_{\text{MSP}}$ is treated as an observable pulsar response coefficient.</em>
-        It is not identified with the microscopic coupling $\beta_A$. Solar-System PPN and MICROSCOPE tests constrain the environmentally screened effective source and composition-dependent couplings rather than directly determining the unsuppressed conformal parameter $\beta_A$. In the corpus-wide transfer architecture (Paper 0 §7; Paper 11, Step 62), the unsuppressed $\sim 10^6$ reference scale arises from the volumetric saturation-to-envelope density ratio $\rho_T/\bar\rho_{\rm proc}$ at $\rho_T \approx 20\ {\rm g\,cm^{-3}}$ and the unit-transport benchmark $\lambda_0 = 1$ (with bare coupling $|\beta_A| = 1$ fixed by Paper 0), while the pulsar-timing channel compounds the cluster core potential with the self-screened compact-endpoint boundary. In the PPN strategy of parameterising the observable response separately from the microscopic coupling, $\kappa_{\text{MSP}}$ is fitted directly to data as the effective response in the active-shear globular 
-        cluster environment (Appendix C). The empirical phenomenology is:
-    </p>
-    <div class="equation">
-        \begin{equation} \label{eq:theory_4}
-    \frac{d\tau}{dt} = 1 + \frac{\Phi}{c^2} + \kappa_{\text{MSP}}^{\text{emp}} \frac{\Phi}{c^2}
+ <h4>Observable Response Coefficient</h4>
+ <p>
+ <em>$\kappa_{\text{MSP}}$ is treated as an observable pulsar response coefficient.</em>
+ It is not identified with the microscopic coupling $\beta_A$. Solar-System PPN and MICROSCOPE tests constrain the environmentally screened effective source and composition-dependent couplings rather than directly determining the unsuppressed conformal parameter $\beta_A$. In the corpus-wide transfer architecture (Paper 0 §7; Paper 11, Step 62), the unsuppressed $\sim 10^6$ reference scale arises from the volumetric saturation-to-envelope density ratio $\rho_T/\bar\rho_{\rm proc}$ at $\rho_T \approx 20\ {\rm g\,cm^{-3}}$ and the unit-transport benchmark $\lambda_0 = 1$ (with bare coupling $|\beta_A| = 1$ fixed by Paper 0), while the pulsar-timing channel compounds the cluster core potential with the self-screened compact-endpoint boundary. In the PPN strategy of parameterising the observable response separately from the microscopic coupling, $\kappa_{\text{MSP}}$ is fitted directly to data as the effective response in the active-shear globular 
+ cluster environment (Appendix C). The empirical phenomenology is:
+ </p>
+ <div class="equation">
+ \begin{equation} \label{eq:theory_4}
+ \frac{d\tau}{dt} = 1 + \frac{\Phi}{c^2} + \kappa_{\text{MSP}}^{\text{emp}} \frac{\Phi}{c^2}
 \end{equation}
-    </div>
-    <p>
-        where the empirically screened coefficient $\kappa_{\text{MSP}}^{\text{emp}}$
-        is determined from observational data, not from a theoretical derivation.
-        The geometric compactness expressions and density-dependent-mass screening
-        solutions are candidate <em>transfer models</em> that may relate microscopic couplings
-        to observable responses; they are not required for the empirical test.
-        See Appendix C for a candidate transfer model on the canonical admissible
-        potential of Paper 0.
-    </p>
+ </div>
+ <p>
+ where the empirically screened coefficient $\kappa_{\text{MSP}}^{\text{emp}}$
+ is determined from observational data, not from a theoretical derivation.
+ The geometric compactness expressions and density-dependent-mass screening
+ solutions are candidate <em>transfer models</em> that may relate microscopic couplings
+ to observable responses; they are not required for the empirical test.
+ See Appendix C for a candidate transfer model on the canonical admissible
+ potential of Paper 0.
+ </p>
 </div>
 
 <div class="equation">\begin{equation} \label{eq:theory_5}
-    \kappa_{\text{MSP}}^{\text{emp}} \approx 0.05
+ \kappa_{\text{MSP}}^{\text{emp}} \approx 0.05
 \end{equation}</div>
 
 <p>
-    This order of magnitude is consistent with the observed spin-down excess
-    in globular cluster pulsars. The empirical value is determined from data,
-    not from a theoretical derivation.
+ This order of magnitude is consistent with the observed spin-down excess
+ in globular cluster pulsars. The empirical value is determined from data,
+ not from a theoretical derivation.
 </p>
 
 <p>
-    A complementary pipeline computation (step_44_kappa_msp_prior.json)
-    inverts the observed 0.677 dex raw excess with real cluster parameters
-    to derive a separately normalised full response coefficient
-    $\tilde\kappa_{\rm MSP} = (3.9 \pm 2.2)\times 10^4$ (dimensionless).
-    This quantity absorbs the potential depth and acceleration fraction
-    into a single response coefficient suitable for cross-probe comparison
-    with the Cepheid coefficient $\kappa_{\rm Cep} \sim 10^6$ mag
-    (Paper 11). The two normalisations — $\kappa_{\text{MSP}}^{\text{emp}} \approx 0.05$
-    as the fractional in-equation coupling in the spin-down
-    equation, and $\tilde\kappa_{\rm MSP} \sim 10^4$ as the full response
-    coefficient — trace back to the same unsuppressed geometric factor $\sim\!10^6$
-    with different screening normalisations. Paper 11's cross-probe
-    comparison uses $\tilde\kappa_{\rm MSP}$; the spin-down equations
-    here use $\kappa_{\text{MSP}}^{\text{emp}}$.
+ A complementary pipeline computation (step_44_kappa_msp_prior.json)
+ inverts the observed 0.677 dex raw excess with real cluster parameters
+ to derive a separately normalised full response coefficient
+ $\tilde\kappa_{\rm MSP} = (3.9 \pm 2.2)\times 10^4$ (dimensionless).
+ This quantity absorbs the potential depth and acceleration fraction
+ into a single response coefficient suitable for cross-probe comparison
+ with the Cepheid coefficient $\kappa_{\rm Cep} \sim 10^6$ mag
+ (Paper 11). The two normalisations — $\kappa_{\text{MSP}}^{\text{emp}} \approx 0.05$
+ as the fractional in-equation coupling in the spin-down
+ equation, and $\tilde\kappa_{\rm MSP} \sim 10^4$ as the full response
+ coefficient — trace back to the same unsuppressed geometric factor $\sim\!10^6$
+ with different screening normalisations. Paper 11's cross-probe
+ comparison uses $\tilde\kappa_{\rm MSP}$; the spin-down equations
+ here use $\kappa_{\text{MSP}}^{\text{emp}}$.
 </p>
 
 <p>
-    The sector-decoupling argument establishing why this large response coefficient coexists with Solar System and composition tests is derived in the screening hierarchy framework (Papers 6 and 11); in brief, MICROSCOPE constrains composition-dependent scalar charge, Cassini constrains the screened PPN/source-charge and Shapiro sector, and GW170817 constrains differential disformal cone tilt; none of these directly fixes the channel response coefficient κ<sub>MSP</sub>.
+ The sector-decoupling argument establishing why this large response coefficient coexists with Solar System and composition tests is derived in the screening hierarchy framework (Papers 6 and 11); in brief, MICROSCOPE constrains composition-dependent scalar charge, Cassini constrains the screened PPN/source-charge and Shapiro sector, and GW170817 constrains differential disformal cone tilt; none of these directly fixes the channel response coefficient κ<sub>MSP</sub>.
 </p>
 
 <p>
-    The TEP framework uses observational data to constrain the
-    <em>class</em> of viable modified gravity theories through the
-    observable pulsar response coefficient $\kappa_{\text{MSP}}^{\text{emp}} \approx 0.05$ (Eq.&nbsp;\ref{eq:theory_5}; not the microscopic coupling $\beta_A$) across intermediate-scale astrophysical systems (globular clusters, galaxy clusters, and cosmological baselines) alongside the topological transition scale $R_T$, following the same
-    strategy as the PPN (Parameterized Post-Newtonian) framework used to
-    test GR in the Solar System. The effective screening framework motivates the response model tested here; candidate transfer models are discussed separately and are not required for the empirical inference.
+ The TEP framework uses observational data to constrain the
+ <em>class</em> of viable modified gravity theories through the
+ observable pulsar response coefficient $\kappa_{\text{MSP}}^{\text{emp}} \approx 0.05$ (Eq.&nbsp;\ref{eq:theory_5}; not the microscopic coupling $\beta_A$) across intermediate-scale astrophysical systems (globular clusters, galaxy clusters, and cosmological baselines) alongside the topological transition scale $R_T$, following the same
+ strategy as the PPN (Parameterized Post-Newtonian) framework used to
+ test GR in the Solar System. The effective screening framework motivates the response model tested here; candidate transfer models are discussed separately and are not required for the empirical inference.
 </p>
 
 <div class="key-concept">
-    <h4>Screening and the Scale-Transition</h4>
-    <p>
-        TEP requires intermediate-scale signals to coexist with strict Solar
-        System bounds. This is achieved via a screening transition: the
-        observable pulsar response coefficient $\kappa_{\text{MSP}}^{\text{emp}}$ is environment-dependent,
-        its gradients geometrically suppressed in compact, steep-gradient regimes
-        (Solar System) but active in extended, shallow-gradient configurations (clusters).
-    </p>
-    <p>
-        Mechanistically, this operates via environment-responsive Temporal Shear suppression,
-        acting on the Temporal Shear (field gradient). The observational consequence is a "flattening" behavior:
-        clock-rate anomalies appear in diffuse potentials where gradients remain coherent,
-        but vanish locally when the local topology is flattened. The absence of local anomalies
-        constrains the environmental/source-screening function $S_\Sigma(E)$, not ρ<sub>T</sub> alone,
-        rather than falsifying the underlying conformal coupling.
-    </p>
+ <h4>Screening and the Scale-Transition</h4>
+ <p>
+ TEP requires intermediate-scale signals to coexist with strict Solar
+ System bounds. This is achieved via a screening transition: the
+ observable pulsar response coefficient $\kappa_{\text{MSP}}^{\text{emp}}$ is environment-dependent,
+ its gradients geometrically suppressed in compact, steep-gradient regimes
+ (Solar System) but active in extended, shallow-gradient configurations (clusters).
+ </p>
+ <p>
+ Mechanistically, this operates via environment-responsive Temporal Shear suppression,
+ acting on the Temporal Shear (field gradient). The observational consequence is a "flattening" behavior:
+ clock-rate anomalies appear in diffuse potentials where gradients remain coherent,
+ but vanish locally when the local topology is flattened. The absence of local anomalies
+ constrains the environmental/source-screening function $S_\Sigma(E)$, not ρ<sub>T</sub> alone,
+ rather than falsifying the underlying conformal coupling.
+ </p>
 </div>
 
 <div class="key-concept">
-    <p>
-        The screening hierarchy contains only a single material reference density — the Temporal Topology saturation scale $\rho_T \approx 20$ g/cm³ governing the amplitude/potential sector — while diffuse astrophysical shear modulation is governed purely by acceleration through the zero-parameter kinetic invariant $\xi = g^2/(2g_t^2)$ at the cosmic-drift threshold $g_t = cH_0/2 \approx 3.3\times 10^{-10}$ m/s² (Paper 0 §7; Paper 11 Step 68). In planar spiral disks of vertical scale height $z_d$, vertical Gauss-law acceleration $g_{\rm disk} = 4\pi G\rho_* z_d$ crosses $g_t$ automatically at $\rho_* = g_t/(4\pi G z_d) \approx 0.48\,M_\odot/\text{pc}^3$ ($\sim 3\times 10^{-23}$ g/cm³ for median $z_d \simeq 388$ pc) without introducing any separate galactic density constant:
-    </p>
-    <ul>
-        <li>
-            <em>Saturated potential/gradient regime ($\rho \gtrsim \rho_T$ or $g \gg g_t$):</em> 
-            Temporal Shear is kinematically suppressed ($\mathcal{S}_\Sigma \to 0$). The 
-            local force sector recovers standard GR (Solar System).
-        </li>
-        <li>
-            <em>Active Halo Shear ($g_{\rm amb} \lesssim g_t$, Globular Clusters):</em> 
-            Gradient coherence length exceeds cluster size. 
-            Despite elevated local core stellar density ($\rho \sim 10^{-18}$ g/cm³), the 
-            cluster sits in the diffuse outer galactic halo potential gradient, allowing active 
-            TEP clock-drift modulation ($\Gamma = 0.39$ vs Newtonian $0.75$).
-        </li>
-        <li>
-            <em>Planar-Disk Transition ($\xi_{\rm disk} \sim 1$, $g_{\rm disk} \sim g_t$):</em> 
-            Vertical disk acceleration matches $g_t$ across spiral disks, 
-            producing the zero-parameter distance-ladder modulation of Paper 11.
-        </li>
-    </ul>
-    <table class="data-table">
-        <thead>
-            <tr>
-                <th>System</th>
-                <th>Mass</th>
-                <th>Ambient ρ</th>
-                <th>Screening Status</th>
-                <th>TEP Observable</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Earth Interior</td>
-                <td>6 × 10<sup>27</sup> g</td>
-                <td>~5–13 g/cm³</td>
-                <td>Partial/Transition (ρ ~ ρ<sub>T</sub>)</td>
-                <td>GNSS correlations (measured λ<sub>T</sub> ≈ 4,200 km; geometric R<sub>T</sub>(M<sub>&oplus;</sub>) ≈ 4,146 km)</td>
-            </tr>
-            <tr>
-                <td>Globular Cluster</td>
-                <td>10<sup>6</sup> M<sub>☉</sub></td>
-                <td>~10<sup>−18</sup> g/cm³</td>
-                <td>Weak screening (ρ ≪ ρ<sub>T</sub>)</td>
-                <td>Pulsar timing anomaly (this work)</td>
-            </tr>
-            <tr>
-                <td>Galaxy Halo</td>
-                <td>10<sup>12</sup> M<sub>☉</sub></td>
-                <td>~10<sup>−24</sup> g/cm³</td>
-                <td>Weak screening (ρ ≪ ρ<sub>T</sub>)</td>
-                <td>External constraints</td>
-            </tr>
-        </tbody>
-    </table>
-    <p>
-        The key observational signature in weakly screened systems is
-        <em>suppressed density scaling</em>: the TEP clock response
-        exhibits topological flattening once field gradients become coherent, producing
-        residuals that do not scale with density as strongly as Newtonian
-        dynamics predicts. The pulsar channel demonstrates this with a 4.1σ
-        rejection of ρ² dynamics (observed slope 36% of expectation).
-    </p>
+ <p>
+ The screening hierarchy contains only a single material reference density — the Temporal Topology saturation scale $\rho_T \approx 20$ g/cm³ governing the amplitude/potential sector — while diffuse astrophysical shear modulation is governed purely by acceleration through the zero-parameter kinetic invariant $\xi = g^2/(2g_t^2)$ at the cosmic-drift threshold $g_t = cH_0/2 \approx 3.3\times 10^{-10}$ m/s² (Paper 0 §7; Paper 11 Step 68). In planar spiral disks of vertical scale height $z_d$, vertical Gauss-law acceleration $g_{\rm disk} = 4\pi G\rho_* z_d$ crosses $g_t$ automatically at $\rho_* = g_t/(4\pi G z_d) \approx 0.48\,M_\odot/\text{pc}^3$ ($\sim 3\times 10^{-23}$ g/cm³ for median $z_d \simeq 388$ pc) without introducing any separate galactic density constant:
+ </p>
+ <ul>
+ <li>
+ <em>Saturated potential/gradient regime ($\rho \gtrsim \rho_T$ or $g \gg g_t$):</em> 
+ Temporal Shear is kinematically suppressed ($\mathcal{S}_\Sigma \to 0$). The 
+ local force sector recovers standard GR (Solar System).
+ </li>
+ <li>
+ <em>Active Halo Shear ($g_{\rm amb} \lesssim g_t$, Globular Clusters):</em> 
+ Gradient coherence length exceeds cluster size. 
+ Despite elevated local core stellar density ($\rho \sim 10^{-18}$ g/cm³), the 
+ cluster sits in the diffuse outer galactic halo potential gradient, allowing active 
+ TEP clock-drift modulation ($\Gamma = 0.39$ vs Newtonian $0.75$).
+ </li>
+ <li>
+ <em>Planar-Disk Transition ($\xi_{\rm disk} \sim 1$, $g_{\rm disk} \sim g_t$):</em> 
+ Vertical disk acceleration matches $g_t$ across spiral disks, 
+ producing the zero-parameter distance-ladder modulation of Paper 11.
+ </li>
+ </ul>
+ <table class="data-table">
+ <thead>
+ <tr>
+ <th>System</th>
+ <th>Mass</th>
+ <th>Ambient ρ</th>
+ <th>Screening Status</th>
+ <th>TEP Observable</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr>
+ <td>Earth Interior</td>
+ <td>6 × 10<sup>27</sup> g</td>
+ <td>~5–13 g/cm³</td>
+ <td>Partial/Transition (ρ ~ ρ<sub>T</sub>)</td>
+ <td>GNSS correlations (measured λ<sub>T</sub> ≈ 4,200 km; geometric R<sub>T</sub>(M<sub>&oplus;</sub>) ≈ 4,146 km)</td>
+ </tr>
+ <tr>
+ <td>Globular Cluster</td>
+ <td>10<sup>6</sup> M<sub>☉</sub></td>
+ <td>~10<sup>−18</sup> g/cm³</td>
+ <td>Weak screening (ρ ≪ ρ<sub>T</sub>)</td>
+ <td>Pulsar timing anomaly (this work)</td>
+ </tr>
+ <tr>
+ <td>Galaxy Halo</td>
+ <td>10<sup>12</sup> M<sub>☉</sub></td>
+ <td>~10<sup>−24</sup> g/cm³</td>
+ <td>Weak screening (ρ ≪ ρ<sub>T</sub>)</td>
+ <td>External constraints</td>
+ </tr>
+ </tbody>
+ </table>
+ <p>
+ The key observational signature in weakly screened systems is
+ <em>suppressed density scaling</em>: the TEP clock response
+ exhibits topological flattening once field gradients become coherent, producing
+ residuals that do not scale with density as strongly as Newtonian
+ dynamics predicts. The pulsar channel demonstrates this with a 4.1σ
+ rejection of ρ² dynamics (observed slope 52% of the Newtonian expectation).
+ </p>
 </div>
 
 <h2>2.2 Pulsar Spin-Down Drift</h2>
 
 <p>
-    Pulsars are nature's most precise clocks. These rapidly rotating neutron
-    stars emit beams of radiation like cosmic lighthouses, with periods measured
-    to fifteen decimal places. Over time, pulsars slow down as their rotation
-    loses energy to magnetic braking. The rate of this spin-down, denoted Ṗ,
-    provides a window into the local flow of time.
+ Pulsars are nature's most precise clocks. These rapidly rotating neutron
+ stars emit beams of radiation like cosmic lighthouses, with periods measured
+ to fifteen decimal places. Over time, pulsars slow down as their rotation
+ loses energy to magnetic braking. The rate of this spin-down, denoted Ṗ,
+ provides a window into the local flow of time.
 </p>
 
 <p>
-    Under General Relativity, a pulsar's observed spin-down rate differs from
-    its intrinsic rate only through propagation and kinematic corrections. A
-    static potential offset cannot contribute: it rescales the received period
-    and the observer's time coordinate by the same factor, so it cancels
-    identically in the dimensionless drift, whose gravitational content is
-    carried by the acceleration, transverse-velocity (Shklovskii), and jerk
-    terms:
+ Under General Relativity, a pulsar's observed spin-down rate differs from
+ its intrinsic rate only through propagation and kinematic corrections. A
+ static potential offset cannot contribute: it rescales the received period
+ and the observer's time coordinate by the same factor, so it cancels
+ identically in the dimensionless drift, whose gravitational content is
+ carried by the acceleration, transverse-velocity (Shklovskii), and jerk
+ terms:
 </p>
 
 <div class="equation">
-    \begin{equation} \label{eq:theory_7}
-    \dot{P}_{\text{obs}} = \dot{P}_{\text{int}} + \left(\frac{a_\ell}{c} +
-    \frac{v_\perp^{2}}{D\,c} + \zeta\right) P
+ \begin{equation} \label{eq:theory_7}
+ \dot{P}_{\text{obs}} = \dot{P}_{\text{int}} + \left(\frac{a_\ell}{c} +
+ \frac{v_\perp^{2}}{D\,c} + \zeta\right) P
 \end{equation}
 </div>
 
 <p>
-    For a pulsar deeper in a globular-cluster potential by ΔΦ/c² ~
-    5×10<sup>−8</sup>, the received <em>period</em> is redshifted by
-    0.000005% — a period-level offset absorbed into the measured P and the
-    timing solution — while its contribution to Ṗ is identically zero. The GR
-    content of the Ṗ ensemble is the spread generated by the line-of-sight
-    acceleration term, the standard GC broadening channel.
+ For a pulsar deeper in a globular-cluster potential by ΔΦ/c² ~
+ 5×10<sup>−8</sup>, the received <em>period</em> is redshifted by
+ 0.000005% — a period-level offset absorbed into the measured P and the
+ timing solution — while its contribution to Ṗ is identically zero. The GR
+ content of the Ṗ ensemble is the spread generated by the line-of-sight
+ acceleration term, the standard GC broadening channel.
 </p>
 
 <p>
-    TEP introduces an additional environment-dependent structure on the same
-    transport form. The scalar sector modifies both the clock-amplitude
-    response to the local field depth and the Temporal-Shear contribution to
-    the true acceleration field, through the distinct environmental
-    screening functions $S_A(E)$ and $S_\Sigma(E)$ of Section 2.1.1 rather
-    than a single coupling. Since cluster pulsars are dominated by the
-    acceleration term (45% show negative Ṗ), the discriminating channel is
-    the drift term, whose line-of-sight acceleration carries the screened
-    shear response:
+ TEP introduces an additional environment-dependent structure on the same
+ transport form. The scalar sector modifies both the clock-amplitude
+ response to the local field depth and the Temporal-Shear contribution to
+ the true acceleration field, through the distinct environmental
+ screening functions $S_A(E)$ and $S_\Sigma(E)$ of Section 2.1.1 rather
+ than a single coupling. Since cluster pulsars are dominated by the
+ acceleration term (45% show negative Ṗ), the discriminating channel is
+ the drift term, whose line-of-sight acceleration carries the screened
+ shear response:
 </p>
 
 <div class="equation">
-    \begin{equation} \label{eq:theory_8}
-    \dot{P}_{\text{obs}} = \dot{P}_{\text{int}} + \left(\frac{a_\ell}{c} +
-    v\,\partial_\parallel \ln A + \frac{v_\perp^{2}}{D\,c} + \zeta\right) P,
-    \qquad a_\ell = \bigl(1 + 2\beta_A^{2}\,S_\Sigma(E)\bigr)\,a_{N,\ell}
+ \begin{equation} \label{eq:theory_8}
+ \dot{P}_{\text{obs}} = \dot{P}_{\text{int}} + \left(\frac{a_\ell}{c} +
+ v\,\partial_\parallel \ln A + \frac{v_\perp^{2}}{D\,c} + \zeta\right) P,
+ \qquad a_\ell = \bigl(1 + 2\beta_A^{2}\,S_\Sigma(E)\bigr)\,a_{N,\ell}
 \end{equation}
 </div>
 
 <p>
-    where $v\,\partial_\parallel \ln A$ is the clock-gradient drift
-    accumulated as the pulsar moves through the temporal landscape — a term
-    with no Newtonian analogue — and $a_{N,\ell}$ is the Newtonian
-    line-of-sight acceleration. The two response functions are not
-    interchangeable: the clock-amplitude channel governed by $S_A(E)$
-    rescales the measured period and, being static on the relevant
-    timescales, cancels identically in the dimensionless drift, while the
-    screened shear response $S_\Sigma(E)$ enters through the true
-    acceleration itself. In coherent-gradient cores the shear contribution
-    is suppressed toward zero and $a_\ell$ approaches its Newtonian value —
-    the floor of the channel, which a temporal shear cannot undercut because
-    it only ever adds inward force. Assigning a single response coefficient
-    to the amplitude and drift channels would conflate them, which the
-    Temporal Topology explicitly distinguishes.
+ where $v\,\partial_\parallel \ln A$ is the clock-gradient drift
+ accumulated as the pulsar moves through the temporal landscape — a term
+ with no Newtonian analogue — and $a_{N,\ell}$ is the Newtonian
+ line-of-sight acceleration. The two response functions are not
+ interchangeable: the clock-amplitude channel governed by $S_A(E)$
+ rescales the measured period and, being static on the relevant
+ timescales, cancels identically in the dimensionless drift, while the
+ screened shear response $S_\Sigma(E)$ enters through the true
+ acceleration itself. In coherent-gradient cores the shear contribution
+ is suppressed toward zero and $a_\ell$ approaches its Newtonian value —
+ the floor of the channel, which a temporal shear cannot undercut because
+ it only ever adds inward force. Assigning a single response coefficient
+ to the amplitude and drift channels would conflate them, which the
+ Temporal Topology explicitly distinguishes.
 </p>
 
 <div class="key-concept">
-    <h4>Why the Gradient Term Dominates: A Quantitative Demonstration</h4>
-    <p>
-        For a typical globular cluster core, one can explicitly compute the
-        ratio of the acceleration term to the time-dilation term. Consider a
-        Plummer model with mass $M = 10^6 M_\odot$ and core radius $R_c = 1$ pc:
-    </p>
-    <div class="equation">
-        \begin{equation} \label{eq:theory_9}
-    \text{Potential term:} \quad \frac{\Phi}{c^2} = \frac{GM}{R_c c^2}
-        \approx \frac{(6.67 \times 10^{-11})(2 \times 10^{36})}{(3 \times
-        10^{16})(9 \times 10^{16})} \approx 5 \times 10^{-8}
+ <h4>Why the Gradient Term Dominates: A Quantitative Demonstration</h4>
+ <p>
+ For a typical globular cluster core, one can explicitly compute the
+ ratio of the acceleration term to the time-dilation term. Consider a
+ Plummer model with mass $M = 10^6 M_\odot$ and core radius $R_c = 1$ pc:
+ </p>
+ <div class="equation">
+ \begin{equation} \label{eq:theory_9}
+ \text{Potential term:} \quad \frac{\Phi}{c^2} = \frac{GM}{R_c c^2}
+ \approx \frac{(6.67 \times 10^{-11})(2 \times 10^{36})}{(3 \times
+ 10^{16})(9 \times 10^{16})} \approx 5 \times 10^{-8}
 \end{equation}
-    </div>
-    <div class="equation">
-        \begin{equation} \label{eq:theory_10}
-    \text{Acceleration term:} \quad \frac{a_\ell}{c} \cdot P \approx
-        \frac{GM}{R_c^2 c} \cdot P \approx \frac{(6.67 \times 10^{-11})(2 \times
-        10^{36})}{(3 \times 10^{16})^2 (3 \times 10^8)} \cdot (3 \times 10^{-3})
-        \approx 1.5 \times 10^{-18} \text{ s/s}
+ </div>
+ <div class="equation">
+ \begin{equation} \label{eq:theory_10}
+ \begin{aligned}
+ \text{Acceleration term:} \quad \frac{a_\ell}{c} \cdot P &\approx
+ \frac{GM}{R_c^2 c} \cdot P \\
+ &\approx \frac{(6.67 \times 10^{-11})(2 \times
+ 10^{36})}{(3 \times 10^{16})^2 (3 \times 10^8)} \cdot (3 \times 10^{-3})
+ \approx 1.5 \times 10^{-18} \text{ s/s}
+ \end{aligned}
 \end{equation}
-    </div>
-    <p>
-        Standard Scaling Expectation: The line-of-sight acceleration variance
-        $\sigma_a^2$ in a cluster core scales with the central density. Since $a
-        \sim GM/R_c^2$ and $\rho_{core} \sim M/R_c^3$, it follows that $a \sim
-        \rho_{core} R_c$. The variance bias in $|\dot{P}|$ is driven by $\langle
-        a^2 \rangle \sim \rho_{core}^2 R_c^2$. For a fixed or slowly varying
-        $R_c$, the acceleration broadening scales as the square of the density:
-    </p>
-    <div class="equation">
-        \begin{equation} \label{eq:theory_11}
-    \text{Bias}_{\text{GR}} \propto \rho_{core}^2
+ </div>
+ <p>
+ Standard Scaling Expectation: The line-of-sight acceleration variance
+ $\sigma_a^2$ in a cluster core scales with the central density. Since $a
+ \sim GM/R_c^2$ and $\rho_{core} \sim M/R_c^3$, it follows that $a \sim
+ \rho_{core} R_c$. The variance bias in $|\dot{P}|$ is driven by $\langle
+ a^2 \rangle \sim \rho_{core}^2 R_c^2$. For a fixed or slowly varying
+ $R_c$, the acceleration broadening scales as the square of the density:
+ </p>
+ <div class="equation">
+ \begin{equation} \label{eq:theory_11}
+ \text{Bias}_{\text{GR}} \propto \rho_{core}^2
 \end{equation}
-    </div>
-    <p>
-        This $\rho_{core}^2$ scaling is the specific "standard expectation"
-        tested in Section 3 against the observed residuals.
-    </p>
-    <p>
-        The ratio of the acceleration contribution to the intrinsic spin-down
-        is:
-    </p>
-    <div class="equation">
-        \begin{equation} \label{eq:theory_12}
-    \frac{\delta \dot{P}_{\text{accel}}}{\dot{P}_{\text{int}}} = \frac{P
-        \cdot a_\ell / c}{\dot{P}_{\text{int}}} \approx \frac{1.5 \times
-        10^{-18}}{10^{-20}} \approx 1.5 \times 10^{2}
+ </div>
+ <p>
+ This $\rho_{core}^2$ scaling is the specific "standard expectation"
+ tested in Section 3 against the observed residuals.
+ </p>
+ <p>
+ The ratio of the acceleration contribution to the intrinsic spin-down
+ is:
+ </p>
+ <div class="equation">
+ \begin{equation} \label{eq:theory_12}
+ \frac{\delta \dot{P}_{\text{accel}}}{\dot{P}_{\text{int}}} = \frac{P
+ \cdot a_\ell / c}{\dot{P}_{\text{int}}} \approx \frac{1.5 \times
+ 10^{-18}}{10^{-20}} \approx 1.5 \times 10^{2}
 \end{equation}
-    </div>
-    <p>
-        Result: In a dense cluster core, the acceleration term exceeds the
-        intrinsic spin-down by a factor of ~10<sup>2</sup>. This is why 45% of
-        GC pulsars show <em>negative</em> Ṗ (acceleration-dominated). The
-        dynamical channel therefore dominates the drift budget; the
-        clock-amplitude channel does not enter the dimensionless drift at
-        all — the $\kappa_{A}\,\Phi/c^2 \sim 10^{-9}$ term rescales the
-        measured period and is absorbed by the per-pulsar timing solution.
-        The TEP discriminant is the screening state of the dynamical channel
-        itself: the drift is carried by the true acceleration $a_\ell$, which
-        approaches its Newtonian value as the shear response is screened in
-        coherent-gradient cores (Temporal Topology, Section 2.1.1) and cannot
-        fall below it. The measured excess therefore corresponds to an
-        empirical transmission of the Newtonian forward-model drift of order
-        $\kappa_{\text{MSP}}^{\text{emp}} \approx 0.05$ — the
-        Newtonian-calibrated model overpredicts the observed broadening by a
-        factor of about twenty:
-    </p>
-    <div class="equation">
-        \begin{equation} \label{eq:theory_13}
-    \frac{\delta \dot{P}_{\text{obs}}}{\dot{P}_{\text{int}}} =
-        \kappa_{\text{MSP}}^{\text{emp}} \cdot \frac{\delta
-        \dot{P}_{\text{accel}}}{\dot{P}_{\text{int}}} \sim 0.05 \times 1.5
-        \times 10^2 \sim 7.5
+ </div>
+ <p>
+ Result: In a dense cluster core, the acceleration term exceeds the
+ intrinsic spin-down by a factor of ~10<sup>2</sup>. This is why 45% of
+ GC pulsars show <em>negative</em> Ṗ (acceleration-dominated). The
+ dynamical channel therefore dominates the drift budget; the
+ clock-amplitude channel does not enter the dimensionless drift at
+ all — the $\kappa_{A}\,\Phi/c^2 \sim 10^{-9}$ term rescales the
+ measured period and is absorbed by the per-pulsar timing solution.
+ The TEP discriminant is the screening state of the dynamical channel
+ itself: the drift is carried by the true acceleration $a_\ell$, which
+ approaches its Newtonian value as the shear response is screened in
+ coherent-gradient cores (Temporal Topology, Section 2.1.1) and cannot
+ fall below it. The measured excess therefore corresponds to an
+ empirical transmission of the Newtonian forward-model drift of order
+ $\kappa_{\text{MSP}}^{\text{emp}} \approx 0.05$ — the
+ Newtonian-calibrated model overpredicts the observed broadening by a
+ factor of about twenty:
+ </p>
+ <div class="equation">
+ \begin{equation} \label{eq:theory_13}
+ \frac{\delta \dot{P}_{\text{obs}}}{\dot{P}_{\text{int}}} =
+ \kappa_{\text{MSP}}^{\text{emp}} \cdot \frac{\delta
+ \dot{P}_{\text{accel}}}{\dot{P}_{\text{int}}} \sim 0.05 \times 1.5
+ \times 10^2 \sim 7.5
 \end{equation}
-    </div>
-    <p>
-        corresponding to an observed excess of $\sim 0.9$ dex above the
-        intrinsic spin-down — the correct order of magnitude for the
-        measured $+0.731$ dex, and far below the $\sim 2$ dex that the
-        Newtonian-calibrated forward model produces. The critical scaling
-        prediction follows the same logic. Newtonian dynamics gives
-        $\Gamma_N \approx 0.75$ (acceleration $\propto \rho R_c$). If the
-        residual response tracked the field depth it would give
-        $\Gamma_{\rm TEP} = 2\Gamma_N - 1 \approx 0.50$ (potential
-        $\propto \rho R_c^2$); that identity is the linearized benchmark,
-        not the deep-screening limit. In the saturated regime the response
-        flattens further: the selected two-branch kinetic sector
-        $P_{,X} = k\sqrt{\xi} + 2\xi$ supplies the square-root response
-        $g_{\rm eff} = \sqrt{g_N\,a_{\rm eff}} \propto g_N^{1/2}$, so the
-        explicit core-radius dependence of the screened drift vanishes and
-        the residual approaches the action-derived density-scaling law
-        $\Gamma_{\rm TEP} = \Gamma_N/2 = 0.374 \pm 0.020$
-        ($0.430 \pm 0.029$ rescaled; Paper 0, Step 5). The measured decomposition confirms this
-        directly (Section 3.4, Step 54): regressing the cluster excess on
-        $(\log \rho_c, \log R_c)$ gives core-radius exponents consistent
-        with zero on every estimand ($b = -0.10 \pm 0.53$ on cluster-mean
-        $\log|\dot{P}|$; $b = +0.03 \pm 0.08$ on the controlled
-        residuals), rejecting both unsuppressed channels ($b = +1$,
-        acceleration; $b = +2$, potential) and the $\rho_c^2$ variance-bias
-        channel at high significance. The observed $\Gamma = 0.39 \pm 0.08$
-        rejects the Newtonian scaling at $4.1\sigma$ and remains consistent
-        with the potential benchmark ($0.50 \pm 0.08$) at $\sim 1\sigma$
-        combined uncertainty, and matches the action-derived saturated-branch
-        point prediction ($\Gamma_N/2 = 0.374 \pm 0.020$) at $0.23\sigma$ —
-        the direction expected of a response already deeper into saturation
-        than the linearized estimate. Full N-body/CMC
-        simulations confirm that the Newtonian-calibrated forward model
-        <em>overpredicts</em> the spin-down excess by a factor of 2.64×
-        ($+1.93$ dex structurally rescaled ($+1.83$ dex pooled) predicted vs $+0.731$ dex observed, $12.0\sigma$ nominal / $7.8\sigma$ ensemble-propagated / $3.7\sigma$ fully-correlated ceiling tension).
-        Because the drift channel is bounded below by its Newtonian value,
-        this shortfall cannot be a sub-Newtonian drift: it quantifies how far
-        the specific forward model — Newtonian-inferred cluster potentials
-        and the assumed pulsar spatial distribution — departs from the
-        screened interiors the data inhabit (the mass-calibration reading is
-        developed in Section 4).
-    </p>
+ </div>
+ <p>
+ corresponding to an observed excess of $\sim 0.9$ dex above the
+ intrinsic spin-down — the correct order of magnitude for the
+ measured $+0.731$ dex, and far below the $\sim 2$ dex that the
+ Newtonian-calibrated forward model produces. The critical scaling
+ prediction follows the same logic. Newtonian dynamics gives
+ $\Gamma_N \approx 0.75$ (acceleration $\propto \rho R_c$). If the
+ residual response tracked the field depth it would give
+ $\Gamma_{\rm TEP} = 2\Gamma_N - 1 \approx 0.50$ (potential
+ $\propto \rho R_c^2$); that identity is the linearized benchmark,
+ not the deep-screening limit. In the saturated regime the response
+ flattens further: the selected two-branch kinetic sector
+ $P_{,X} = k\sqrt{\xi} + 2\xi$ supplies the square-root response
+ $g_{\rm eff} = \sqrt{g_N\,a_{\rm eff}} \propto g_N^{1/2}$, so the
+ explicit core-radius dependence of the screened drift vanishes and
+ the residual approaches the action-derived density-scaling law
+ $\Gamma_{\rm TEP} = \Gamma_N/2 = 0.374 \pm 0.020$
+ ($0.430 \pm 0.029$ rescaled; Paper 0, Step 5). The measured decomposition confirms this
+ directly (Section 3.4, Step 54): regressing the cluster excess on
+ $(\log \rho_c, \log R_c)$ gives core-radius exponents consistent
+ with zero on every estimand ($b = -0.10 \pm 0.53$ on cluster-mean
+ $\log|\dot{P}|$; $b = +0.03 \pm 0.08$ on the controlled
+ residuals), rejecting both unsuppressed channels ($b = +1$,
+ acceleration; $b = +2$, potential) and the $\rho_c^2$ variance-bias
+ channel at high significance. The observed $\Gamma = 0.39 \pm 0.08$
+ rejects the Newtonian scaling at $4.1\sigma$ and remains consistent
+ with the potential benchmark ($0.50 \pm 0.08$) at $\sim 1\sigma$
+ combined uncertainty, and matches the action-derived saturated-branch
+ point prediction ($\Gamma_N/2 = 0.374 \pm 0.020$) at $0.23\sigma$ —
+ the direction expected of a response already deeper into saturation
+ than the linearized estimate. Full N-body/CMC simulations reinforce this two-sided Newtonian tension: the Step 37 Plummer-at-$R_c$ upper-envelope rescaling ($M(&lt;R_c) = 35.4\%\,M_{\rm tot}$) <em>overpredicts</em> the spin-down excess by a factor of 2.64× ($+1.93 \pm 0.22$ dex rescaled [$+1.83$ dex pooled] vs $+0.731$ dex observed, $12.0\sigma$ nominal / $7.8\sigma$ ensemble-propagated / $3.7\sigma$ fully-correlated ceiling tension), exact N-body snapshot cumulative mass-shape rescaling yields $+0.95 \pm 0.16$ dex with the six densest clusters still at $+1.39$ to $+2.10$ dex, and core-density-anchored Harris/King profiles ($M/L=2$) underpredict the 20-cluster mean at $+0.26 \pm 0.08$ dex ($-0.47$ dex, $3.70\sigma$; Step 37b).
+ Because the drift channel is bounded below by its Newtonian value,
+ this shortfall cannot be a sub-Newtonian drift: it quantifies how far
+ the specific forward model — Newtonian-inferred cluster potentials
+ and the assumed pulsar spatial distribution — departs from the
+ screened interiors the data inhabit (the mass-calibration reading is
+ developed in Section 4).
+ </p>
 </div>
 
 <p>
-    Pulsars in clusters experience line-of-sight acceleration from the cluster's
-    gravitational field, which produces large observable $\dot{P}$ drifts
-    ($(a_{N,\ell}/c)P \sim 10^2\dot{P}_{\rm int}$ in Eqs.&nbsp;\ref{eq:theory_10}–\ref{eq:theory_12}, whereas static gravitational redshift $\Delta\Phi/c^2 \sim 5\times 10^{-8}$ cancels identically in $\dot{P}$). The density-scaling slope of this broadening distinguishes unscreened Newtonian cluster dynamics ($\Gamma_N \approx 0.75$, $+1.83$ to $+1.93$ dex excess) from TEP's two-branch square-root saturation ($\Gamma_{\rm TEP} = \Gamma_N/2 = 0.374 \pm 0.020$, observed $\Gamma = 0.39 \pm 0.08$, $+0.731$ dex controlled excess). Because individual pulsar 3-D positions along the line of sight are unmeasured, single-pulsar acceleration cannot be calibrated without ensemble modeling; careful population and field controls are therefore applied to isolate the environmental density-scaling signature.
+ Pulsars in clusters experience line-of-sight acceleration from the cluster's
+ gravitational field, which produces large observable $\dot{P}$ drifts
+ ($(a_{N,\ell}/c)P \sim 10^2\dot{P}_{\rm int}$ in Eqs.&nbsp;\ref{eq:theory_10}–\ref{eq:theory_12}, whereas static gravitational redshift $\Delta\Phi/c^2 \sim 5\times 10^{-8}$ cancels identically in $\dot{P}$). The density-scaling slope of this broadening distinguishes unscreened Newtonian cluster dynamics ($\Gamma_N \approx 0.75$, $4.1\sigma$ above the data, with CMC amplitude spanning $+0.95$ dex under exact N-body mass-shape rescaling to $+1.93$ dex under the Plummer-at-$R_c$ upper envelope) from TEP's two-branch square-root saturation ($\Gamma_{\rm TEP} = \Gamma_N/2 = 0.374 \pm 0.020$, observed $\Gamma = 0.39 \pm 0.08$, $+0.731$ dex controlled excess). Because individual pulsar 3-D positions along the line of sight are unmeasured, single-pulsar acceleration cannot be calibrated without ensemble modeling; careful population and field controls are therefore applied to isolate the environmental density-scaling signature.
 </p>
 
 <div class="key-concept">
-    <h4>TEP Reinterpretation of "Acceleration"</h4>
-    <p>
-        In standard pulsar timing, an observed \(\dot{P}\) drift is typically
-        decomposed into an intrinsic spin-down term plus "acceleration terms"
-        (line-of-sight gravitational acceleration, Shklovskii effect, Galactic
-        potential, etc.). In GR, these are treated as purely kinematic/dynamical
-        contaminations—apparent drifts caused by motion in a potential, not
-        changes in the pulsar's intrinsic torque.
-    </p>
-    <p>
-        TEP changes the interpretation: it posits that the mapping between
-        coordinate time and proper time can acquire environment- and
-        scale-dependent structure. Consequently, an observed \(\dot{P}\) drift
-        that would ordinarily be explained as acceleration contamination can, in
-        principle, be partly reinterpreted as a manifestation of modified
-        clock-rate physics. In that sense, TEP reinterprets acceleration from
-        being the privileged explanation of certain timing drifts to being one
-        member of an equivalence class of explanations compatible with the same
-        observational signature.
-    </p>
-    <p>
-        This does not mean gravitational acceleration is meaningless: one can
-        still define geodesic acceleration, model cluster potentials, and
-        compute line-of-sight \(a_\parallel\). What changes is the epistemic
-        status of timing-based acceleration inferences: if proper time itself
-        has additional structure, then timing residuals cannot be assumed to map
-        one-to-one onto dynamical acceleration without additional controls.
-        This reframing is an interpretive consequence of the theory rather than
-        an independently testable claim; the testable content is the
-        density-scaling slope and the bivariate channel decomposition that
-        distinguish a screened, saturating response from any unsuppressed
-        environmental variable (Section 4.8).
-    </p>
+ <h4>TEP Reinterpretation of "Acceleration"</h4>
+ <p>
+ In standard pulsar timing, an observed $\dot{P}$ drift is typically
+ decomposed into an intrinsic spin-down term plus "acceleration terms"
+ (line-of-sight gravitational acceleration, Shklovskii effect, Galactic
+ potential, etc.). In GR, these are treated as purely kinematic/dynamical
+ contaminations—apparent drifts caused by motion in a potential, not
+ changes in the pulsar's intrinsic torque.
+ </p>
+ <p>
+ TEP changes the interpretation: it posits that the mapping between
+ coordinate time and proper time can acquire environment- and
+ scale-dependent structure. Consequently, an observed $\dot{P}$ drift
+ that would ordinarily be explained as acceleration contamination can, in
+ principle, be partly reinterpreted as a manifestation of modified
+ clock-rate physics. In that sense, TEP reinterprets acceleration from
+ being the privileged explanation of certain timing drifts to being one
+ member of an equivalence class of explanations compatible with the same
+ observational signature.
+ </p>
+ <p>
+ This does not mean gravitational acceleration is meaningless: one can
+ still define geodesic acceleration, model cluster potentials, and
+ compute line-of-sight $a_\parallel$. What changes is the epistemic
+ status of timing-based acceleration inferences: if proper time itself
+ has additional structure, then timing residuals cannot be assumed to map
+ one-to-one onto dynamical acceleration without additional controls.
+ This reframing is an interpretive consequence of the theory rather than
+ an independently testable claim; the testable content is the
+ density-scaling slope and the bivariate channel decomposition that
+ distinguish a screened, saturating response from any unsuppressed
+ environmental variable (Section 4.8).
+ </p>
 </div>
 
 <h2>2.3 The Unified Prediction</h2>
 
 <div class="key-concept">
-    <h3>The Rosetta Stone</h3>
-    <p>
-        The TEP prediction for pulsar spin-down anomalies is a manifestation of
-        amplified gravitational time dilation in deep potentials:
-    </p>
+ <h3>The Rosetta Stone</h3>
+ <p>
+ The TEP prediction for pulsar spin-down anomalies is a manifestation of
+ amplified gravitational time dilation in deep potentials:
+ </p>
 
-    <table class="data-table">
-        <thead>
-            <tr>
-                <th>Observable</th>
-                <th>GR Prediction</th>
-                <th>TEP Prediction</th>
-                <th>Status</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Pulsar population controls</td>
-                <td>Zero from a static potential (period-level only); drift via a<sub>ℓ</sub>, Shklovskii, jerk terms</td>
-                <td>
-                    Environment dependence in observed log|Ṗ| with 0.677 dex raw
-                    excess and 0.736 dex period-controlled residual after population
-                    controls
-                </td>
-                <td>Robust Anomaly (6.8σ covariance-aware, Step 13)</td>
-            </tr>
-        </tbody>
-    </table>
+ <table class="data-table">
+ <thead>
+ <tr>
+ <th>Observable</th>
+ <th>GR Prediction</th>
+ <th>TEP Prediction</th>
+ <th>Status</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr>
+ <td>Pulsar population controls</td>
+ <td>Zero from a static potential (period-level only); drift via a<sub>ℓ</sub>, Shklovskii, jerk terms</td>
+ <td>
+ Environment dependence in observed log|Ṗ| with 0.677 dex raw
+ excess and 0.736 dex period-controlled residual after population
+ controls
+ </td>
+ <td>Robust Anomaly (6.8σ covariance-aware, Step 13)</td>
+ </tr>
+ </tbody>
+ </table>
 
-    <p>
-        The pulsar channel provides the primary, spatially-resolved evidence for
-        environment-dependent temporal anomalies in this work, bolstered by robust field
-        controls.
-    </p>
+ <p>
+ The pulsar channel provides the primary, spatially-resolved evidence for
+ environment-dependent temporal anomalies in this work, bolstered by robust field
+ controls.
+ </p>
 </div>
 
 <h2>2.4 Empirical Tests and Key Constraints</h2>
 
 <p>
-    TEP makes empirical claims that can be tested. The following tests either
-    <em>constrain</em> the gravitational interpretation or
-    <em>refine</em> particular parameterizations of the scale dependence.
+ TEP makes empirical claims that can be tested. The following tests either
+ <em>constrain</em> the gravitational interpretation or
+ <em>refine</em> particular parameterizations of the scale dependence.
 </p>
 
 <div class="key-concept">
-    <h4>Key discriminating tests</h4>
-    <ol>
-        <li>
-            N-body Dynamics (Pulsar Falsifier): If rigorous analysis using the
-            full 20-cluster corrected CMC catalog set can reproduce the 0.736 dex
-            controlled residual <em>and</em> the suppressed density scaling (slope 0.393)
-            without modified gravity, the pulsar signal is attributable to standard
-            dynamics.
-        </li>
-    </ol>
+ <h4>Key discriminating tests</h4>
+ <ol>
+ <li>
+ N-body Dynamics (Pulsar Falsifier): If rigorous analysis using the
+ full 20-cluster corrected CMC catalog set can reproduce the 0.736 dex
+ controlled residual <em>and</em> the suppressed density scaling (slope 0.393)
+ without modified gravity, the pulsar signal is attributable to standard
+ dynamics.
+ </li>
+ </ol>
 </div>
 
 <div class="key-concept">
-    <h4>Model-dependent expectations (parameterization-level constraints)</h4>
-    <ul>
-        <li>
-            High-z scaling: Under simple extrapolations, higher-z sources are
-            expected to exhibit larger effects on average, but the quantitative
-            threshold depends on system geometry.
-        </li>
-        <li>
-            Cross-channel consistency: Agreement of the inferred enhancement
-            scale across different observables is a consistency check;
-            discrepancies would guide refinement of screening/scale-transition
-            modeling.
-        </li>
-    </ul>
+ <h4>Model-dependent expectations (parameterization-level constraints)</h4>
+ <ul>
+ <li>
+ High-z scaling: Under simple extrapolations, higher-z sources are
+ expected to exhibit larger effects on average, but the quantitative
+ threshold depends on system geometry.
+ </li>
+ <li>
+ Cross-channel consistency: Agreement of the inferred enhancement
+ scale across different observables is a consistency check;
+ discrepancies would guide refinement of screening/scale-transition
+ modeling.
+ </li>
+ </ul>
 </div>
 
 <p>
-    In short: the tests above constrain and refine the TEP interpretation.
-    Unexpected results would motivate deeper investigation rather than immediate
-    rejection, given the complexity of astrophysical systematics.
+ In short: the tests above constrain and refine the TEP interpretation.
+ Unexpected results would motivate deeper investigation rather than immediate
+ rejection, given the complexity of astrophysical systematics.
 </p>

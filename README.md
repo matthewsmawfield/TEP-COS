@@ -5,8 +5,8 @@
 ![TEP-COS: Suppressed Density Scaling](site/public/image.webp)
 
 **Author:** Matthew Lukin Smawfield  
-**Version:** v0.11 (Caracas)  
-**First published:** 9 January 2026 · **Last updated:** 15 December 2026
+**Version:** v0.12 (Caracas)  
+**First published:** 9 January 2026 · **Last updated:** 27 December 2026
 **Status:** Preprint  
 **DOI:** [10.5281/zenodo.18165798](https://doi.org/10.5281/zenodo.18165798)  
 **Website:** [https://mlsmawfield.com/tep/cos/](https://mlsmawfield.com/tep/cos/)  
@@ -18,7 +18,7 @@
 
 A spatially stratified spin-down anomaly is reported in 198 globular-cluster millisecond pulsars compared with 347 field controls. Cluster pulsars show a 0.677 dex raw excess and a 0.736 dex period-controlled residual, with a 95% pulsar bootstrap interval of 0.630–0.843 dex; the separate cluster-resampled period-only sensitivity gives 0.728 dex (95% interval 0.509–0.899). The signal exhibits suppressed density scaling: a mixed-effects slope Γ = 0.39 ± 0.08 dex/dex compared with a Newtonian ensemble baseline Γ = 0.75, rejecting the baseline at 4.1σ. Field binaries provide a null control, while cluster binaries are quieter than isolated cluster pulsars; corrected CMC reproduces this binary direction, so the binary result functions as a comparator check rather than the primary failure mode. An adversarial dynamics model accounting for line-of-sight acceleration, jerk, Shklovskii terms, mass segregation, and cluster mass profiles cannot explain the observed suppression.
 
-An N-body baseline derived from CMC synthetic pulsars (20 cluster selections mapping to 14 unique Kremer et al. 2020 realizations; 9,526 evolved neutron stars, 6,617 unique) predicts a structurally rescaled excess 2.64× larger than the base-sample period-controlled amplitude (12.0σ nominal model-data tension, not detection significance; 11.8σ model-aware, 7.8σ under ensemble-propagated uncertainty, and 3.7σ under the correlated uncertainty ceiling), and a mock pulsar-timing-array detection pipeline confirms that the missing high-acceleration population cannot be explained by the tested observational-selection models. These results are interpreted as a time-domain test of the TEP observable response coefficient κ_MSP, not as a measurement of a microscopic scalar coupling.
+An N-body baseline derived from CMC synthetic pulsars (20 cluster selections mapping to 14 unique Kremer et al. 2020 realizations; 9,526 evolved neutron stars, 6,617 unique) frames a two-sided Newtonian bracket alongside the 4.1σ (4.06σ) density-scaling rejection: the Step 37 Plummer-at-R_c upper-envelope normalization (M(<R_c) = 35.4% M_tot) overpredicts the base-sample period-controlled amplitude by 2.64× (+1.93 ± 0.22 dex vs +0.731 dex; 12.0σ nominal model-data tension, 11.8σ model-aware, 7.8σ ensemble-propagated, and 3.7σ under the correlated uncertainty ceiling), whereas exact N-body snapshot mass-shape rescaling reduces the 20-cluster mean to +0.95 ± 0.16 dex while leaving the six densest clusters at +1.39 to +2.10 dex (mean +1.70 dex), and analytical Harris/King profiles anchored to observed core densities (M/L = 2) yield a 20-cluster mean of +0.26 ± 0.08 dex — an all-cluster mean deficit of −0.47 dex (3.70σ) driven by diffuse clusters (Step 37b). A mock pulsar-timing-array detection pipeline confirms that the missing high-acceleration population cannot be explained by the tested observational-selection models. These results are interpreted as a time-domain test of the TEP observable response coefficient κ_MSP, not as a measurement of a microscopic scalar coupling.
 
 Code Availability: All data and analysis code required to reproduce the results presented in this work, including the full pulsar catalog compilation, are available in the public repository at https://github.com/matthewsmawfield/TEP-COS.
 
@@ -76,7 +76,7 @@ TEP-COS/
 ├── logs/                        # Pipeline execution logs
 ├── README.md                    # This file
 ├── requirements.txt             # Python dependencies
-└── E10-TEP-COS-v0.11-Caracas.pdf   # Published PDF
+└── E10-TEP-COS-v0.12-Caracas.pdf   # Published PDF
 ```
 
 ## Installation
@@ -160,7 +160,7 @@ This will populate `results/outputs/` and `results/figures/` with fresh data.
   year={2026},
   doi={10.5281/zenodo.18165798},
   url={https://doi.org/10.5281/zenodo.18165798},
-  note={Preprint v0.11 (Caracas)}
+  note={Preprint v0.12 (Caracas)}
 }
 ```
 

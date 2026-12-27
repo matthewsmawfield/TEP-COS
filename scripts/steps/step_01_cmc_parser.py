@@ -203,7 +203,7 @@ class CMCParser:
             if r_core < 0.01 or np.isnan(r_core):
                 r_core = np.percentile(r[r > 0], 10)
             
-            # King model gravitational potential approximation
+            # Plummer-type potential approximation (labelled King in early drafts; see Step 37b)
             # The acceleration from a King model: a(r) = G * M(r) / r^2
             # where M(r) is the enclosed mass within radius r
             
@@ -211,14 +211,14 @@ class CMCParser:
             # For typical GCs, use core radius from dyn file
             r_c = max(r_core, 0.05)  # Core radius in pc
             
-            # Compute enclosed mass using King model formula
-            # M(r) = M_total * [1 - (1 + (r/r_c)^2)^(-1/2)] / [1 - (1 + (r_t/r_c)^2)^(-1/2)]
-            # For simplicity, use truncated model: M(r) = M_total for r >> r_c
+            # Compute enclosed mass using the Plummer form M(r) = M_total x^3/(1+x^2)^(3/2), x = r/r_c.
+            # (An analytical King profile would differ; see Step 37b.)
             
             x = r / r_c
             
-            # King model enclosed mass (approximation)
-            # This gives M ~ r^3 near center, flattening at large radii
+            # Plummer-at-R_c enclosed mass (upper-envelope normalization; NOT an analytical King profile).
+            # Gives M ~ r^3 near center, flattening at large radii. Yields the +1.93/+1.83 dex
+            # upper envelope; the Step 37b bracket gives +0.95 dex (exact N-body) and +0.26 dex (analytical King).
             M_enc = M_total * (x**3) / ((1 + x**2)**(1.5))
             
             # Gravitational acceleration from enclosed mass

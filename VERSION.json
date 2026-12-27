@@ -1,9 +1,9 @@
 {
-  "version": "0.11",
+  "version": "0.12",
   "codename": "Caracas",
-  "date": "2026-12-15",
-  "previous_version": "0.10",
-  "previous_date": "2026-09-13",
+  "date": "2026-12-27",
+  "previous_version": "0.11",
+  "previous_date": "2026-12-15",
   "description": "Paper 10: Temporal Equivalence Principle: Suppressed Density Scaling in Globular Cluster Pulsars",
   "paper": "10",
   "doi": "10.5281/zenodo.18165798"

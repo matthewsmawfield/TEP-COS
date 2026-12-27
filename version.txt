@@ -1,5 +1,5 @@
-v0.11 (Caracas) — 15 December 2026 — Action-derived saturated-branch point prediction for globular-cluster pulsar density scaling
+v0.12 (Caracas) — 27 December 2026 — Gaia DR4 crowded-field globular-cluster astrometry and enclosed-mass CMC benchmark
 
-- Validated the globular-cluster pulsar catalogue cross-matching and documented pipeline execution options
-- Derived the parameter-free saturated-branch point prediction Gamma_TEP = Gamma_N/2 = 0.374 +/- 0.020 (0.430 +/- 0.029 rescaled) from the two-branch square-root response g_eff = sqrt(g_N a_eff), eliminating explicit core-radius dependence and matching the globular-cluster pulsar spin-down decomposition within 0.23 sigma
-- Aligned environmental screening terminology with the standalone chronometric formulation and synchronized companion citation versions
+- Added a four-normalization enclosed-mass Cluster Monte Carlo benchmark framing a two-sided Newtonian bracket alongside the 4.06 sigma 148-model literature density-scaling slope rejection (distinguishing the Plummer-at-R_c +1.93 dex upper envelope from exact N-body snapshot mass-shape rescaling +0.95 dex and analytical Harris/King +0.26 dex).
+- Incorporated the December 2026 Gaia DR4 crowded-field astrometry release as an independent stellar-potential control across omega Cen, 47 Tuc, M4, M22, and NGC 4372, confirming dense central proper-motion measurements remain enclosed within existing stellar-potential dispersion envelopes.
+- Standardized equation boxing, numbering, and print formatting across the manuscript.

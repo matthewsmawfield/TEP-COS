@@ -46,3 +46,19 @@ def test_frozen_control_sample_has_no_structured_contamination():
     assert len(rows) == 347
     assert all(not b._looks_like_gc_assoc(r['assoc'],set()) for r in rows)
     assert 'J0610-2100' in {r['name'] for r in rows}
+
+
+def test_step37b_enclosed_mass_normalizations_json():
+    import json
+    p = ROOT / 'results' / 'outputs' / 'step_37b_cmc_enclosed_mass_normalizations.json'
+    assert p.exists(), "step_37b_cmc_enclosed_mass_normalizations.json must exist"
+    d = json.loads(p.read_text(encoding='utf-8'))
+    assert d['n_clusters'] == 20
+    assert d['n_unique_realizations'] == 14
+    norms = d['normalizations']
+    assert norms['plummer_at_rc_step37']['mean_excess_dex'] == pytest.approx(1.9317, abs=0.01)
+    assert norms['nbody_snapshot_mass_shape_rescaled']['mean_excess_dex'] == pytest.approx(0.948, abs=0.01)
+    assert norms['nbody_snapshot_mass_shape_rescaled']['ols_slope_vs_log_rho_c'] == pytest.approx(0.490, abs=0.01)
+    assert norms['unscaled_native_cmc_snapshot']['mean_excess_dex'] == pytest.approx(0.465, abs=0.01)
+    assert norms['harris_king_core_density_ml2']['mean_excess_dex'] == pytest.approx(0.259, abs=0.01)
+    assert norms['harris_king_core_density_ml2']['sigma_vs_observed'] == pytest.approx(-3.70, abs=0.05)
